@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uhr und Wetter Mainz</title>
+<style>
+/* Entwurf: Nachttisch-Display. Links die große Uhr, rechts das Wetter, darunter die nächsten drei Tage.
+   Absichtlich ohne CSS-Variablen, Grid und moderne Syntax, damit der alte Fire-Browser es versteht.
+   Farben:  Grund #0d1217 | Text #e9eef2 | gedämpft #8896a1 | Akzent #7fc8c0 | Linie #202b34
+   Schrift: Roboto Light für die Uhr, Roboto Regular für den Rest */
+
+html, body { margin: 0; padding: 0; height: 100%; background: #0d1217; color: #e9eef2; overflow: hidden; }
+body { font-family: Roboto, "Helvetica Neue", Arial, sans-serif; -webkit-text-size-adjust: 100%; }
+
+#app {
+  height: 100%; box-sizing: border-box; padding: 5vmin 6vmin 3vmin;
+  display: -webkit-flex; display: flex;
+  -webkit-flex-direction: column; flex-direction: column;
+  -webkit-transition: opacity 3s; transition: opacity 3s;
+}
+body.night #app { opacity: 0.5; }
+
+#main {
+  -webkit-flex: 1; flex: 1; min-height: 0;
+  display: -webkit-flex; display: flex;
+  -webkit-align-items: center; align-items: center;
+}
+#left { -webkit-flex: 1.25; flex: 1.25; min-width: 0; }
+#right {
+  -webkit-flex: 1; flex: 1; min-width: 0;
+  border-left: 1px solid #202b34; padding-left: 5vmin; margin-left: 5vmin;
+}
+
+/* Uhr */
+#time { white-space: nowrap; line-height: 1; }
+#hm { font-size: 17vw; font-weight: 300; letter-spacing: -0.02em; }
+#sec { font-size: 4.6vw; font-weight: 300; color: #8896a1; margin-left: 0.5vw; }
+#date { font-size: 4.6vmin; margin-top: 3vmin; color: #e9eef2; }
+#kw { font-size: 2.8vmin; margin-top: 1vmin; color: #8896a1; letter-spacing: 0.08em; text-transform: uppercase; }
+
+/* Wetter jetzt */
+#now { display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; }
+#icon { width: 15vmin; height: 15vmin; color: #7fc8c0; -webkit-flex: none; flex: none; }
+#temp { font-size: 13vmin; font-weight: 300; line-height: 1; margin-left: 3vmin; }
+#cond { font-size: 4vmin; margin-top: 2vmin; }
+#details { margin-top: 2vmin; font-size: 2.7vmin; line-height: 1.5; color: #8896a1; }
+#details div { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* Vorschau */
+#days { display: -webkit-flex; display: flex; margin-top: 4vmin; border-top: 1px solid #202b34; padding-top: 3vmin; }
+.day { -webkit-flex: 1; flex: 1; text-align: center; min-width: 0; }
+.day .dn { font-size: 2.6vmin; color: #8896a1; letter-spacing: 0.08em; text-transform: uppercase; }
+.day .di { width: 8vmin; height: 8vmin; margin: 1.2vmin auto; color: #7fc8c0; }
+.day .dt { font-size: 3vmin; white-space: nowrap; }
+.day .dt span { color: #8896a1; }
+
+/* Fußzeile */
+#foot {
+  display: -webkit-flex; display: flex; -webkit-justify-content: space-between; justify-content: space-between;
+  font-size: 2.1vmin; color: #5f6d78; padding-top: 2vmin;
+}
+#status.warn { color: #d9a45b; }
+
+@media (orientation: portrait) {
+  #main { -webkit-flex-direction: column; flex-direction: column; -webkit-justify-content: space-around; justify-content: space-around; }
+  #left, #right { -webkit-flex: none; flex: none; width: 100%; }
+  #left { text-align: center; }
+  #hm { font-size: 31vw; }
+  #sec { font-size: 8vw; }
+  #right { border-left: 0; border-top: 1px solid #202b34; padding: 5vmin 0 0; margin: 0; }
+  #now { -webkit-justify-content: center; justify-content: center; }
+  #cond, #details { text-align: center; }
+}
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="main">
+    <div id="left">
+      <div id="time"><span id="hm">--:--</span><span id="sec">--</span></div>
+      <div id="date">&nbsp;</div>
+      <div id="kw">&nbsp;</div>
+    </div>
+    <div id="right">
+      <div id="now">
+        <div id="icon"></div>
+        <div id="temp">--&deg;</div>
+      </div>
+      <div id="cond">Wetter wird geladen &hellip;</div>
+      <div id="details">
+        <div id="d1">&nbsp;</div>
+        <div id="d2">&nbsp;</div>
+        <div id="d3">&nbsp;</div>
+      </div>
+      <div id="days"></div>
+    </div>
+  </div>
+  <div id="foot">
+    <span id="place">Mainz &middot; 55122</span>
+    <span id="status"></span>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* Standort Mainz (Stadtmitte). Für einen anderen Ort hier Breite und Länge ändern. */
+  var LAT = 49.9929;
+  var LON = 8.2473;
+  var API = 'https://api.open-meteo.com/v1/forecast?latitude=' + LAT + '&longitude=' + LON +
+    '&current=temperature_2m,apparent_temperature,relative_humidity_2m,is_day,weather_code,wind_speed_10m' +
+    '&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset' +
+    '&timezone=Europe%2FBerlin&forecast_days=4';
+
+  var REFRESH_MS = 15 * 60 * 1000;
+  var RETRY_MS = 2 * 60 * 1000;
+
+  var TAGE = ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'];
+  var TAGE_KURZ = ['So', 'Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa'];
+  var MONATE = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August',
+    'September', 'Oktober', 'November', 'Dezember'];
+
+  /* WMO-Wettercodes, wie sie Open-Meteo liefert */
+  var CODES = {
+    0: ['Klar', 'clear'], 1: ['Überwiegend klar', 'clear'], 2: ['Teils bewölkt', 'partly'], 3: ['Bedeckt', 'cloud'],
+    45: ['Nebel', 'fog'], 48: ['Reifnebel', 'fog'],
+    51: ['Leichter Nieselregen', 'drizzle'], 53: ['Nieselregen', 'drizzle'], 55: ['Starker Nieselregen', 'drizzle'],
+    56: ['Gefrierender Nieselregen', 'drizzle'], 57: ['Gefrierender Nieselregen', 'drizzle'],
+    61: ['Leichter Regen', 'rain'], 63: ['Regen', 'rain'], 65: ['Starker Regen', 'rain'],
+    66: ['Gefrierender Regen', 'rain'], 67: ['Gefrierender Regen', 'rain'],
+    71: ['Leichter Schneefall', 'snow'], 73: ['Schneefall', 'snow'], 75: ['Starker Schneefall', 'snow'],
+    77: ['Schneegriesel', 'snow'],
+    80: ['Leichte Regenschauer', 'rain'], 81: ['Regenschauer', 'rain'], 82: ['Starke Regenschauer', 'rain'],
+    85: ['Leichte Schneeschauer', 'snow'], 86: ['Schneeschauer', 'snow'],
+    95: ['Gewitter', 'storm'], 96: ['Gewitter mit Hagel', 'storm'], 99: ['Gewitter mit Hagel', 'storm']
+  };
+
+  function el(id) { return document.getElementById(id); }
+  function pad(n) { return n < 10 ? '0' + n : '' + n; }
+
+  /* Gerundete Zahl; negative Werte mit echtem Minuszeichen, -0 wird zu 0 */
+  function num(v) {
+    var r = Math.round(v);
+    return (r < 0 ? '−' : '') + Math.abs(r);
+  }
+
+  /* "2026-11-26T07:41" -> "07:41" */
+  function hhmm(iso) { return String(iso).slice(11, 16); }
+
+  /* ISO-Kalenderwoche nach DIN 1355 */
+  function isoWeek(d) {
+    var t = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()));
+    var day = t.getUTCDay() || 7;
+    t.setUTCDate(t.getUTCDate() + 4 - day);
+    var yearStart = new Date(Date.UTC(t.getUTCFullYear(), 0, 1));
+    return { week: Math.ceil(((t - yearStart) / 86400000 + 1) / 7), year: t.getUTCFullYear() };
+  }
+
+  /* ---------- Icons ---------- */
+  var BG = '#0d1217';
+  var CLOUD = 'M20 46h26a10 10 0 0 0 1.6-19.9A14 14 0 0 0 20.6 28.4 9.3 9.3 0 0 0 20 46z';
+
+  function svg(inner) {
+    return '<svg viewBox="0 0 64 64" width="100%" height="100%" fill="none" stroke="currentColor" ' +
+      'stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' + inner + '</svg>';
+  }
+  function sun(cx, cy, r, r1, r2) {
+    var s = '<circle cx="' + cx + '" cy="' + cy + '" r="' + r + '"/>';
+    for (var i = 0; i < 8; i++) {
+      var a = i * Math.PI / 4;
+      var c = Math.cos(a), n = Math.sin(a);
+      s += '<path d="M' + (cx + c * r1).toFixed(1) + ' ' + (cy + n * r1).toFixed(1) +
+        'L' + (cx + c * r2).toFixed(1) + ' ' + (cy + n * r2).toFixed(1) + '"/>';
+    }
+    return s;
+  }
+  var MOON = 'M44 40A16 16 0 0 1 24 18a16 16 0 1 0 20 22z';
+
+  function icon(kind, isDay) {
+    var up = '<g transform="translate(0,-6)"><path d="' + CLOUD + '"/></g>';
+    switch (kind) {
+      case 'clear':
+        return svg(isDay ? sun(32, 32, 9, 15, 22) : '<path d="' + MOON + '"/>');
+      case 'partly':
+        return svg((isDay ? sun(22, 22, 7, 12, 17) :
+          '<g transform="translate(-6,-8) scale(.7)"><path d="' + MOON + '"/></g>') +
+          '<g transform="translate(8,10) scale(.85)"><path d="' + CLOUD + '" fill="' + BG + '"/></g>');
+      case 'cloud':
+        return svg('<path d="' + CLOUD + '"/>');
+      case 'fog':
+        return svg('<path d="M14 24h36M10 34h44M14 44h36"/>');
+      case 'drizzle':
+        return svg(up + '<path d="M26 52l-1.5 4M38 52l-1.5 4"/>');
+      case 'rain':
+        return svg(up + '<path d="M24 50l-3 7M34 50l-3 7M44 50l-3 7"/>');
+      case 'snow':
+        return svg(up + '<circle cx="24" cy="52" r="1.6"/><circle cx="34" cy="57" r="1.6"/><circle cx="44" cy="52" r="1.6"/>');
+      case 'storm':
+        return svg(up + '<path d="M35 42l-6 9h8l-5 9"/>');
+    }
+    return svg('<path d="' + CLOUD + '"/>');
+  }
+
+  function describe(code) {
+    var c = CODES[code];
+    return c ? { text: c[0], kind: c[1] } : { text: 'Wetter', kind: 'cloud' };
+  }
+
+  /* ---------- Uhr ---------- */
+  var lastMinute = '';
+  var lastDay = '';
+
+  function tick() {
+    var n = new Date();
+    var h = n.getHours();
+    var minute = pad(h) + ':' + pad(n.getMinutes());
+
+    if (minute !== lastMinute) {
+      lastMinute = minute;
+      el('hm').textContent = minute;
+      /* Nachts von 22 bis 6 Uhr dimmen */
+      document.body.className = (h >= 22 || h < 6) ? 'night' : '';
+    }
+    el('sec').textContent = pad(n.getSeconds());
+
+    var dayKey = n.getFullYear() + '-' + n.getMonth() + '-' + n.getDate();
+    if (dayKey !== lastDay) {
+      lastDay = dayKey;
+      el('date').textContent = TAGE[n.getDay()] + ', ' + n.getDate() + '. ' + MONATE[n.getMonth()];
+      var w = isoWeek(n);
+      el('kw').textContent = 'KW ' + w.week + ' · ' + w.year;
+    }
+    setTimeout(tick, 1000 - n.getMilliseconds() + 20);
+  }
+
+  /* ---------- Wetter ---------- */
+  var hasData = false;
+  var retryTimer = null;
+
+  function setStatus(text, warn) {
+    var s = el('status');
+    s.textContent = text;
+    s.className = warn ? 'warn' : '';
+  }
+
+  function render(d) {
+    var c = d.current, dy = d.daily;
+    var w = describe(c.weather_code);
+
+    el('icon').innerHTML = icon(w.kind, c.is_day === 1);
+    el('temp').textContent = num(c.temperature_2m) + '°';
+    el('cond').textContent = w.text;
+    el('d1').textContent = 'Gefühlt ' + num(c.apparent_temperature) + '° · Wind ' +
+      num(c.wind_speed_10m) + ' km/h · Luftfeuchte ' + num(c.relative_humidity_2m) + ' %';
+    el('d2').textContent = 'Heute ' + num(dy.temperature_2m_max[0]) + '° / ' +
+      num(dy.temperature_2m_min[0]) + '° · Regenrisiko ' + num(dy.precipitation_probability_max[0]) + ' %';
+    el('d3').textContent = 'Sonnenaufgang ' + hhmm(dy.sunrise[0]) + ' · Sonnenuntergang ' + hhmm(dy.sunset[0]);
+
+    var html = '';
+    for (var i = 1; i < dy.time.length && i <= 3; i++) {
+      var p = dy.time[i].split('-');
+      var wd = new Date(+p[0], +p[1] - 1, +p[2]).getDay();
+      var dw = describe(dy.weather_code[i]);
+      html += '<div class="day"><div class="dn">' + TAGE_KURZ[wd] + '</div>' +
+        '<div class="di">' + icon(dw.kind, true) + '</div>' +
+        '<div class="dt">' + num(dy.temperature_2m_max[i]) + '° <span>' + num(dy.temperature_2m_min[i]) + '°</span></div></div>';
+    }
+    el('days').innerHTML = html;
+  }
+
+  function loadWeather() {
+    if (retryTimer) { clearTimeout(retryTimer); retryTimer = null; }
+    var done = false;
+    var x = new XMLHttpRequest();
+
+    function fail() {
+      if (done) { return; }
+      done = true;
+      if (hasData) {
+        setStatus('Keine Verbindung, letzte Daten bleiben stehen', true);
+      } else {
+        el('cond').textContent = 'Wetter nicht erreichbar';
+        setStatus('Neuer Versuch in 2 Minuten', true);
+      }
+      retryTimer = setTimeout(loadWeather, RETRY_MS);
+    }
+
+    x.open('GET', API, true);
+    x.timeout = 20000;
+    x.ontimeout = fail;
+    x.onerror = fail;
+    x.onreadystatechange = function () {
+      if (x.readyState !== 4 || done) { return; }
+      if (x.status !== 200) { fail(); return; }
+      var data;
+      try { data = JSON.parse(x.responseText); render(data); } catch (e) { fail(); return; }
+      done = true;
+      hasData = true;
+      var n = new Date();
+      setStatus('Wetter aktualisiert ' + pad(n.getHours()) + ':' + pad(n.getMinutes()), false);
+    };
+    x.send();
+  }
+
+  tick();
+  loadWeather();
+  setInterval(loadWeather, REFRESH_MS);
+
+  /* Einmal antippen schaltet den Vollbildmodus ein, nochmal antippen schaltet ihn aus.
+     Ob das klappt, entscheidet der Browser. */
+  function toggleFullscreen() {
+    var de = document.documentElement;
+    var enter = de.requestFullscreen || de.webkitRequestFullscreen || de.mozRequestFullScreen || de.msRequestFullscreen;
+    var leave = document.exitFullscreen || document.webkitExitFullscreen || document.mozCancelFullScreen || document.msExitFullscreen;
+    var active = document.fullscreenElement || document.webkitFullscreenElement || document.mozFullScreenElement;
+    try {
+      if (active) { if (leave) { leave.call(document); } }
+      else if (enter) { enter.call(de); }
+    } catch (e) { /* ohne Vollbild weiterlaufen */ }
+  }
+  document.addEventListener('click', toggleFullscreen);
+
+  /* Nach dem Aufwecken des Tablets sofort neu laden */
+  document.addEventListener('visibilitychange', function () {
+    if (!document.hidden) { loadWeather(); }
+  });
+})();
+</script>
+</body>
+</html>
