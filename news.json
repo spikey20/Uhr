@@ -1,29 +1,17 @@
 {
- "updated": "2026-11-30T16:52:40Z",
+ "updated": "2026-11-30T17:55:20Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Mit Motivation zu guten Leistungen"
+   "t": "Warum der Bund für Corona-Impfschäden haftet"
   },
   {
    "c": "Welt",
-   "t": "\"Libyen-Affäre\": Haftstrafe gegen Frankreichs Ex-Präsident Sarkozy bestätigt"
+   "t": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt"
   },
   {
    "c": "Mainz & Region",
-   "t": "Gefährdungslage Trier: Polizei fasst Verdächtigen ++ Verdächtiger ist jordanischer Student ++ Trierer Weihnachtsmarkt öffnet wieder ++"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Lehrkräftepreis: Diese Projekte und Lehrkräfte wurden ausgezeichnet"
-  },
-  {
-   "c": "Welt",
-   "t": "Schweden: Kristersson wird wieder Ministerpräsident"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Mehr Geld für Metall- und Elektroindustrie im Tarifgebiet Mitte"
+   "t": "Gefährdungslage Trier: Polizei fasst Verdächtigen ++ Trierer Weihnachtsmarkt öffnet wieder ++"
   },
   {
    "c": "Deutschland",
@@ -31,7 +19,19 @@
   },
   {
    "c": "Welt",
-   "t": "USA melden Zerstörung von iranischer Seedrohne"
+   "t": "Fünfter Kriegswinter in der Ukraine: \"Wir sind nicht vorbereitet genug\""
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Mehr Geld für Metall- und Elektroindustrie im Tarifgebiet Mitte"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Die Rente wird zu einer Frage des Vertrauens"
+  },
+  {
+   "c": "Welt",
+   "t": "\"Libyen-Affäre\": Haftstrafe gegen Frankreichs Ex-Präsident Sarkozy bestätigt"
   },
   {
    "c": "Mainz & Region",
@@ -39,11 +39,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Sachsen-Anhalt: SPD, Linke und Grüne planen Protest gegen Siegmund-Wahl"
+   "t": "Mit Motivation zu guten Leistungen"
   },
   {
    "c": "Welt",
-   "t": "Prozess in Den Haag: Duterte plädiert auf nicht schuldig"
+   "t": "Schweden: Kristersson wird wieder Ministerpräsident"
   },
   {
    "c": "Mainz & Region",
@@ -51,11 +51,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "FDP-Vorstand kippt Brandmauer zur AfD bei Abstimmungen"
+   "t": "Lehrkräftepreis: Diese Projekte und Lehrkräfte wurden ausgezeichnet"
   },
   {
    "c": "Welt",
-   "t": "Flucht über das Meer: Migranten steuern wieder vermehrt die Kanaren an"
+   "t": "USA melden Zerstörung von iranischer Seedrohne"
   },
   {
    "c": "Mainz & Region",
@@ -63,7 +63,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Unionsfraktionschef Frei kritisiert Rentenentwurf des Arbeitsministeriums"
+   "t": "Sachsen-Anhalt: SPD, Linke und Grüne planen Protest gegen Siegmund-Wahl"
   },
   {
    "c": "Welt",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-11-30T15:37:23.256+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1130/TV-20261130-1531-4900.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1130/AU-20261130-1532-4000.mp3",
+  "date": "2026-11-30T18:36:34.372+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1130/TV-20261130-1831-5400.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1130/AU-20261130-1832-3900.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
