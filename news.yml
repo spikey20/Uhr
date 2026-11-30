@@ -1,0 +1,25 @@
+name: Nachrichten aktualisieren
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  nachrichten:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Schlagzeilen abholen
+        run: python3 fetch_news.py
+
+      - name: Speichern
+        run: |
+          git config user.name "Nachrichten-Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add news.json
+          git diff --cached --quiet || (git commit -m "Nachrichten aktualisiert" && git push)
