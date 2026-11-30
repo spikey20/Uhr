@@ -55,22 +55,96 @@ body.night #app { opacity: 0.5; }
 .day .dt { font-size: 3vmin; white-space: nowrap; }
 .day .dt span { color: #8896a1; }
 
+/* Schlagzeilen: drei Spalten, die Meldungen wechseln alle 20 Sekunden */
+#news {
+  -webkit-flex: none; flex: none;
+  margin-top: 2vmin; padding-top: 2.4vmin; border-top: 1px solid #202b34;
+}
+#cols { display: -webkit-flex; display: flex; -webkit-transition: opacity 0.4s; transition: opacity 0.4s; }
+#cols.fade { opacity: 0; }
+.ncol { -webkit-flex: 1; flex: 1; min-width: 0; padding-right: 4vmin; }
+.ncol:last-child { padding-right: 0; }
+.nlabel { font-size: 2.1vmin; letter-spacing: 0.1em; text-transform: uppercase; color: #7fc8c0; }
+.nhead {
+  margin-top: 1.2vmin; height: 6.5vmin; overflow: hidden;
+  font-size: 2.6vmin; line-height: 1.25; color: #e9eef2;
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2;
+}
+.nmsg { font-size: 2.6vmin; color: #8896a1; }
+
+/* Knopf für die Tagesschau in 100 Sekunden */
+#tsbtn {
+  display: -webkit-inline-flex; display: inline-flex; -webkit-align-items: center; align-items: center;
+  margin-top: 4vmin; padding: 1.8vmin 3.8vmin 1.8vmin 3.2vmin;
+  font-family: inherit; font-size: 3vmin; color: #7fc8c0; background: transparent;
+  border: 2px solid #7fc8c0; border-radius: 10vmin; cursor: pointer;
+}
+#tsbtn:active { background: #16262a; }
+#tsbtn svg { width: 3.2vmin; height: 3.2vmin; margin-right: 1.6vmin; -webkit-flex: none; flex: none; }
+
+/* Abspielfläche über der ganzen Seite */
+#player {
+  display: none; position: fixed; left: 0; top: 0; right: 0; bottom: 0; z-index: 10;
+  background: #05080b; color: #e9eef2;
+  -webkit-flex-direction: column; flex-direction: column;
+}
+#player.open { display: -webkit-flex; display: flex; }
+#phead {
+  display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center;
+  -webkit-justify-content: space-between; justify-content: space-between;
+  padding: 2.5vmin 4vmin;
+}
+#ptitle { font-size: 3.2vmin; }
+#psub { font-size: 2.3vmin; color: #8896a1; margin-top: 0.6vmin; }
+#pclose {
+  font-family: inherit; font-size: 3vmin; color: #e9eef2; background: transparent; cursor: pointer;
+  border: 2px solid #5f6d78; border-radius: 10vmin; padding: 1.6vmin 3.6vmin;
+}
+#pbody {
+  -webkit-flex: 1; flex: 1; min-height: 0;
+  display: -webkit-flex; display: flex; -webkit-flex-direction: column; flex-direction: column;
+  -webkit-align-items: center; align-items: center; -webkit-justify-content: center; justify-content: center;
+  padding: 0 2vmin 2vmin;
+}
+#vid { display: none; max-width: 100%; max-height: 100%; background: #000; }
+#aud { display: none; width: 80%; }
+#pmsg { display: none; font-size: 2.8vmin; line-height: 1.5; color: #8896a1; text-align: center; padding: 3vmin 6vmin 0; }
+#pmsg a { color: #7fc8c0; }
+#player.video #vid { display: block; }
+#player.audio #aud { display: block; }
+#player.audio #pmsg, #player.fallback #pmsg { display: block; }
+
 /* Fußzeile */
 #foot {
   display: -webkit-flex; display: flex; -webkit-justify-content: space-between; justify-content: space-between;
   font-size: 2.1vmin; color: #5f6d78; padding-top: 2vmin;
 }
+#status { text-align: right; padding-left: 3vmin; }
 #status.warn { color: #d9a45b; }
 
 @media (orientation: portrait) {
   #main { -webkit-flex-direction: column; flex-direction: column; -webkit-justify-content: space-around; justify-content: space-around; }
   #left, #right { -webkit-flex: none; flex: none; width: 100%; }
   #left { text-align: center; }
-  #hm { font-size: 31vw; }
-  #sec { font-size: 8vw; }
-  #right { border-left: 0; border-top: 1px solid #202b34; padding: 5vmin 0 0; margin: 0; }
+  #app { padding-top: 3vmin; }
+  #hm { font-size: 27vw; }
+  #sec { font-size: 7vw; }
+  #tsbtn { margin-top: 3vmin; }
+  #right { border-left: 0; border-top: 1px solid #202b34; padding: 3vmin 0 0; margin: 0; }
   #now { -webkit-justify-content: center; justify-content: center; }
   #cond, #details { text-align: center; }
+  #d3 { display: none; }
+  #days { margin-top: 2.5vmin; padding-top: 2vmin; }
+  .day .di { width: 6.5vmin; height: 6.5vmin; margin: 0.8vmin auto; }
+  #news { margin-top: 1vmin; padding-top: 1.6vmin; }
+  #cols { -webkit-flex-direction: column; flex-direction: column; }
+  .ncol {
+    display: -webkit-flex; display: flex; -webkit-align-items: flex-start; align-items: flex-start;
+    padding-right: 0; margin-bottom: 1.6vmin;
+  }
+  .ncol:last-child { margin-bottom: 0; }
+  .nlabel { -webkit-flex: none; flex: none; width: 21vmin; padding-top: 0.5vmin; font-size: 2vmin; }
+  .nhead { -webkit-flex: 1; flex: 1; min-width: 0; margin-top: 0; font-size: 3vmin; height: 7.5vmin; }
 }
 </style>
 </head>
@@ -81,6 +155,7 @@ body.night #app { opacity: 0.5; }
       <div id="time"><span id="hm">--:--</span><span id="sec">--</span></div>
       <div id="date">&nbsp;</div>
       <div id="kw">&nbsp;</div>
+      <button id="tsbtn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg>Tagesschau in 100 Sekunden</button>
     </div>
     <div id="right">
       <div id="now">
@@ -96,9 +171,22 @@ body.night #app { opacity: 0.5; }
       <div id="days"></div>
     </div>
   </div>
+  <div id="news"><div id="cols"><div class="nmsg">Nachrichten werden geladen &hellip;</div></div></div>
   <div id="foot">
     <span id="place">Mainz &middot; 55122</span>
     <span id="status"></span>
+  </div>
+</div>
+
+<div id="player">
+  <div id="phead">
+    <div><div id="ptitle">tagesschau in 100 Sekunden</div><div id="psub"></div></div>
+    <button id="pclose" type="button">Schließen</button>
+  </div>
+  <div id="pbody">
+    <video id="vid" controls playsinline webkit-playsinline preload="auto"></video>
+    <audio id="aud" controls preload="auto"></audio>
+    <div id="pmsg"></div>
   </div>
 </div>
 
@@ -239,11 +327,19 @@ body.night #app { opacity: 0.5; }
   var hasData = false;
   var retryTimer = null;
 
-  function setStatus(text, warn) {
+  /* Die Fußzeile rechts zeigt den Stand von Wetter und Nachrichten */
+  var wText = '', wWarn = false, nText = '', nWarn = false;
+
+  function renderStatus() {
+    var parts = [];
+    if (wText) { parts.push(wText); }
+    if (nText) { parts.push(nText); }
     var s = el('status');
-    s.textContent = text;
-    s.className = warn ? 'warn' : '';
+    s.textContent = parts.join(' · ');
+    s.className = (wWarn || nWarn) ? 'warn' : '';
   }
+  function setStatus(text, warn) { wText = text; wWarn = warn; renderStatus(); }
+  function setNewsStatus(text, warn) { nText = text; nWarn = warn; renderStatus(); }
 
   function render(d) {
     var c = d.current, dy = d.daily;
@@ -304,13 +400,224 @@ body.night #app { opacity: 0.5; }
     x.send();
   }
 
+  /* ---------- Nachrichten ---------- */
+  /* news.json liegt neben dieser Seite und wird alle 30 Minuten per GitHub Actions erneuert. */
+  var NEWS_URL = 'news.json';
+  var NEWS_REFRESH_MS = 10 * 60 * 1000;
+  var newsShown = '';
+  var newsLoaded = false;
+
+  function esc(s) {
+    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  /* Schlagzeilen nach Gruppe: Deutschland, Welt, Mainz & Region.
+     Pro Spalte erscheinen 2 Meldungen (im Hochformat 1), alle 20 Sekunden die nächsten. */
+  var groups = [];
+  var pageNo = 0;
+  var PAGE_MS = 20 * 1000;
+
+  function perColumn() { return (window.innerHeight > window.innerWidth) ? 1 : 2; }
+
+  function columnsHtml() {
+    var per = perColumn();
+    var out = '';
+    for (var g = 0; g < groups.length; g++) {
+      var list = groups[g].items;
+      out += '<div class="ncol"><div class="nlabel">' + esc(groups[g].name) + '</div>';
+      for (var k = 0; k < per && k < list.length; k++) {
+        out += '<div class="nhead">' + esc(list[(pageNo * per + k) % list.length]) + '</div>';
+      }
+      out += '</div>';
+    }
+    return out;
+  }
+
+  function showMessage(text) {
+    groups = [];
+    el('cols').className = '';
+    el('cols').innerHTML = '<div class="nmsg">' + esc(text) + '</div>';
+  }
+
+  function setNews(items) {
+    var order = [], map = {};
+    for (var i = 0; i < items.length; i++) {
+      var c = items[i].c;
+      if (!map[c]) { map[c] = []; order.push(c); }
+      map[c].push(items[i].t);
+    }
+    groups = [];
+    for (var j = 0; j < order.length; j++) { groups.push({ name: order[j], items: map[order[j]] }); }
+    pageNo = 0;
+    el('cols').className = '';
+    el('cols').innerHTML = columnsHtml();
+  }
+
+  /* Blendet aus, tauscht die Meldungen und blendet wieder ein */
+  function nextPage() {
+    if (!groups.length) { return; }
+    var per = perColumn();
+    var more = false;
+    for (var g = 0; g < groups.length; g++) { if (groups[g].items.length > per) { more = true; } }
+    if (!more) { return; }
+    var cols = el('cols');
+    cols.className = 'fade';
+    setTimeout(function () {
+      pageNo++;
+      cols.innerHTML = columnsHtml();
+      cols.className = '';
+    }, 450);
+  }
+
+  /* ---------- Tagesschau in 100 Sekunden ---------- */
+  var ts = null;                                   /* kommt aus news.json */
+  var TS_SEITE = 'https://www.tagesschau.de/tagesschau_in_100_sekunden/';
+  var player = el('player');
+  var vid = el('vid');
+  var aud = el('aud');
+
+  function tsDate(iso) {
+    if (!iso) { return ''; }
+    var d = new Date(iso);
+    if (isNaN(d.getTime())) { return ''; }
+    var t = pad(d.getHours()) + ':' + pad(d.getMinutes()) + ' Uhr';
+    var n = new Date();
+    if (d.getFullYear() === n.getFullYear() && d.getMonth() === n.getMonth() && d.getDate() === n.getDate()) {
+      return 'Heute, ' + t;
+    }
+    return TAGE_KURZ[d.getDay()] + ', ' + d.getDate() + '.' + (d.getMonth() + 1) + '., ' + t;
+  }
+
+  function isOpen() { return player.className.indexOf('open') !== -1; }
+
+  function mediaPlay(m) {
+    try {
+      var pr = m.play();
+      if (pr && pr.catch) { pr.catch(function () { /* dann über die Bedienelemente starten */ }); }
+    } catch (e) { /* ohne Autostart weiter */ }
+  }
+
+  function pageLink() {
+    var url = (ts && ts.page) || TS_SEITE;
+    return '<a href="' + esc(url) + '" target="_blank" rel="noopener">Auf tagesschau.de ansehen</a>';
+  }
+
+  function showMode(mode, message) {
+    player.className = 'open ' + mode;
+    el('pmsg').innerHTML = message || '';
+  }
+
+  function startAudio() {
+    showMode('audio', 'Zu dieser Folge gibt es gerade nur den Ton.<br>' + pageLink());
+    aud.src = ts.audio;
+    aud.load();
+    mediaPlay(aud);
+  }
+
+  function openPlayer() {
+    el('ptitle').textContent = (ts && ts.title) || 'tagesschau in 100 Sekunden';
+    el('psub').textContent = ts ? tsDate(ts.date) : '';
+    if (ts && ts.video) {
+      showMode('video', '');
+      vid.src = ts.video;
+      vid.load();
+      mediaPlay(vid);
+    } else if (ts && ts.audio) {
+      startAudio();
+    } else {
+      showMode('fallback', 'Die Sendung ist gerade nicht abrufbar.<br>' + pageLink());
+    }
+  }
+
+  function closePlayer() {
+    player.className = '';
+    try { vid.pause(); aud.pause(); } catch (e) { /* egal */ }
+    vid.removeAttribute('src');
+    aud.removeAttribute('src');
+    try { vid.load(); aud.load(); } catch (e2) { /* egal */ }
+  }
+
+  /* Lässt sich das Video nicht abspielen, kommt der Ton, sonst ein Hinweis mit Link */
+  vid.addEventListener('error', function () {
+    if (!isOpen() || player.className.indexOf('video') === -1) { return; }
+    if (ts && ts.audio) { startAudio(); }
+    else { showMode('fallback', 'Das Video lässt sich auf diesem Gerät nicht abspielen.<br>' + pageLink()); }
+  });
+  aud.addEventListener('error', function () {
+    if (!isOpen() || player.className.indexOf('audio') === -1) { return; }
+    showMode('fallback', 'Die Sendung lässt sich auf diesem Gerät nicht abspielen.<br>' + pageLink());
+  });
+
+  /* Nach dem Ende geht es von selbst zurück zur Uhr */
+  function endedSoon() { setTimeout(function () { if (isOpen()) { closePlayer(); } }, 1500); }
+  vid.addEventListener('ended', endedSoon);
+  aud.addEventListener('ended', endedSoon);
+  el('tsbtn').addEventListener('click', openPlayer);
+  el('pclose').addEventListener('click', closePlayer);
+
+  function loadNews() {
+    var done = false;
+    var x = new XMLHttpRequest();
+
+    function fail() {
+      if (done) { return; }
+      done = true;
+      if (newsLoaded) {
+        setNewsStatus('Nachrichten nicht erreichbar', true);
+      } else {
+        showMessage('Nachrichten momentan nicht verfügbar');
+        setNewsStatus('', false);
+      }
+    }
+
+    x.open('GET', NEWS_URL + '?t=' + Math.floor(new Date().getTime() / 300000), true);
+    x.timeout = 20000;
+    x.ontimeout = fail;
+    x.onerror = fail;
+    x.onreadystatechange = function () {
+      if (x.readyState !== 4 || done) { return; }
+      if (x.status !== 200 && x.status !== 0) { fail(); return; }
+      var data;
+      try {
+        data = JSON.parse(x.responseText);
+        if (!data.items || !data.items.length) { throw new Error('leer'); }
+      } catch (e) { fail(); return; }
+      done = true;
+      newsLoaded = true;
+      var key = x.responseText;
+      if (key !== newsShown) {
+        newsShown = key;
+        ts = data.ts100 || null;
+        setNews(data.items);
+      }
+      var u = new Date(data.updated);
+      if (isNaN(u.getTime())) {
+        setNewsStatus('', false);
+      } else {
+        setNewsStatus('Nachrichten Stand ' + pad(u.getHours()) + ':' + pad(u.getMinutes()), false);
+      }
+    };
+    x.send();
+  }
+
   tick();
   loadWeather();
   setInterval(loadWeather, REFRESH_MS);
+  loadNews();
+  setInterval(loadNews, NEWS_REFRESH_MS);
+  setInterval(nextPage, PAGE_MS);
+  window.addEventListener('resize', function () {
+    if (groups.length) { el('cols').innerHTML = columnsHtml(); }
+  });
 
   /* Einmal antippen schaltet den Vollbildmodus ein, nochmal antippen schaltet ihn aus.
      Ob das klappt, entscheidet der Browser. */
-  function toggleFullscreen() {
+  function toggleFullscreen(e) {
+    var n = e && e.target;
+    while (n && n !== document) {
+      if (n.id === 'tsbtn' || n.id === 'player') { return; }
+      n = n.parentNode;
+    }
     var de = document.documentElement;
     var enter = de.requestFullscreen || de.webkitRequestFullscreen || de.mozRequestFullScreen || de.msRequestFullscreen;
     var leave = document.exitFullscreen || document.webkitExitFullscreen || document.mozCancelFullScreen || document.msExitFullscreen;
@@ -324,7 +631,7 @@ body.night #app { opacity: 0.5; }
 
   /* Nach dem Aufwecken des Tablets sofort neu laden */
   document.addEventListener('visibilitychange', function () {
-    if (!document.hidden) { loadWeather(); }
+    if (!document.hidden) { loadWeather(); loadNews(); }
   });
 })();
 </script>
