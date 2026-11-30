@@ -1,25 +1,25 @@
 {
- "updated": "2026-11-30T14:21:16Z",
+ "updated": "2026-11-30T15:35:56Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Mit Motivation zu guten Leistungen"
+  },
+  {
+   "c": "Welt",
+   "t": "\"Libyen-Affäre\": Haftstrafe gegen Frankreichs Ex-Präsident Sarkozy bestätigt"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Gefährdungslage Trier: Polizei sucht nach 22-jährigem Studenten ++ Weihnachtsmarkt geschlossen ++ Menschen sollen Innenstadt meiden ++"
+  },
   {
    "c": "Deutschland",
    "t": "Lehrkräftepreis: Diese Projekte und Lehrkräfte wurden ausgezeichnet"
   },
   {
    "c": "Welt",
-   "t": "USA melden Zerstörung von iranischer Seedrohne"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Gefährdungslage - Trierer Weihnachtsmarkt geschlossen ++ Menschen sollen Innenstadt meiden ++ Polizei vor Ort ++"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Hinweis auf Gefährdungslage: Polizei schließt Weihnachtsmarkt in Trier"
-  },
-  {
-   "c": "Welt",
-   "t": "Prozess in Den Haag: Duterte plädiert auf nicht schuldig"
+   "t": "Schweden: Kristersson wird wieder Ministerpräsident"
   },
   {
    "c": "Mainz & Region",
@@ -27,11 +27,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Sachsen-Anhalt: SPD, Linke und Grüne planen Protest gegen Siegmund-Wahl"
+   "t": "Hinweis auf Gefährdungslage: Polizei schließt Weihnachtsmarkt in Trier"
   },
   {
    "c": "Welt",
-   "t": "Flucht über das Meer: Migranten steuern wieder vermehrt die Kanaren an"
+   "t": "USA melden Zerstörung von iranischer Seedrohne"
   },
   {
    "c": "Mainz & Region",
@@ -39,11 +39,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "FDP-Vorstand kippt Brandmauer zur AfD bei Abstimmungen"
+   "t": "Sachsen-Anhalt: SPD, Linke und Grüne planen Protest gegen Siegmund-Wahl"
   },
   {
    "c": "Welt",
-   "t": "Nach Wahlniederlage in Spanien: Sánchez tritt als Parteichef zurück"
+   "t": "Prozess in Den Haag: Duterte plädiert auf nicht schuldig"
   },
   {
    "c": "Mainz & Region",
@@ -51,11 +51,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Unionsfraktionschef Frei kritisiert Rentenentwurf des Arbeitsministeriums"
+   "t": "FDP-Vorstand kippt Brandmauer zur AfD bei Abstimmungen"
   },
   {
    "c": "Welt",
-   "t": "Taiwan: Rückenwind für Präsident Lai, ein Dämpfer für Peking?"
+   "t": "Flucht über das Meer: Migranten steuern wieder vermehrt die Kanaren an"
   },
   {
    "c": "Mainz & Region",
@@ -63,11 +63,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Schuster bleibt Präsident des Zentralrats der Juden"
+   "t": "Unionsfraktionschef Frei kritisiert Rentenentwurf des Arbeitsministeriums"
   },
   {
    "c": "Welt",
-   "t": "Frankreich: Tränengas-Einsatz offenbar mit schweren Folgen für Frauen"
+   "t": "Nach Wahlniederlage in Spanien: Sánchez tritt als Parteichef zurück"
   },
   {
    "c": "Mainz & Region",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-11-30T15:06:19.472+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1130/TV-20261130-1503-5800.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1130/AU-20261130-1504-5000.mp3",
+  "date": "2026-11-30T15:37:23.256+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1130/TV-20261130-1531-4900.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1130/AU-20261130-1532-4000.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
