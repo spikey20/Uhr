@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:38:36Z",
+ "updated": "2026-12-01T17:43:42Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,7 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "EGMR: Russland entzog ukrainischen Kindern Freiheit und Identität"
+   "t": "Europäer wollen Evakuierung kranker Kinder aus Gaza unterstützen"
   },
   {
    "c": "Mainz & Region",
@@ -19,7 +19,7 @@
   },
   {
    "c": "Welt",
-   "t": "Kampfabstimmung um Demokraten-Führung im US-Senat"
+   "t": "US-Demokraten wählen Schumer zum Mehrheitsführer im Senat"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "Kampf gegen HIV in Kenia: Eine Spritze macht Hoffnung"
+   "t": "UN-Bericht wirft Israel Kriegsverbrechen im Libanon vor"
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Krieg gegen die Ukraine: Russland greift massiv Brücken an"
+   "t": "EGMR: Russland entzog ukrainischen Kindern Freiheit und Identität"
   },
   {
    "c": "Mainz & Region",
@@ -55,11 +55,11 @@
   },
   {
    "c": "Welt",
-   "t": "Niederlage für Trump: US-Gericht verbietet Tiefseebergbau-Auktion"
+   "t": "Kampfabstimmung um Demokraten-Führung im US-Senat"
   },
   {
    "c": "Mainz & Region",
-   "t": "Warum HIV heute kein Todesurteil mehr ist, aber die Scham bleibt"
+   "t": "Weltmeistertitel für den Roten Hang bei Nierstein"
   },
   {
    "c": "Deutschland",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-01T10:48:06.666+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1201/TV-20261201-1045-2800.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1201/AU-20261201-1628-2800.mp3",
+  "date": "2026-12-01T16:47:31.397+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1201/TV-20261201-1627-0300.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1201/AU-20261201-1839-0700.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
