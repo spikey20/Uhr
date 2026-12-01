@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-01T08:07:40Z",
+ "updated": "2026-12-01T10:59:37Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Krankenkassen erneuern Klagen im Streit um Grundsicherung"
+  },
+  {
+   "c": "Welt",
+   "t": "Niederlage für Trump: US-Gericht verbietet Tiefseebergbau-Auktion"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Zwischen Erleichterung und Trauer: Was nach dem Großeinsatz in Trier bekannt ist"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Vorbild Schweiz - Böllerverbot auch in Deutschland?"
+  },
+  {
+   "c": "Welt",
+   "t": "Nordkoreas Machthaber Kim zu Staatsbesuch in Peking"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Angst vor Weihnachtsmärkten: Warum Bedrohungen wie in Trier und Bühl uns verunsichern"
+  },
   {
    "c": "Deutschland",
    "t": "Schweigen nach Rentengesprächen im Kanzleramt"
@@ -11,7 +35,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "++ Nach Festnahme in Trier: Weihnachtsmarkt und Ämter sollen heute wieder öffnen ++ Tödlicher Unfall im Hunsrück ++ Welt-Aids-Tag ++"
+   "t": "Warum HIV heute kein Todesurteil mehr ist, aber die Scham bleibt"
   },
   {
    "c": "Deutschland",
@@ -23,7 +47,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Gefährdungslage Trier: Verdächtiger ist festgenommen ++ Drohvideo kursierte im Internet ++ Weihnachtsmarkt soll wieder öffnen ++"
+   "t": "Begeisterung ist ansteckend - Lehrerin aus Kaiserslautern erhält Auszeichnung"
   },
   {
    "c": "Deutschland",
@@ -35,35 +59,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Warum HIV heute kein Todesurteil mehr ist, aber die Scham bleibt"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Die Rente wird zu einer Frage des Vertrauens"
-  },
-  {
-   "c": "Welt",
-   "t": "Sechs Tote bei US-Angriff auf Boot in der Karibik"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Begeisterung ist ansteckend - Lehrerin aus Kaiserslautern erhält Auszeichnung"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Mit Motivation zu guten Leistungen"
-  },
-  {
-   "c": "Welt",
-   "t": "Vereinte Nationen: Rennen um Guterres-Nachfolge weiter offen"
-  },
-  {
-   "c": "Mainz & Region",
    "t": "Rechtsextremismus in Rheinhessen: Neue Webseite online"
   },
   {
    "c": "Deutschland",
-   "t": "Lehrkräftepreis: Diese Projekte und Lehrkräfte wurden ausgezeichnet"
+   "t": "Die Rente wird zu einer Frage des Vertrauens"
   },
   {
    "c": "Welt",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-01T09:06:51.741+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1201/TV-20261201-0904-3700.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1201/AU-20261201-0905-3500.mp3",
+  "date": "2026-12-01T10:48:06.666+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1201/TV-20261201-1045-2800.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1201/AU-20261201-1046-2200.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
