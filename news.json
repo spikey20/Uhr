@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-01T13:09:50Z",
+ "updated": "2026-12-01T15:38:36Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Terrorverdacht in Trier: Viel Aufregung um wenig"
+   "t": "Wahl des Regierungschefs: Überparteiliche Kandidaten in Sachsen-Anhalt gesucht"
   },
   {
    "c": "Welt",
-   "t": "Niederlage für Trump: US-Gericht verbietet Tiefseebergbau-Auktion"
+   "t": "EGMR: Russland entzog ukrainischen Kindern Freiheit und Identität"
   },
   {
    "c": "Mainz & Region",
-   "t": "Zwischen Erleichterung und Trauer: Was nach dem Großeinsatz in Trier bekannt ist"
+   "t": "Austauschstudent in U-Haft: Was nach dem Großeinsatz in Trier bekannt ist"
   },
   {
    "c": "Deutschland",
-   "t": "Krankenkassen erneuern Klagen im Streit um Grundsicherung"
+   "t": "Welt-Aids-Tag: Tabu trotz guter Therapie-Möglichkeiten"
   },
   {
    "c": "Welt",
-   "t": "Nordkoreas Machthaber Kim zu Staatsbesuch in Peking"
+   "t": "Kampfabstimmung um Demokraten-Führung im US-Senat"
   },
   {
    "c": "Mainz & Region",
@@ -27,23 +27,23 @@
   },
   {
    "c": "Deutschland",
-   "t": "Vorbild Schweiz - Böllerverbot auch in Deutschland?"
+   "t": "Regierungskreise: Koalition wohl einig bei Frührente"
   },
   {
    "c": "Welt",
-   "t": "Sturm in Los Angeles - Behörden warnen vor schweren Überschwemmungen"
+   "t": "Kampf gegen HIV in Kenia: Eine Spritze macht Hoffnung"
   },
   {
    "c": "Mainz & Region",
-   "t": "Warum HIV heute kein Todesurteil mehr ist, aber die Scham bleibt"
+   "t": "Warum die Bahn auf der rechten Rheinseite Züge und Busse parallel einsetzen will"
   },
   {
    "c": "Deutschland",
-   "t": "Schweigen nach Rentengesprächen im Kanzleramt"
+   "t": "Terrorverdacht in Trier: Vorbildlich reagiert, wenig gefunden"
   },
   {
    "c": "Welt",
-   "t": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen"
+   "t": "Krieg gegen die Ukraine: Russland greift massiv Brücken an"
   },
   {
    "c": "Mainz & Region",
@@ -51,34 +51,34 @@
   },
   {
    "c": "Deutschland",
-   "t": "Warum der Bund für Corona-Impfschäden haftet"
+   "t": "Krankenkassen erneuern Klagen im Streit um Grundsicherung"
   },
   {
    "c": "Welt",
-   "t": "HIV in Russland: Immer mehr Infizierte - keine Aufklärung"
+   "t": "Niederlage für Trump: US-Gericht verbietet Tiefseebergbau-Auktion"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Warum HIV heute kein Todesurteil mehr ist, aber die Scham bleibt"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Vorbild Schweiz - Böllerverbot auch in Deutschland?"
+  },
+  {
+   "c": "Welt",
+   "t": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen"
   },
   {
    "c": "Mainz & Region",
    "t": "Rechtsextremismus in Rheinhessen: Neue Webseite online"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Innenstadt von Trier: Stundenlange Gefährdungslage - Gesuchter festgenommen"
-  },
-  {
-   "c": "Welt",
-   "t": "Nach Anschlägen: Estland schließt die Grenze zu Russland"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Brand in Oppenheim: Frau stirbt bei Feuer in Einfamilienhaus"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
   "date": "2026-12-01T10:48:06.666+01:00",
   "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1201/TV-20261201-1045-2800.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1201/AU-20261201-1046-2200.mp3",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1201/AU-20261201-1628-2800.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
