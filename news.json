@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-01T19:45:15Z",
+ "updated": "2026-12-01T21:49:24Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Reaktionen auf Ford-Produktionsstopp in Köln: \"Die Entscheidung von Ford ist bitter\""
+  },
+  {
+   "c": "Welt",
+   "t": "Viele Tote bei Bootsunglück vor Mauretanien befürchtet"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Austauschstudent in U-Haft: Was nach dem Großeinsatz in Trier bekannt ist"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Partei legt Papier mit 111 Thesen vor: Rückt die SPD nach links?"
+  },
+  {
+   "c": "Welt",
+   "t": "Xi empfängt Kim in Peking: Mit militärischen Ehren für die sozialistische Sache"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Angst vor Weihnachtsmärkten: Warum Bedrohungen wie in Trier und Bühl uns verunsichern"
+  },
   {
    "c": "Deutschland",
    "t": "Wahl des Regierungschefs: Überparteiliche Kandidaten in Sachsen-Anhalt gesucht"
@@ -11,7 +35,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Austauschstudent in U-Haft: Was nach dem Großeinsatz in Trier bekannt ist"
+   "t": "Warum die Bahn auf der rechten Rheinseite Züge und Busse parallel einsetzen will"
   },
   {
    "c": "Deutschland",
@@ -23,7 +47,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Angst vor Weihnachtsmärkten: Warum Bedrohungen wie in Trier und Bühl uns verunsichern"
+   "t": "Fehlt der BUGA 2029 die große Vision?"
   },
   {
    "c": "Deutschland",
@@ -35,35 +59,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Warum die Bahn auf der rechten Rheinseite Züge und Busse parallel einsetzen will"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Terrorverdacht in Trier: Vorbildlich reagiert, wenig gefunden"
-  },
-  {
-   "c": "Welt",
-   "t": "UN-Bericht wirft Israel Kriegsverbrechen im Libanon vor"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Fehlt der BUGA 2029 die große Vision?"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Krankenkassen erneuern Klagen im Streit um Grundsicherung"
-  },
-  {
-   "c": "Welt",
-   "t": "EGMR: Russland entzog ukrainischen Kindern Freiheit und Identität"
-  },
-  {
-   "c": "Mainz & Region",
    "t": "Weltmeistertitel für den Roten Hang bei Nierstein"
   },
   {
    "c": "Deutschland",
-   "t": "Vorbild Schweiz - Böllerverbot auch in Deutschland?"
+   "t": "Terrorverdacht in Trier: Vorbildlich reagiert, wenig gefunden"
   },
   {
    "c": "Welt",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-01T18:40:08.701+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1201/TV-20261201-1838-2100.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1201/AU-20261201-1839-0700.mp3",
+  "date": "2026-12-01T22:05:40.969+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1201/TV-20261201-2152-2800.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1201/AU-20261201-2153-1800.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
