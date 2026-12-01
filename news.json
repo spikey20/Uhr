@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:41:39Z",
+ "updated": "2026-12-01T08:07:40Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,7 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "Sechs Tote bei US-Angriff auf Boot in der Karibik"
+   "t": "Sturm in Los Angeles - Behörden warnen vor schweren Überschwemmungen"
   },
   {
    "c": "Mainz & Region",
@@ -19,7 +19,7 @@
   },
   {
    "c": "Welt",
-   "t": "Vereinte Nationen: Rennen um Guterres-Nachfolge weiter offen"
+   "t": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "Nvidia-Chef Huang muss sich Fragen des US-Kongresses stellen"
+   "t": "HIV in Russland: Immer mehr Infizierte - keine Aufklärung"
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Nach Anschlägen: Estland schließt die Grenze zu Russland"
+   "t": "Sechs Tote bei US-Angriff auf Boot in der Karibik"
   },
   {
    "c": "Mainz & Region",
@@ -55,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "US-Gericht stoppt Militärhinrichtung von Attentäter vorerst"
+   "t": "Vereinte Nationen: Rennen um Guterres-Nachfolge weiter offen"
   },
   {
    "c": "Mainz & Region",
@@ -67,18 +67,18 @@
   },
   {
    "c": "Welt",
-   "t": "Polens Präsident Nawrocki stoppt Lockerung des Abtreibungsrechts"
+   "t": "Nach Anschlägen: Estland schließt die Grenze zu Russland"
   },
   {
    "c": "Mainz & Region",
-   "t": "Überfrierende Nässe und Nebel - Vorsicht im Straßenverkehr"
+   "t": "Geldwäsche-Razzia - Durchsuchungen in Rheinland-Pfalz"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-01T06:06:39.335+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1201/TV-20261201-0604-1000.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1201/AU-20261201-0604-5700.mp3",
+  "date": "2026-12-01T09:06:51.741+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1201/TV-20261201-0904-3700.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1201/AU-20261201-0905-3500.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
