@@ -1,37 +1,13 @@
 {
- "updated": "2026-12-02T06:36:01Z",
+ "updated": "2026-12-02T09:23:30Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Bundeskabinett berät über Spritpreisdeckel - wohl Einigung gefunden"
+   "t": "Wie sich die Länder auf eine AfD-Landesregierung vorbereiten"
   },
   {
    "c": "Welt",
-   "t": "US-Abgeordnete kritisieren Antworten des Nvidia-Chefs Huang"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "++ Neun Verletzte bei Brand ++ Arbeiter stürzt sieben Meter in die Tiefe ++ Motorradfahrer kommt ums Leben ++"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Reaktionen auf Ford-Produktionsstopp in Köln: \"Die Entscheidung von Ford ist bitter\""
-  },
-  {
-   "c": "Welt",
-   "t": "Krieg in der Ukraine: Künstliche Befruchtung mit Spermien Gefallener"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Neun Menschen werden bei Wohnungsbrand in Koblenz verletzt"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Partei legt Papier mit 111 Thesen vor: Rückt die SPD nach links?"
-  },
-  {
-   "c": "Welt",
-   "t": "Trauer um Börsenlegende: US-Investor Warren Buffett ist tot"
+   "t": "USA: John-Wayne-Flughafen nach Rassismusdebatte umbenannt"
   },
   {
    "c": "Mainz & Region",
@@ -39,11 +15,23 @@
   },
   {
    "c": "Deutschland",
-   "t": "Wahl des Regierungschefs: Überparteiliche Kandidaten in Sachsen-Anhalt gesucht"
+   "t": "Innenminister Dobrindt rechnet nicht mit generellem Böllerverbot"
   },
   {
    "c": "Welt",
-   "t": "USA: Heftiges Unwetter zieht über Süden Kaliforniens"
+   "t": "US-Abgeordnete kritisieren Antworten des Nvidia-Chefs Huang"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Neun Menschen werden bei Wohnungsbrand in Koblenz verletzt"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Bundeskabinett berät über Spritpreisdeckel - wohl Einigung gefunden"
+  },
+  {
+   "c": "Welt",
+   "t": "Krieg in der Ukraine: Künstliche Befruchtung mit Spermien Gefallener"
   },
   {
    "c": "Mainz & Region",
@@ -51,11 +39,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Welt-Aids-Tag: Tabu trotz guter Therapie-Möglichkeiten"
+   "t": "Reaktionen auf Ford-Produktionsstopp in Köln: \"Die Entscheidung von Ford ist bitter\""
   },
   {
    "c": "Welt",
-   "t": "Viele Tote bei Bootsunglück vor Mauretanien befürchtet"
+   "t": "USA: Heftiges Unwetter zieht über Süden Kaliforniens"
   },
   {
    "c": "Mainz & Region",
@@ -63,7 +51,19 @@
   },
   {
    "c": "Deutschland",
-   "t": "Regierungskreise: Koalition wohl einig bei Frührente"
+   "t": "Partei legt Papier mit 111 Thesen vor: Rückt die SPD nach links?"
+  },
+  {
+   "c": "Welt",
+   "t": "Viele Tote bei Bootsunglück vor Mauretanien befürchtet"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Weihnachtsgeschenke - Second-Hand, Regifting oder aus der Verschenkebox"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Wahl des Regierungschefs: Überparteiliche Kandidaten in Sachsen-Anhalt gesucht"
   },
   {
    "c": "Welt",
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Angst vor Weihnachtsmärkten: Warum Bedrohungen wie in Trier und Bühl uns verunsichern"
+   "t": "Fünf Tipps für Hundebesitzer gegen Stress und Angst vor Raketen und Böllern"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-02T07:06:52.918+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1202/TV-20261202-0705-1200.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1202/AU-20261202-0706-0300.mp3",
+  "date": "2026-12-02T09:34:44.167+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1202/TV-20261202-0933-1100.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1202/AU-20261202-0934-0000.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
