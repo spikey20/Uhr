@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T04:05:44Z",
+ "updated": "2026-12-02T06:36:01Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,15 +7,27 @@
   },
   {
    "c": "Welt",
-   "t": "USA: Heftiges Unwetter zieht über Süden Kaliforniens"
+   "t": "US-Abgeordnete kritisieren Antworten des Nvidia-Chefs Huang"
   },
   {
    "c": "Mainz & Region",
-   "t": "20-Jähriger stirbt nach Motorradunfall in Mülheim-Kärlich"
+   "t": "++ Neun Verletzte bei Brand ++ Arbeiter stürzt sieben Meter in die Tiefe ++ Motorradfahrer kommt ums Leben ++"
   },
   {
    "c": "Deutschland",
    "t": "Reaktionen auf Ford-Produktionsstopp in Köln: \"Die Entscheidung von Ford ist bitter\""
+  },
+  {
+   "c": "Welt",
+   "t": "Krieg in der Ukraine: Künstliche Befruchtung mit Spermien Gefallener"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Neun Menschen werden bei Wohnungsbrand in Koblenz verletzt"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Partei legt Papier mit 111 Thesen vor: Rückt die SPD nach links?"
   },
   {
    "c": "Welt",
@@ -27,7 +39,19 @@
   },
   {
    "c": "Deutschland",
-   "t": "Partei legt Papier mit 111 Thesen vor: Rückt die SPD nach links?"
+   "t": "Wahl des Regierungschefs: Überparteiliche Kandidaten in Sachsen-Anhalt gesucht"
+  },
+  {
+   "c": "Welt",
+   "t": "USA: Heftiges Unwetter zieht über Süden Kaliforniens"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "20-Jähriger stirbt nach Motorradunfall in Mülheim-Kärlich"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Welt-Aids-Tag: Tabu trotz guter Therapie-Möglichkeiten"
   },
   {
    "c": "Welt",
@@ -39,30 +63,6 @@
   },
   {
    "c": "Deutschland",
-   "t": "Wahl des Regierungschefs: Überparteiliche Kandidaten in Sachsen-Anhalt gesucht"
-  },
-  {
-   "c": "Welt",
-   "t": "Xi empfängt Kim in Peking: Mit militärischen Ehren für die sozialistische Sache"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Angst vor Weihnachtsmärkten: Warum Bedrohungen wie in Trier und Bühl uns verunsichern"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Welt-Aids-Tag: Tabu trotz guter Therapie-Möglichkeiten"
-  },
-  {
-   "c": "Welt",
-   "t": "Militante israelische Siedler greifen Kirchen im Westjordanland an"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Weihnachtsgeschenke - Second-Hand, Regifting oder aus der Verschenkebox"
-  },
-  {
-   "c": "Deutschland",
    "t": "Regierungskreise: Koalition wohl einig bei Frührente"
   },
   {
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Warum die Bahn auf der rechten Rheinseite Züge und Busse parallel einsetzen will"
+   "t": "Angst vor Weihnachtsmärkten: Warum Bedrohungen wie in Trier und Bühl uns verunsichern"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-02T04:54:53.681+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1202/TV-20261202-0452-4700.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1202/AU-20261202-0453-3400.mp3",
+  "date": "2026-12-02T07:06:52.918+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1202/TV-20261202-0705-1200.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1202/AU-20261202-0706-0300.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
