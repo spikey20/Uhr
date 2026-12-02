@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-02T01:34:53Z",
+ "updated": "2026-12-02T04:05:44Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Bundeskabinett berät über Spritpreisdeckel - wohl Einigung gefunden"
+  },
+  {
+   "c": "Welt",
+   "t": "USA: Heftiges Unwetter zieht über Süden Kaliforniens"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "20-Jähriger stirbt nach Motorradunfall in Mülheim-Kärlich"
+  },
   {
    "c": "Deutschland",
    "t": "Reaktionen auf Ford-Produktionsstopp in Köln: \"Die Entscheidung von Ford ist bitter\""
@@ -11,7 +23,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "20-Jähriger stirbt nach Motorradunfall in Mülheim-Kärlich"
+   "t": "Arbeiter stürzt am Eisenbahntunnel Enzweiler sieben Meter in die Tiefe"
   },
   {
    "c": "Deutschland",
@@ -47,7 +59,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Warum die Bahn auf der rechten Rheinseite Züge und Busse parallel einsetzen will"
+   "t": "Weihnachtsgeschenke - Second-Hand, Regifting oder aus der Verschenkebox"
   },
   {
    "c": "Deutschland",
@@ -55,30 +67,18 @@
   },
   {
    "c": "Welt",
-   "t": "Europäer wollen Evakuierung kranker Kinder aus Gaza unterstützen"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Weltmeistertitel für den Roten Hang bei Nierstein"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Terrorverdacht in Trier: Vorbildlich reagiert, wenig gefunden"
-  },
-  {
-   "c": "Welt",
    "t": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen"
   },
   {
    "c": "Mainz & Region",
-   "t": "Fehlt der BUGA 2029 die große Vision?"
+   "t": "Warum die Bahn auf der rechten Rheinseite Züge und Busse parallel einsetzen will"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-01T22:05:40.969+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1201/TV-20261201-2152-2800.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1201/AU-20261201-2153-1800.mp3",
+  "date": "2026-12-02T04:54:53.681+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1202/TV-20261202-0452-4700.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1202/AU-20261202-0453-3400.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
