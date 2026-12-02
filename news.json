@@ -1,13 +1,37 @@
 {
- "updated": "2026-12-02T11:42:57Z",
+ "updated": "2026-12-02T13:48:11Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Innenminister wollen leichtere Abschiebung Obdachloser"
+  },
+  {
+   "c": "Welt",
+   "t": "NATO-Außenminister zeigen zu Gipfelbeginn Geschlossenheit"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Immer weniger Straftäter in RLP werden rückfällig"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Kabinett bringt verschärften Spritpreisdeckel auf den Weg"
+  },
+  {
+   "c": "Welt",
+   "t": "Mehrere Tote bei russischem Angriff auf Busbahnhof in Charkiw"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Hygiene an Schulen: So sind die Regeln in RLP"
+  },
   {
    "c": "Deutschland",
    "t": "Kabinett billigt \"Gebäudetyp E\" - Bauen soll wieder billiger werden"
   },
   {
    "c": "Welt",
-   "t": "Mehrere Tote bei russischem Angriff auf Busbahnhof in Charkiw"
+   "t": "EU-Gesetz: Verbot von KI für Nacktbilder tritt in Kraft"
   },
   {
    "c": "Mainz & Region",
@@ -19,11 +43,11 @@
   },
   {
    "c": "Welt",
-   "t": "EU-Gesetz: Verbot von KI für Nacktbilder tritt in Kraft"
+   "t": "USA: John-Wayne-Flughafen nach Rassismusdebatte umbenannt"
   },
   {
    "c": "Mainz & Region",
-   "t": "Weihnachtsgeschenke - Second-Hand, Regifting oder aus der Verschenkebox"
+   "t": "Fliegerbombe in Ludwigshafen gefunden: Entschärfung noch heute"
   },
   {
    "c": "Deutschland",
@@ -31,11 +55,11 @@
   },
   {
    "c": "Welt",
-   "t": "USA: John-Wayne-Flughafen nach Rassismusdebatte umbenannt"
+   "t": "US-Abgeordnete kritisieren Antworten des Nvidia-Chefs Huang"
   },
   {
    "c": "Mainz & Region",
-   "t": "Fünf Tipps für Hundebesitzer gegen Stress und Angst vor Raketen und Böllern"
+   "t": "Weihnachtsgeschenke - Second-Hand, Regifting oder aus der Verschenkebox"
   },
   {
    "c": "Deutschland",
@@ -43,35 +67,11 @@
   },
   {
    "c": "Welt",
-   "t": "US-Abgeordnete kritisieren Antworten des Nvidia-Chefs Huang"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Austauschstudent in U-Haft: Was nach dem Großeinsatz in Trier bekannt ist"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Reaktionen auf Ford-Produktionsstopp in Köln: \"Die Entscheidung von Ford ist bitter\""
-  },
-  {
-   "c": "Welt",
-   "t": "Krieg in der Ukraine: Künstliche Befruchtung mit Spermien Gefallener"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Warum die Bahn auf der rechten Rheinseite Züge und Busse parallel einsetzen will"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Partei legt Papier mit 111 Thesen vor: Rückt die SPD nach links?"
-  },
-  {
-   "c": "Welt",
    "t": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen"
   },
   {
    "c": "Mainz & Region",
-   "t": "Arbeiter stürzt am Eisenbahntunnel Enzweiler sieben Meter in die Tiefe"
+   "t": "Warum die Bahn auf der rechten Rheinseite Züge und Busse parallel einsetzen will"
   }
  ],
  "ts100": {
