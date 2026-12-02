@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:05:17Z",
+ "updated": "2026-12-02T18:21:37Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,7 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "Papst verurteilt Angriffe auf Kirchen und Kloster im Westjordanland"
+   "t": "Eiseskälte in Bulgarien - und Tausende ohne Heizung und Warmwasser"
   },
   {
    "c": "Mainz & Region",
@@ -19,11 +19,11 @@
   },
   {
    "c": "Welt",
-   "t": "China hat laut US-Verteidigungsministerium neue Waffe im All getestet"
+   "t": "Sturmtief mit Starkregen setzt Flüchtlingscamps im Gazastreifen unter Wasser"
   },
   {
    "c": "Mainz & Region",
-   "t": "Großrazzia gegen Schwarzarbeit und illegales Glücksspiel in der Pfalz"
+   "t": "Warum sich viele auf dem Trierer Weihnachtsmarkt sicher fühlen"
   },
   {
    "c": "Deutschland",
@@ -31,11 +31,11 @@
   },
   {
    "c": "Welt",
-   "t": "Streichen die Taliban wirklich die Namen von Frauen?"
+   "t": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein"
   },
   {
    "c": "Mainz & Region",
-   "t": "Entwarnung in Ludwigshafen: Fliegerbombe in Rheingönheim ist entschärft"
+   "t": "Großrazzia gegen Schwarzarbeit und illegales Glücksspiel in der Pfalz"
   },
   {
    "c": "Deutschland",
@@ -43,11 +43,11 @@
   },
   {
    "c": "Welt",
-   "t": "NATO-Außenminister zeigen zu Gipfelbeginn Geschlossenheit"
+   "t": "Papst verurteilt Angriffe auf Kirchen und Kloster im Westjordanland"
   },
   {
    "c": "Mainz & Region",
-   "t": "Hygiene an Schulen: So sind die Regeln in RLP"
+   "t": "Entwarnung in Ludwigshafen: Fliegerbombe in Rheingönheim ist entschärft"
   },
   {
    "c": "Deutschland",
@@ -55,11 +55,11 @@
   },
   {
    "c": "Welt",
-   "t": "Mehrere Tote bei russischem Angriff auf Busbahnhof in Charkiw"
+   "t": "China hat laut US-Verteidigungsministerium neue Waffe im All getestet"
   },
   {
    "c": "Mainz & Region",
-   "t": "Geben RLP-Kommunen zu viel für die Schulreinigung aus?"
+   "t": "Hygiene an Schulen: So sind die Regeln in RLP"
   },
   {
    "c": "Deutschland",
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Winzer nutzen Rodungsprämie in Rheinland-Pfalz kaum"
+   "t": "Geben RLP-Kommunen zu viel für die Schulreinigung aus?"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-02T11:17:49.855+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1202/TV-20261202-1112-0700.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1202/AU-20261202-1112-5200.mp3",
+  "date": "2026-12-02T18:51:03.897+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1202/TV-20261202-1844-1400.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1202/AU-20261202-1845-0300.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
