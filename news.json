@@ -1,17 +1,41 @@
 {
- "updated": "2026-12-02T13:48:11Z",
+ "updated": "2026-12-02T16:05:17Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Berechnung von Wirtschaftsforschern: Spritpreisdeckel sorgt kaum für Entlastung"
+  },
+  {
+   "c": "Welt",
+   "t": "Papst verurteilt Angriffe auf Kirchen und Kloster im Westjordanland"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Ahr-Flut: Ministerium will Ex-Landrat Pföhler das Ruhegehalt streichen"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Widerstand gegen intransparentes KI-Rechenzentrum regt sich"
+  },
+  {
+   "c": "Welt",
+   "t": "China hat laut US-Verteidigungsministerium neue Waffe im All getestet"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Großrazzia gegen Schwarzarbeit und illegales Glücksspiel in der Pfalz"
+  },
   {
    "c": "Deutschland",
    "t": "Innenminister wollen leichtere Abschiebung Obdachloser"
   },
   {
    "c": "Welt",
-   "t": "NATO-Außenminister zeigen zu Gipfelbeginn Geschlossenheit"
+   "t": "Streichen die Taliban wirklich die Namen von Frauen?"
   },
   {
    "c": "Mainz & Region",
-   "t": "Immer weniger Straftäter in RLP werden rückfällig"
+   "t": "Entwarnung in Ludwigshafen: Fliegerbombe in Rheingönheim ist entschärft"
   },
   {
    "c": "Deutschland",
@@ -19,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Mehrere Tote bei russischem Angriff auf Busbahnhof in Charkiw"
+   "t": "NATO-Außenminister zeigen zu Gipfelbeginn Geschlossenheit"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "EU-Gesetz: Verbot von KI für Nacktbilder tritt in Kraft"
+   "t": "Mehrere Tote bei russischem Angriff auf Busbahnhof in Charkiw"
   },
   {
    "c": "Mainz & Region",
@@ -43,35 +67,11 @@
   },
   {
    "c": "Welt",
-   "t": "USA: John-Wayne-Flughafen nach Rassismusdebatte umbenannt"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Fliegerbombe in Ludwigshafen gefunden: Entschärfung noch heute"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Innenminister Dobrindt rechnet nicht mit generellem Böllerverbot"
-  },
-  {
-   "c": "Welt",
-   "t": "US-Abgeordnete kritisieren Antworten des Nvidia-Chefs Huang"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Weihnachtsgeschenke - Second-Hand, Regifting oder aus der Verschenkebox"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Bundeskabinett berät über Spritpreisdeckel - wohl Einigung gefunden"
-  },
-  {
-   "c": "Welt",
    "t": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen"
   },
   {
    "c": "Mainz & Region",
-   "t": "Warum die Bahn auf der rechten Rheinseite Züge und Busse parallel einsetzen will"
+   "t": "Winzer nutzen Rodungsprämie in Rheinland-Pfalz kaum"
   }
  ],
  "ts100": {
