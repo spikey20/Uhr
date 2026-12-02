@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-01T21:49:24Z",
+ "updated": "2026-12-02T01:34:53Z",
  "items": [
   {
    "c": "Deutschland",
    "t": "Reaktionen auf Ford-Produktionsstopp in Köln: \"Die Entscheidung von Ford ist bitter\""
+  },
+  {
+   "c": "Welt",
+   "t": "Trauer um Börsenlegende: US-Investor Warren Buffett ist tot"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "20-Jähriger stirbt nach Motorradunfall in Mülheim-Kärlich"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Partei legt Papier mit 111 Thesen vor: Rückt die SPD nach links?"
   },
   {
    "c": "Welt",
@@ -15,7 +27,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Partei legt Papier mit 111 Thesen vor: Rückt die SPD nach links?"
+   "t": "Wahl des Regierungschefs: Überparteiliche Kandidaten in Sachsen-Anhalt gesucht"
   },
   {
    "c": "Welt",
@@ -27,7 +39,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Wahl des Regierungschefs: Überparteiliche Kandidaten in Sachsen-Anhalt gesucht"
+   "t": "Welt-Aids-Tag: Tabu trotz guter Therapie-Möglichkeiten"
   },
   {
    "c": "Welt",
@@ -39,23 +51,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Welt-Aids-Tag: Tabu trotz guter Therapie-Möglichkeiten"
-  },
-  {
-   "c": "Welt",
-   "t": "Europäer wollen Evakuierung kranker Kinder aus Gaza unterstützen"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Fehlt der BUGA 2029 die große Vision?"
-  },
-  {
-   "c": "Deutschland",
    "t": "Regierungskreise: Koalition wohl einig bei Frührente"
   },
   {
    "c": "Welt",
-   "t": "US-Demokraten wählen Schumer zum Mehrheitsführer im Senat"
+   "t": "Europäer wollen Evakuierung kranker Kinder aus Gaza unterstützen"
   },
   {
    "c": "Mainz & Region",
@@ -71,7 +71,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Rechtsextremismus in Rheinhessen: Neue Webseite online"
+   "t": "Fehlt der BUGA 2029 die große Vision?"
   }
  ],
  "ts100": {
