@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-03T08:06:34Z",
+ "updated": "2026-12-03T10:59:57Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Berechnung von Wirtschaftsforschern: Spritpreisdeckel sorgt kaum für Entlastung"
+   "t": "Böllern - Kulturgut oder Stress für Mensch und Umwelt?"
   },
   {
    "c": "Welt",
-   "t": "Zahl der Todesopfer nach jüngsten Angriffen auf Ukraine gestiegen"
+   "t": "Ukrainische Medien warnen in offenem Brief vor staatlichem Druck"
   },
   {
    "c": "Mainz & Region",
-   "t": "++ Vier Verletzte bei Auffahrunfall ++ Großrazzia gegen Schwarzarbeit ++ Ex-Landrat soll Ruhegehalt verlieren ++"
+   "t": "Eigenanteil in Pflegeheimen steigt in RLP weiter - Das sind die Gründe"
   },
   {
    "c": "Deutschland",
-   "t": "Widerstand gegen intransparentes KI-Rechenzentrum regt sich"
+   "t": "Kinder- und Jugendgipfel in Bonn: Der Politik selbst Anregungen geben"
   },
   {
    "c": "Welt",
-   "t": "Berlin will mehr Syrer abschieben - Damaskus tritt auf die Bremse"
+   "t": "Die OSZE führt nur noch ein Schattendasein"
   },
   {
    "c": "Mainz & Region",
-   "t": "Mann rast auf A63 in Stauende - mehrere Menschen verletzt"
+   "t": "Böllerverbot an Silvester - ist das sinnvoll oder nicht?"
   },
   {
    "c": "Deutschland",
-   "t": "Innenminister wollen leichtere Abschiebung Obdachloser"
+   "t": "Rhetorik der AfD-Chefin: Wie Alice Weidel spricht"
   },
   {
    "c": "Welt",
-   "t": "Einigung in Brüssel: Digitale Fahrzeugscheine sollen EU-weit gelten"
+   "t": "Nach Angriff in Kiew: Bundesregierung bestellt russischen Botschafter ein"
   },
   {
    "c": "Mainz & Region",
@@ -39,23 +39,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Kabinett bringt verschärften Spritpreisdeckel auf den Weg"
+   "t": "Merkel warnt vor Wahl von AfD-Politiker Siegmund"
   },
   {
    "c": "Welt",
-   "t": "Ägyptens Verkehrsunfälle werden zum Politikum"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Warum sich viele auf dem Trierer Weihnachtsmarkt sicher fühlen"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Kabinett billigt \"Gebäudetyp E\" - Bauen soll wieder billiger werden"
-  },
-  {
-   "c": "Welt",
-   "t": "US-Berufungsgericht erlaubt Militärhinrichtung von Attentäter Hasan"
+   "t": "Zahl der Todesopfer nach jüngsten Angriffen auf Ukraine gestiegen"
   },
   {
    "c": "Mainz & Region",
@@ -63,22 +51,34 @@
   },
   {
    "c": "Deutschland",
-   "t": "Wie sich die Länder auf eine AfD-Landesregierung vorbereiten"
+   "t": "Berechnung von Wirtschaftsforschern: Spritpreisdeckel sorgt kaum für Entlastung"
   },
   {
    "c": "Welt",
-   "t": "Eiseskälte in Bulgarien - und Tausende ohne Heizung und Warmwasser"
+   "t": "Berlin will mehr Syrer abschieben - Damaskus tritt auf die Bremse"
   },
   {
    "c": "Mainz & Region",
    "t": "Westerwälder Autorin: Wie Sprache zu Inklusion beitragen kann"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Widerstand gegen intransparentes KI-Rechenzentrum regt sich"
+  },
+  {
+   "c": "Welt",
+   "t": "Einigung in Brüssel: Digitale Fahrzeugscheine sollen EU-weit gelten"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Verbessert oder verschlechtert sich die Situation für Beschäftigte mit Behinderung?"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-03T08:10:46.646+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1203/TV-20261203-0808-3900.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1203/AU-20261203-0809-3300.mp3",
+  "date": "2026-12-03T10:37:23.558+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1203/TV-20261203-1035-2800.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1203/AU-20261203-1113-2100.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
