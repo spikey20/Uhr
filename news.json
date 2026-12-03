@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:40:59Z",
+ "updated": "2026-12-03T21:44:55Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,7 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "Chipherstellung: EU alarmiert über US-\"Zwang\" zu Exportbeschränkungen"
+   "t": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\""
   },
   {
    "c": "Mainz & Region",
@@ -19,7 +19,7 @@
   },
   {
    "c": "Welt",
-   "t": "Wadephul: Russland hat Beschädigung der Botschaft bewusst in Kauf genommen"
+   "t": "Chipherstellung: EU alarmiert über US-\"Zwang\" zu Exportbeschränkungen"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "Vatikan fordert von deutschen Orden bessere Prävention gegen Missbrauch"
+   "t": "Wadephul: Russland hat Beschädigung der Botschaft bewusst in Kauf genommen"
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Nepal erklärt Tausende Vermisste nach Flutkatastrophe im August für tot"
+   "t": "Vatikan fordert von deutschen Orden bessere Prävention gegen Missbrauch"
   },
   {
    "c": "Mainz & Region",
@@ -55,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "Ukrainische Medien warnen in offenem Brief vor staatlichem Druck"
+   "t": "Nepal erklärt Tausende Vermisste nach Flutkatastrophe im August für tot"
   },
   {
    "c": "Mainz & Region",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-03T18:43:30.284+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1203/TV-20261203-1840-5600.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1203/AU-20261203-1841-4400.mp3",
+  "date": "2026-12-03T21:25:11.825+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1203/TV-20261203-2122-4100.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1203/AU-20261203-2123-3300.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
