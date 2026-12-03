@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-03T15:57:33Z",
+ "updated": "2026-12-03T17:55:42Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Nun wollen drei für Ministerpräsidentenwahl in Sachsen-Anhalt kandidieren"
+   "t": "ARD-DeutschlandTrend: Viele befürchten, im Alter nicht gut abgesichert zu sein"
   },
   {
    "c": "Welt",
@@ -15,11 +15,23 @@
   },
   {
    "c": "Deutschland",
-   "t": "Blinde Eltern: Die Welt mit den Augen ihrer Kinder sehen"
+   "t": "Sachsen-Anhalt: SPD und Grüne wollen Grimm-Benne als Ministerpräsidentin"
   },
   {
    "c": "Welt",
    "t": "Nepal erklärt Tausende Vermisste nach Flutkatastrophe im August für tot"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Förderschulen in RLP kämpfen mit verschiedenen Problemen"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Blinde Eltern: Die Welt mit den Augen ihrer Kinder sehen"
+  },
+  {
+   "c": "Welt",
+   "t": "Ukrainische Medien warnen in offenem Brief vor staatlichem Druck"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Ukrainische Medien warnen in offenem Brief vor staatlichem Druck"
+   "t": "Die OSZE führt nur noch ein Schattendasein"
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "Die OSZE führt nur noch ein Schattendasein"
+   "t": "Nach Angriff in Kiew: Bundesregierung bestellt russischen Botschafter ein"
   },
   {
    "c": "Mainz & Region",
@@ -55,30 +67,18 @@
   },
   {
    "c": "Welt",
-   "t": "Nach Angriff in Kiew: Bundesregierung bestellt russischen Botschafter ein"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Westerwälder Autorin: Wie Sprache zu Inklusion beitragen kann"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Kinder- und Jugendgipfel in Bonn: Der Politik selbst Anregungen geben"
-  },
-  {
-   "c": "Welt",
    "t": "Einigung in Brüssel: Digitale Fahrzeugscheine sollen EU-weit gelten"
   },
   {
    "c": "Mainz & Region",
-   "t": "Mit Behinderung im Job: Widersprüchliche Angaben von Arbeitsagentur und Aktion Mensch geben Rätsel auf"
+   "t": "Westerwälder Autorin: Wie Sprache zu Inklusion beitragen kann"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-03T14:41:12.246+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1203/TV-20261203-1438-4800.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1203/AU-20261203-1506-5100.mp3",
+  "date": "2026-12-03T18:43:30.284+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1203/TV-20261203-1840-5600.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1203/AU-20261203-1841-4400.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
