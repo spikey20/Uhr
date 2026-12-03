@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:47:44Z",
+ "updated": "2026-12-03T08:06:34Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,7 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "US-Berufungsgericht erlaubt Militärhinrichtung von Attentäter Hasan"
+   "t": "Zahl der Todesopfer nach jüngsten Angriffen auf Ukraine gestiegen"
   },
   {
    "c": "Mainz & Region",
@@ -19,7 +19,7 @@
   },
   {
    "c": "Welt",
-   "t": "US-Richter billigt 35-Millionen-Dollar-Vergleich mit Epstein-Opfern"
+   "t": "Berlin will mehr Syrer abschieben - Damaskus tritt auf die Bremse"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "US-Kongress treibt Epstein-Aufarbeitung mit Gesetz voran"
+   "t": "Einigung in Brüssel: Digitale Fahrzeugscheine sollen EU-weit gelten"
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Israelischer Historiker Moshe Zimmermann ist tot"
+   "t": "Ägyptens Verkehrsunfälle werden zum Politikum"
   },
   {
    "c": "Mainz & Region",
@@ -55,11 +55,11 @@
   },
   {
    "c": "Welt",
-   "t": "Abschuss russischer Raketen entzweit NATO-Staaten"
+   "t": "US-Berufungsgericht erlaubt Militärhinrichtung von Attentäter Hasan"
   },
   {
    "c": "Mainz & Region",
-   "t": "Großrazzia gegen Schwarzarbeit und illegales Glücksspiel in der Pfalz"
+   "t": "Nach schwerem Unfall zurück im Job: Wie Südzucker einem Mitarbeiter neue Perspektiven gab"
   },
   {
    "c": "Deutschland",
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Immer weniger Straftäter in RLP werden rückfällig"
+   "t": "Westerwälder Autorin: Wie Sprache zu Inklusion beitragen kann"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-03T06:11:13.824+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1203/TV-20261203-0608-4000.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1203/AU-20261203-0609-3800.mp3",
+  "date": "2026-12-03T08:10:46.646+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1203/TV-20261203-0808-3900.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1203/AU-20261203-0809-3300.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
