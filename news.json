@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:46:18Z",
+ "updated": "2026-12-03T03:25:05Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,7 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "Abschuss russischer Raketen entzweit NATO-Staaten"
+   "t": "Israelischer Historiker Moshe Zimmermann ist tot"
   },
   {
    "c": "Mainz & Region",
@@ -19,7 +19,7 @@
   },
   {
    "c": "Welt",
-   "t": "Eiseskälte in Bulgarien - und Tausende ohne Heizung und Warmwasser"
+   "t": "Abschuss russischer Raketen entzweit NATO-Staaten"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "Sturmtief mit Starkregen setzt Flüchtlingscamps im Gazastreifen unter Wasser"
+   "t": "Eiseskälte in Bulgarien - und Tausende ohne Heizung und Warmwasser"
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein"
+   "t": "Sturmtief mit Starkregen setzt Flüchtlingscamps im Gazastreifen unter Wasser"
   },
   {
    "c": "Mainz & Region",
@@ -55,11 +55,11 @@
   },
   {
    "c": "Welt",
-   "t": "Papst verurteilt Angriffe auf Kirchen und Kloster im Westjordanland"
+   "t": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein"
   },
   {
    "c": "Mainz & Region",
-   "t": "Winzer nutzen Rodungsprämie in Rheinland-Pfalz kaum"
+   "t": "Immer weniger Straftäter in RLP werden rückfällig"
   },
   {
    "c": "Deutschland",
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Immer weniger Straftäter in RLP werden rückfällig"
+   "t": "Winzer nutzen Rodungsprämie in Rheinland-Pfalz kaum"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-02T21:53:22.494+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1202/TV-20261202-2151-5100.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1202/AU-20261202-2152-3800.mp3",
+  "date": "2026-12-03T02:17:33.045+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1203/TV-20261203-0213-5100.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1203/AU-20261203-0214-3700.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
