@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-03T10:59:57Z",
+ "updated": "2026-12-03T13:18:42Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Böllern - Kulturgut oder Stress für Mensch und Umwelt?"
+   "t": "Blinde Eltern: Die Welt mit den Augen ihrer Kinder sehen"
   },
   {
    "c": "Welt",
-   "t": "Ukrainische Medien warnen in offenem Brief vor staatlichem Druck"
+   "t": "Vatikan fordert von deutschen Orden bessere Prävention gegen Missbrauch"
   },
   {
    "c": "Mainz & Region",
@@ -15,11 +15,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Kinder- und Jugendgipfel in Bonn: Der Politik selbst Anregungen geben"
+   "t": "Streit bei Grünen wegen neuer Satzung vor Parteitag am Wochenende"
   },
   {
    "c": "Welt",
-   "t": "Die OSZE führt nur noch ein Schattendasein"
+   "t": "Nepal erklärt Tausende Vermisste nach Flutkatastrophe im August für tot"
   },
   {
    "c": "Mainz & Region",
@@ -27,11 +27,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Rhetorik der AfD-Chefin: Wie Alice Weidel spricht"
+   "t": "Regierung plant \"Sieben-Tage-Garantie\" für Facharzttermine"
   },
   {
    "c": "Welt",
-   "t": "Nach Angriff in Kiew: Bundesregierung bestellt russischen Botschafter ein"
+   "t": "Ukrainische Medien warnen in offenem Brief vor staatlichem Druck"
   },
   {
    "c": "Mainz & Region",
@@ -39,11 +39,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Merkel warnt vor Wahl von AfD-Politiker Siegmund"
+   "t": "Böllern - Kulturgut oder Stress für Mensch und Umwelt?"
   },
   {
    "c": "Welt",
-   "t": "Zahl der Todesopfer nach jüngsten Angriffen auf Ukraine gestiegen"
+   "t": "Die OSZE führt nur noch ein Schattendasein"
   },
   {
    "c": "Mainz & Region",
@@ -51,11 +51,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Berechnung von Wirtschaftsforschern: Spritpreisdeckel sorgt kaum für Entlastung"
+   "t": "Kinder- und Jugendgipfel in Bonn: Der Politik selbst Anregungen geben"
   },
   {
    "c": "Welt",
-   "t": "Berlin will mehr Syrer abschieben - Damaskus tritt auf die Bremse"
+   "t": "Nach Angriff in Kiew: Bundesregierung bestellt russischen Botschafter ein"
   },
   {
    "c": "Mainz & Region",
@@ -63,7 +63,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Widerstand gegen intransparentes KI-Rechenzentrum regt sich"
+   "t": "Rhetorik der AfD-Chefin: Wie Alice Weidel spricht"
   },
   {
    "c": "Welt",
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Verbessert oder verschlechtert sich die Situation für Beschäftigte mit Behinderung?"
+   "t": "Mit Behinderung im Job: Widersprüchliche Angaben von Arbeitsagentur und Aktion Mensch geben Rätsel auf"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-03T10:37:23.558+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1203/TV-20261203-1035-2800.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1203/AU-20261203-1113-2100.mp3",
+  "date": "2026-12-03T12:40:09.272+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1203/TV-20261203-1237-0000.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1203/AU-20261203-1238-0700.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
