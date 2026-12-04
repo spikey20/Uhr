@@ -1,13 +1,25 @@
 {
- "updated": "2026-12-04T03:34:10Z",
+ "updated": "2026-12-04T05:00:21Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Sachsen-Anhalt: AfD übernimmt Vorsitz im Verfassungsschutz-Kontrollgremium"
+  },
+  {
+   "c": "Welt",
+   "t": "Internationale Truppe in Gaza kurz vor erstem Einsatz"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "++ Disziplinarverfahren gegen Ex-Landrat Pföhler ++ Diskussion um AfD-Verbot ++ Lkw-Durchfahrverbot auf der Kippe ++"
+  },
   {
    "c": "Deutschland",
    "t": "ARD-DeutschlandTrend: Viele befürchten, im Alter nicht gut abgesichert zu sein"
   },
   {
    "c": "Welt",
-   "t": "Internationale Truppe in Gaza kurz vor erstem Einsatz"
+   "t": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\""
   },
   {
    "c": "Mainz & Region",
@@ -19,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\""
+   "t": "Chipherstellung: EU alarmiert über US-\"Zwang\" zu Exportbeschränkungen"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Chipherstellung: EU alarmiert über US-\"Zwang\" zu Exportbeschränkungen"
+   "t": "Wadephul: Russland hat Beschädigung der Botschaft bewusst in Kauf genommen"
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "Wadephul: Russland hat Beschädigung der Botschaft bewusst in Kauf genommen"
+   "t": "Vatikan fordert von deutschen Orden bessere Prävention gegen Missbrauch"
   },
   {
    "c": "Mainz & Region",
@@ -55,30 +67,18 @@
   },
   {
    "c": "Welt",
-   "t": "Vatikan fordert von deutschen Orden bessere Prävention gegen Missbrauch"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Ahr-Flut: Ministerium will Ex-Landrat Pföhler das Ruhegehalt streichen"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Böllern - Kulturgut oder Stress für Mensch und Umwelt?"
-  },
-  {
-   "c": "Welt",
    "t": "Einigung in Brüssel: Digitale Fahrzeugscheine sollen EU-weit gelten"
   },
   {
    "c": "Mainz & Region",
-   "t": "Frontalzusammenstoß bei Bretzenheim: Autofahrerin schwer verletzt"
+   "t": "Ahr-Flut: Ministerium will Ex-Landrat Pföhler das Ruhegehalt streichen"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-04T02:01:20.063+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1204/TV-20261204-0157-5100.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1204/AU-20261204-0158-4200.mp3",
+  "date": "2026-12-04T05:25:55.384+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1204/TV-20261204-0504-1300.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1204/AU-20261204-0505-0300.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
