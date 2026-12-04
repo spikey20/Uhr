@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:58:15Z",
+ "updated": "2026-12-04T10:03:45Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,19 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "Mindestens 62 Tote bei Ausschreitungen in indonesischer Provinz Papua"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "++ Diskussion um AfD-Verbot ++ Vorbehalte gegen chinesisches Büro im Hunsrück ++ Bingen soll schöner werden ++"
-  },
-  {
-   "c": "Deutschland",
-   "t": "ARD-DeutschlandTrend: Viele befürchten, im Alter nicht gut abgesichert zu sein"
-  },
-  {
-   "c": "Welt",
-   "t": "Nach zwei Jahren Exil: Oppositionspolitiker González in Venezuela"
+   "t": "Fünf Tote bei Unfall in russischer Atomanlage"
   },
   {
    "c": "Mainz & Region",
@@ -27,11 +15,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Sachsen-Anhalt: SPD und Grüne wollen Grimm-Benne als Ministerpräsidentin"
+   "t": "ARD-DeutschlandTrend: Viele befürchten, im Alter nicht gut abgesichert zu sein"
   },
   {
    "c": "Welt",
-   "t": "Spionage-Affäre um Nvidia-Chef:Trump geht auf Distanz zu Huang"
+   "t": "Mindestens 62 Tote bei Ausschreitungen in indonesischer Provinz Papua"
   },
   {
    "c": "Mainz & Region",
@@ -39,11 +27,23 @@
   },
   {
    "c": "Deutschland",
+   "t": "Sachsen-Anhalt: SPD und Grüne wollen Grimm-Benne als Ministerpräsidentin"
+  },
+  {
+   "c": "Welt",
+   "t": "Nach zwei Jahren Exil: Oppositionspolitiker González in Venezuela"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Trauma Wohnungseinbruch - Wie kann man sich vor Einbrechern schützen?"
+  },
+  {
+   "c": "Deutschland",
    "t": "Blinde Eltern: Die Welt mit den Augen ihrer Kinder sehen"
   },
   {
    "c": "Welt",
-   "t": "Serbiens Ex-Präsident Vucic ruft zu Wahlboykott auf"
+   "t": "Spionage-Affäre um Nvidia-Chef:Trump geht auf Distanz zu Huang"
   },
   {
    "c": "Mainz & Region",
@@ -55,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "Europas Konservative blockieren das Ethikgremium"
+   "t": "Serbiens Ex-Präsident Vucic ruft zu Wahlboykott auf"
   },
   {
    "c": "Mainz & Region",
@@ -67,7 +67,7 @@
   },
   {
    "c": "Welt",
-   "t": "Chipherstellung: EU alarmiert über US-\"Zwang\" zu Exportbeschränkungen"
+   "t": "Europas Konservative blockieren das Ethikgremium"
   },
   {
    "c": "Mainz & Region",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-04T09:39:02.727+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1204/TV-20261204-0936-3200.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1204/AU-20261204-0937-2300.mp3",
+  "date": "2026-12-04T10:39:03.886+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1204/TV-20261204-1034-1600.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1204/AU-20261204-1035-0700.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
