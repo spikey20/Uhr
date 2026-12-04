@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:00:21Z",
+ "updated": "2026-12-04T06:27:29Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,11 +7,11 @@
   },
   {
    "c": "Welt",
-   "t": "Internationale Truppe in Gaza kurz vor erstem Einsatz"
+   "t": "Europas Konservative blockieren das Ethikgremium"
   },
   {
    "c": "Mainz & Region",
-   "t": "++ Disziplinarverfahren gegen Ex-Landrat Pföhler ++ Diskussion um AfD-Verbot ++ Lkw-Durchfahrverbot auf der Kippe ++"
+   "t": "++ Disziplinarklage gegen Ex-Landrat Pföhler ++ Diskussion um AfD-Verbot ++ Lkw-Durchfahrverbot auf der Kippe ++"
   },
   {
    "c": "Deutschland",
@@ -19,7 +19,7 @@
   },
   {
    "c": "Welt",
-   "t": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\""
+   "t": "Internationale Truppe in Gaza kurz vor erstem Einsatz"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "Chipherstellung: EU alarmiert über US-\"Zwang\" zu Exportbeschränkungen"
+   "t": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\""
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Wadephul: Russland hat Beschädigung der Botschaft bewusst in Kauf genommen"
+   "t": "Chipherstellung: EU alarmiert über US-\"Zwang\" zu Exportbeschränkungen"
   },
   {
    "c": "Mainz & Region",
@@ -55,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "Vatikan fordert von deutschen Orden bessere Prävention gegen Missbrauch"
+   "t": "Wadephul: Russland hat Beschädigung der Botschaft bewusst in Kauf genommen"
   },
   {
    "c": "Mainz & Region",
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Ahr-Flut: Ministerium will Ex-Landrat Pföhler das Ruhegehalt streichen"
+   "t": "Chinesische Universität will Büro im Hunsrück eröffnen: Chance oder Risiko?"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-04T05:25:55.384+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1204/TV-20261204-0504-1300.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1204/AU-20261204-0505-0300.mp3",
+  "date": "2026-12-04T07:15:54.144+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1204/TV-20261204-0708-3900.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1204/AU-20261204-0709-3000.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
