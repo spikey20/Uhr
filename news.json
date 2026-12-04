@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-04T16:51:07Z",
+ "updated": "2026-12-04T17:51:38Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "25 Jahre PiSA-Studie: Das Auf und Ab bei Deutschlands Bildung"
+  },
+  {
+   "c": "Welt",
+   "t": "In Norwegen sorgt die Besetzung des Nobelpreiskommitees für Streit"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Streit um Pflegekammer RLP eskaliert: Vorstand geht juristisch gegen Land vor"
+  },
   {
    "c": "Deutschland",
    "t": "Hells-Angels-Rocker wegen Mordes an V-Mann schuldig gesprochen"
@@ -11,7 +23,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Streit um Pflegekammer RLP eskaliert: Vorstand geht juristisch gegen Land vor"
+   "t": "RLP will Modellregion für Sieben-Tage-Facharztgarantie werden"
   },
   {
    "c": "Deutschland",
@@ -23,7 +35,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "RLP will Modellregion für Sieben-Tage-Facharztgarantie werden"
+   "t": "Hackerangriff auf Jugendherbergen in Rheinland-Pfalz und im Saarland"
   },
   {
    "c": "Deutschland",
@@ -35,7 +47,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Hackerangriff auf Jugendherbergen in Rheinland-Pfalz und im Saarland"
+   "t": "Frau tot in Wohnung in Pirmasens gefunden"
   },
   {
    "c": "Deutschland",
@@ -47,23 +59,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Frau tot in Wohnung in Pirmasens gefunden"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Beginn des Parteitags: Die Grünen wollen raus aus der Nische"
-  },
-  {
-   "c": "Welt",
-   "t": "Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden"
-  },
-  {
-   "c": "Mainz & Region",
    "t": "Trauma Wohnungseinbruch - Wie kann man sich vor Einbrechern schützen?"
   },
   {
    "c": "Deutschland",
-   "t": "Facharzttermin in sieben Tagen - was ist geplant?"
+   "t": "Beginn des Parteitags: Die Grünen wollen raus aus der Nische"
   },
   {
    "c": "Welt",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-04T14:48:24.092+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1204/TV-20261204-1441-5500.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1204/AU-20261204-1442-4300.mp3",
+  "date": "2026-12-04T18:33:50.224+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1204/TV-20261204-1829-5800.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1204/AU-20261204-1830-5100.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
