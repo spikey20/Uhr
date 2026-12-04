@@ -1,13 +1,25 @@
 {
- "updated": "2026-12-04T15:32:03Z",
+ "updated": "2026-12-04T16:51:07Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Hells-Angels-Rocker wegen Mordes an V-Mann schuldig gesprochen"
+  },
+  {
+   "c": "Welt",
+   "t": "General Breuer: \"Gefährlichste Phase in meinen 42 Jahren als Soldat\""
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Streit um Pflegekammer RLP eskaliert: Vorstand geht juristisch gegen Land vor"
+  },
   {
    "c": "Deutschland",
    "t": "Innenminister fassen Beschlüsse zu Drohnenabwehr und Schutzräumen"
   },
   {
    "c": "Welt",
-   "t": "EU bezeichnet angebliches Gesprächsprotokoll als russische Propaganda"
+   "t": "China schließt Golfplätze: Maßnahme zur Korruptionsbekämpfung?"
   },
   {
    "c": "Mainz & Region",
@@ -19,19 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Frau tot in Wohnung in Pirmasens gefunden"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Koalition einigt sich auf Änderungen an Pflegereform"
-  },
-  {
-   "c": "Welt",
-   "t": "EU zahlt Ukraine weitere Hilfsgelder"
+   "t": "Jericho im Westjordanland: Wenn die Siedler kommen"
   },
   {
    "c": "Mainz & Region",
@@ -39,11 +39,23 @@
   },
   {
    "c": "Deutschland",
+   "t": "Koalition einigt sich auf Änderungen an Pflegereform"
+  },
+  {
+   "c": "Welt",
+   "t": "EU bezeichnet angebliches Gesprächsprotokoll als russische Propaganda"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Frau tot in Wohnung in Pirmasens gefunden"
+  },
+  {
+   "c": "Deutschland",
    "t": "Beginn des Parteitags: Die Grünen wollen raus aus der Nische"
   },
   {
    "c": "Welt",
-   "t": "Fünf Tote bei Unfall und Feuer auf Gelände von russischer Atomanlage"
+   "t": "Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden"
   },
   {
    "c": "Mainz & Region",
@@ -55,23 +67,11 @@
   },
   {
    "c": "Welt",
-   "t": "Mindestens 62 Tote bei Ausschreitungen in indonesischer Provinz Papua"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Neu in Speyer: \"Mythos Rallye\" im Technik Museum"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Deutschland schickt weitere Flugabwehrraketen in die Ukraine"
-  },
-  {
-   "c": "Welt",
    "t": "Serbiens Ex-Präsident Vucic ruft zu Wahlboykott auf"
   },
   {
    "c": "Mainz & Region",
-   "t": "Immer mehr Frauen in der Westpfalz machen den Jagdschein"
+   "t": "Neu in Speyer: \"Mythos Rallye\" im Technik Museum"
   }
  ],
  "ts100": {
