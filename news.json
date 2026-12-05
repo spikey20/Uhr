@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-05T08:12:04Z",
+ "updated": "2026-12-05T09:21:12Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Bundesparteitag: Grüne wählen Parteivorsitz neu"
+   "t": "Wenn Ehrenamtler immer mehr Aufgaben schultern"
   },
   {
    "c": "Welt",
-   "t": "Huthi-Miliz verschärft Krise im Jemen durch Belagerungen"
+   "t": "Krieg gegen die Ukraine: Wieder Angriffe auf Kiew mit Toten"
   },
   {
    "c": "Mainz & Region",
@@ -15,11 +15,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Schlagerkomponist und Produzent Ralph Siegel mit 81 Jahren gestorben"
+   "t": "Wie die AfD gegen NGOs vorgeht"
   },
   {
    "c": "Welt",
-   "t": "UN-Botschafter Waltz wird Trumps neuer Pressesprecher"
+   "t": "Huthi-Miliz verschärft Krise im Jemen durch Belagerungen"
   },
   {
    "c": "Mainz & Region",
@@ -27,11 +27,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "25 Jahre PiSA-Studie: Das Auf und Ab bei Deutschlands Bildung"
+   "t": "Bundesparteitag: Grüne wählen Parteivorsitz neu"
   },
   {
    "c": "Welt",
-   "t": "138-mal \"Kann mich nicht erinnern\" von Nvidia-Chef"
+   "t": "UN-Botschafter Waltz wird Trumps neuer Pressesprecher"
   },
   {
    "c": "Mainz & Region",
@@ -39,11 +39,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Hells-Angels-Rocker wegen Mordes an V-Mann schuldig gesprochen"
+   "t": "Schlagerkomponist und Produzent Ralph Siegel mit 81 Jahren gestorben"
   },
   {
    "c": "Welt",
-   "t": "US-Kampfflugzeug bei Straße von Hormus abgestürzt"
+   "t": "138-mal \"Kann mich nicht erinnern\" von Nvidia-Chef"
   },
   {
    "c": "Mainz & Region",
@@ -51,11 +51,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Innenminister fassen Beschlüsse zu Drohnenabwehr und Schutzräumen"
+   "t": "25 Jahre PiSA-Studie: Das Auf und Ab bei Deutschlands Bildung"
   },
   {
    "c": "Welt",
-   "t": "Kuba: Flugzeug wirft kritische Flugblätter über Havanna ab"
+   "t": "US-Kampfflugzeug bei Straße von Hormus abgestürzt"
   },
   {
    "c": "Mainz & Region",
@@ -63,7 +63,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Grimm-Benne in Sachsen-Anhalt: \"AfD-Ministerpräsident ist verhinderbar\""
+   "t": "Hells-Angels-Rocker wegen Mordes an V-Mann schuldig gesprochen"
   },
   {
    "c": "Welt",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-05T05:09:05.199+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1205/TV-20261205-0506-4100.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1205/AU-20261205-0507-3400.mp3",
+  "date": "2026-12-05T09:24:29.690+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1205/TV-20261205-0922-2900.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1205/AU-20261205-0923-1600.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
