@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:37:07Z",
+ "updated": "2026-12-05T16:40:08Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,7 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet"
+   "t": "26 Tote bei Feuer in Autobahntunnel im Süden Chinas"
   },
   {
    "c": "Mainz & Region",
@@ -19,7 +19,7 @@
   },
   {
    "c": "Welt",
-   "t": "Geiselnahme an Kupfermine in Pakistan"
+   "t": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "Zwischen Chanukka, Advent und Kriegsnarben - \"Fest der Feste\" in Haifa"
+   "t": "Geiselnahme an Kupfermine in Pakistan"
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Warum Polen in der NATO immer selbstbewusster auftritt"
+   "t": "Zwischen Chanukka, Advent und Kriegsnarben - \"Fest der Feste\" in Haifa"
   },
   {
    "c": "Mainz & Region",
@@ -55,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew"
+   "t": "Warum Polen in der NATO immer selbstbewusster auftritt"
   },
   {
    "c": "Mainz & Region",
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Frau tot in Wohnung in Pirmasens gefunden"
+   "t": "Pokémon-Hype in Kaiserslautern: Leute stehen stundenlang Schlange"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
   "date": "2026-12-05T09:24:29.690+01:00",
   "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1205/TV-20261205-0922-2900.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1205/AU-20261205-0923-1600.mp3",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1205/AU-20261205-1735-5300.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
