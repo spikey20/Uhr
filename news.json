@@ -1,13 +1,25 @@
 {
- "updated": "2026-12-05T17:38:59Z",
+ "updated": "2026-12-05T18:39:28Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Grünen-Bundesparteitag: Brantner als Co-Vorsitzende wiedergewählt"
+  },
+  {
+   "c": "Welt",
+   "t": "26 Tote bei Feuer in Autobahntunnel im Süden Chinas"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Das wohl teuerste Stück Bodenschutz in Rheinland-Pfalz"
+  },
   {
    "c": "Deutschland",
    "t": "Union will Nachbesserungen: Energiepaket der Koalition verzögert sich"
   },
   {
    "c": "Welt",
-   "t": "26 Tote bei Feuer in Autobahntunnel im Süden Chinas"
+   "t": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet"
   },
   {
    "c": "Mainz & Region",
@@ -19,31 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Streit um Pflegekammer RLP eskaliert: Vorstand geht juristisch gegen Land vor"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Klingbeil erhöht bei der Einkommensteuerreform den Druck"
-  },
-  {
-   "c": "Welt",
    "t": "Geiselnahme an Kupfermine in Pakistan"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Taubenpest in Trier ausgebrochen: Was jetzt wichtig ist"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Großspender treten nach Annäherung an AfD aus dem BSW aus"
-  },
-  {
-   "c": "Welt",
-   "t": "Zwischen Chanukka, Advent und Kriegsnarben - \"Fest der Feste\" in Haifa"
   },
   {
    "c": "Mainz & Region",
@@ -51,7 +39,19 @@
   },
   {
    "c": "Deutschland",
-   "t": "Wenn Ehrenamtler immer mehr Aufgaben schultern"
+   "t": "Klingbeil erhöht bei der Einkommensteuerreform den Druck"
+  },
+  {
+   "c": "Welt",
+   "t": "Zwischen Chanukka, Advent und Kriegsnarben - \"Fest der Feste\" in Haifa"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Streit um Pflegekammer RLP eskaliert: Vorstand geht juristisch gegen Land vor"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Großspender treten nach Annäherung an AfD aus dem BSW aus"
   },
   {
    "c": "Welt",
@@ -59,11 +59,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Alkoholfreies Bier: Kann KI für mehr Geschmack sorgen?"
+   "t": "Taubenpest in Trier ausgebrochen: Was jetzt wichtig ist"
   },
   {
    "c": "Deutschland",
-   "t": "Wie die AfD gegen NGOs vorgeht"
+   "t": "Wenn Ehrenamtler immer mehr Aufgaben schultern"
   },
   {
    "c": "Welt",
