@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-06T15:36:45Z",
+ "updated": "2026-12-06T16:37:36Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Grünen-Parteitag: Mit hochgesteckten Zielen ins nächste Jahr"
+   "t": "CDU-Landesvorstand öffnet Weg für eigenen Kandidaten in Sachsen-Anhalt"
   },
   {
    "c": "Welt",
-   "t": "Libanon: Warum sich der Machtkampf mit der Hisbollah zuspitzt"
+   "t": "Kindergarten in der Ukraine: Ein Leben ohne Krieg kennen sie nicht"
   },
   {
    "c": "Mainz & Region",
@@ -15,11 +15,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Streit über Umgang mit der AfD: BSW-Vize kehren Partei den Rücken"
+   "t": "DAK-Gesundheit: Rauschtrinken bei jungen Menschen nimmt wieder zu"
   },
   {
    "c": "Welt",
-   "t": "Seeleute im Persischen Golf: Keine Aussicht auf Heimkehr"
+   "t": "Libanon: Warum sich der Machtkampf mit der Hisbollah zuspitzt"
   },
   {
    "c": "Mainz & Region",
@@ -27,11 +27,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Wadephul in China: Eine fast unbemerkte Kurskorrektur"
+   "t": "Grünen-Parteitag: Mit hochgesteckten Zielen ins nächste Jahr"
   },
   {
    "c": "Welt",
-   "t": "Gemälde von TV-Maler Bob Ross versteigert"
+   "t": "Seeleute im Persischen Golf: Keine Aussicht auf Heimkehr"
   },
   {
    "c": "Mainz & Region",
@@ -39,7 +39,19 @@
   },
   {
    "c": "Deutschland",
-   "t": "\"Operationsplan Deutschland\": Wenn Panzer über die Autobahn rollen"
+   "t": "Streit über Umgang mit der AfD: BSW-Vize kehren Partei den Rücken"
+  },
+  {
+   "c": "Welt",
+   "t": "Gemälde von TV-Maler Bob Ross versteigert"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Asbest-Schule in Neustadt soll saniert werden"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Wadephul in China: Eine fast unbemerkte Kurskorrektur"
   },
   {
    "c": "Welt",
@@ -51,19 +63,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "CDU-Spitze warnt vor Stimmen für AfD-Mann Siegmund: \"Das darf nicht passieren\""
-  },
-  {
-   "c": "Welt",
-   "t": "Nach Unwetter in Südkalifornien: Zwei Tote und Millionenschäden"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Das wohl teuerste Stück Bodenschutz in Rheinland-Pfalz"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Anstehende Pflegereform: Deutlich mehr Anträge bei großen Pflegekassen"
+   "t": "\"Operationsplan Deutschland\": Wenn Panzer über die Autobahn rollen"
   },
   {
    "c": "Welt",
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Pokémon-Hype in Kaiserslautern: Leute stehen stundenlang Schlange"
+   "t": "Das wohl teuerste Stück Bodenschutz in Rheinland-Pfalz"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-06T09:36:41.825+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1206/TV-20261206-0935-1300.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1206/AU-20261206-0936-1000.mp3",
+  "date": "2026-12-06T17:30:07.993+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1206/TV-20261206-1727-3000.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1206/AU-20261206-1728-1900.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
