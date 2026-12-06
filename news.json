@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-06T09:18:32Z",
+ "updated": "2026-12-06T10:19:40Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "\"Operationsplan Deutschland\": Wenn Panzer über die Autobahn rollen"
+  },
+  {
+   "c": "Welt",
+   "t": "Nach Unwetter in Südkalifornien: Zwei Tote und Millionenschäden"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Trend \"Binge Drinking\" - Wieder mehr Jugendliche mit einer Alkoholvergiftung"
+  },
   {
    "c": "Deutschland",
    "t": "CDU-Spitze warnt vor Stimmen für AfD-Mann Siegmund: \"Das darf nicht passieren\""
@@ -11,7 +23,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Trend \"Binge Drinking\" - Wieder mehr Jugendliche mit einer Alkoholvergiftung"
+   "t": "Bibbern für den Kältekick: Wie fühlt sich Eisbaden wirklich an?"
   },
   {
    "c": "Deutschland",
@@ -35,7 +47,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Jugend macht Druck: Wie viel Protest braucht die Politik?"
+   "t": "Taubenpest in Trier ausgebrochen: Was jetzt wichtig ist"
   },
   {
    "c": "Deutschland",
@@ -47,7 +59,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Druck und Zwang in Gottes Namen: Wie erkenne ich problematischen Einfluss?"
+   "t": "Pokémon-Hype in Kaiserslautern: Leute stehen stundenlang Schlange"
   },
   {
    "c": "Deutschland",
@@ -55,23 +67,11 @@
   },
   {
    "c": "Welt",
-   "t": "Trump benennt Berg und Wald nach Western-Star John Wayne"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Taubenpest in Trier ausgebrochen: Was jetzt wichtig ist"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Klingbeil erhöht bei der Einkommensteuerreform den Druck"
-  },
-  {
-   "c": "Welt",
    "t": "Nordmazedonien: Eine Stadt wird von den Kühen befreit"
   },
   {
    "c": "Mainz & Region",
-   "t": "Pokémon-Hype in Kaiserslautern: Leute stehen stundenlang Schlange"
+   "t": "Neu in Speyer: \"Mythos Rallye\" im Technik Museum"
   }
  ],
  "ts100": {
