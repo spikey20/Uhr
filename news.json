@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-06T02:04:11Z",
+ "updated": "2026-12-06T03:21:16Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Anstehende Pflegereform: Deutlich mehr Anträge bei großen Pflegekassen"
+  },
+  {
+   "c": "Welt",
+   "t": "Acht Minenarbeiter getötet: Pakistanische Armee beendet Geiselnahme"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Das wohl teuerste Stück Bodenschutz in Rheinland-Pfalz"
+  },
   {
    "c": "Deutschland",
    "t": "Grünen-Bundesparteitag: Brantner als Co-Vorsitzende wiedergewählt"
@@ -11,7 +23,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Das wohl teuerste Stück Bodenschutz in Rheinland-Pfalz"
+   "t": "Jugend macht Druck: Wie viel Protest braucht die Politik?"
   },
   {
    "c": "Deutschland",
@@ -23,7 +35,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Jugend macht Druck: Wie viel Protest braucht die Politik?"
+   "t": "Druck und Zwang in Gottes Namen: Wie erkenne ich problematischen Einfluss?"
   },
   {
    "c": "Deutschland",
@@ -35,7 +47,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Druck und Zwang in Gottes Namen: Wie erkenne ich problematischen Einfluss?"
+   "t": "Streit um Pflegekammer RLP eskaliert: Vorstand geht juristisch gegen Land vor"
   },
   {
    "c": "Deutschland",
@@ -47,23 +59,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Streit um Pflegekammer RLP eskaliert: Vorstand geht juristisch gegen Land vor"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Großspender treten nach Annäherung an AfD aus dem BSW aus"
-  },
-  {
-   "c": "Welt",
-   "t": "Geiselnahme an Kupfermine in Pakistan"
-  },
-  {
-   "c": "Mainz & Region",
    "t": "Taubenpest in Trier ausgebrochen: Was jetzt wichtig ist"
   },
   {
    "c": "Deutschland",
-   "t": "Wenn Ehrenamtler immer mehr Aufgaben schultern"
+   "t": "Großspender treten nach Annäherung an AfD aus dem BSW aus"
   },
   {
    "c": "Welt",
@@ -76,8 +76,8 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-05T21:17:23.154+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1205/TV-20261205-2115-5000.webxl.h264.mp4",
+  "date": "2026-12-06T03:07:44.946+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1206/TV-20261206-0245-0900.webxl.h264.mp4",
   "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1206/AU-20261206-0255-1100.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
