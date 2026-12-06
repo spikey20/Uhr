@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:43:58Z",
+ "updated": "2026-12-06T20:39:03Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,7 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "Treffen in Rom: Le Pen und Meloni suchen Schulterschluss"
+   "t": "Eisenkot meldet Regierungsbildung in Israel"
   },
   {
    "c": "Mainz & Region",
@@ -19,7 +19,7 @@
   },
   {
    "c": "Welt",
-   "t": "Huthi-Miliz beschießt Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad"
+   "t": "Treffen in Rom: Le Pen und Meloni suchen Schulterschluss"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "Mindestens 80 Tote bei Angriffen in Nigeria - Opfer überwiegend Christen"
+   "t": "Huthi-Miliz beschießt Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad"
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Nahostkonflikt: Steinmeier wirbt in Israel für Zweistaatenlösung"
+   "t": "Mindestens 80 Tote bei Angriffen in Nigeria - Opfer überwiegend Christen"
   },
   {
    "c": "Mainz & Region",
@@ -55,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "Kindergarten in der Ukraine: Ein Leben ohne Krieg kennen sie nicht"
+   "t": "Nahostkonflikt: Steinmeier wirbt in Israel für Zweistaatenlösung"
   },
   {
    "c": "Mainz & Region",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-06T17:30:07.993+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1206/TV-20261206-1727-3000.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1206/AU-20261206-1728-1900.mp3",
+  "date": "2026-12-06T21:09:19.209+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1206/TV-20261206-2107-0000.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1206/AU-20261206-2107-4600.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
