@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-07T09:19:48Z",
+ "updated": "2026-12-07T10:44:20Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Warum Siegmund in Sachsen-Anhalt Ministerpräsident werden könnte"
+  },
+  {
+   "c": "Welt",
+   "t": "Verschollenes Passagierflugzeug: Neue Suche nach Flug MH370"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Ausgesetztes Baby in Trierer Park: 21-Jährige vor Gericht"
+  },
   {
    "c": "Deutschland",
    "t": "Umfrage: Gesetzlich Versicherte warten 14 Tage auf Facharzttermin"
@@ -11,7 +23,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Ausgesetztes Baby in Trierer Park: 21-Jährige vor Gericht"
+   "t": "Cyber-Angriffe - Wie kann man sich auf einen Blackout vorbereiten?"
   },
   {
    "c": "Deutschland",
@@ -23,7 +35,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Cyber-Angriffe - Wie kann man sich auf einen Blackout vorbereiten?"
+   "t": "Trend \"Binge Drinking\": Wieder mehr Jugendliche mit einer Alkoholvergiftung"
   },
   {
    "c": "Deutschland",
@@ -35,7 +47,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Trend \"Binge Drinking\": Wieder mehr Jugendliche mit einer Alkoholvergiftung"
+   "t": "Nachwuchs in Landwirtschaft und Weinbau fehlt: Warum junge Leute in RLP zögern"
   },
   {
    "c": "Deutschland",
@@ -55,30 +67,18 @@
   },
   {
    "c": "Welt",
-   "t": "Augenzeuge zu Pearl Harbor: \"Der Himmel war voller Flugzeuge\""
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Bibbern für den Kältekick: Wie fühlt sich Eisbaden wirklich an?"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Streit über Umgang mit der AfD: BSW-Vize kehren Partei den Rücken"
-  },
-  {
-   "c": "Welt",
    "t": "Treffen in Rom: Le Pen und Meloni suchen Schulterschluss"
   },
   {
    "c": "Mainz & Region",
-   "t": "Vom neuen Lilly-Standort profitieren schon jetzt Restaurants und Hotels in Alzey"
+   "t": "Bibbern für den Kältekick: Wie fühlt sich Eisbaden wirklich an?"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-07T10:01:03.876+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1207/TV-20261207-0957-2400.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1207/AU-20261207-0958-2100.mp3",
+  "date": "2026-12-07T11:09:05.796+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1207/TV-20261207-1104-3100.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1207/AU-20261207-1105-2200.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
