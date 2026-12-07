@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-07T17:55:48Z",
+ "updated": "2026-12-07T18:57:09Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Glatteis sorgt in Deutschland für Unfälle und Stürze"
+   "t": "ARD-Umfrage: Leichte Verschiebung nach rechts"
   },
   {
    "c": "Welt",
@@ -15,7 +15,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Sachsen-Anhalt: Einigt sich die demokratische Mitte noch?"
+   "t": "Glatteis sorgt in Deutschland für Unfälle und Stürze"
   },
   {
    "c": "Welt",
@@ -27,11 +27,23 @@
   },
   {
    "c": "Deutschland",
-   "t": "Warum Siegmund in Sachsen-Anhalt Ministerpräsident werden könnte"
+   "t": "Sachsen-Anhalt: Einigt sich die demokratische Mitte noch?"
   },
   {
    "c": "Welt",
    "t": "Brand in Wasserstoff-Pipeline legt Rotterdamer Hafen lahm"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Trotz Wirtschaftsflaute: Landtag plant mehr Geld für Abgeordnete"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Warum Siegmund in Sachsen-Anhalt Ministerpräsident werden könnte"
+  },
+  {
+   "c": "Welt",
+   "t": "Guterres-Nachfolge: Warum die Favoritin Nusseibeh so umstritten ist"
   },
   {
    "c": "Mainz & Region",
@@ -43,18 +55,6 @@
   },
   {
    "c": "Welt",
-   "t": "Guterres-Nachfolge: Warum die Favoritin Nusseibeh so umstritten ist"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Trotz Wirtschaftsflaute: Landtag plant mehr Geld für Abgeordnete"
-  },
-  {
-   "c": "Deutschland",
-   "t": "CDU einigt sich auf Zieschang als Kandidatin in Sachsen-Anhalt"
-  },
-  {
-   "c": "Welt",
    "t": "Verschollenes Passagierflugzeug: Neue Suche nach Flug MH370"
   },
   {
@@ -63,7 +63,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "CDU-Landesvorstand öffnet Weg für eigenen Kandidaten in Sachsen-Anhalt"
+   "t": "CDU einigt sich auf Zieschang als Kandidatin in Sachsen-Anhalt"
   },
   {
    "c": "Welt",
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Wo \"Made in Germany\" noch spitze ist"
+   "t": "Schwerer Unfall bei Kirn: Bus stürzt Böschung hinunter"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-07T18:36:46.462+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1207/TV-20261207-1833-3200.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1207/AU-20261207-1834-2000.mp3",
+  "date": "2026-12-07T19:29:58.104+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1207/TV-20261207-1927-3200.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1207/AU-20261207-1928-1900.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
