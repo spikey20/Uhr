@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-08T17:51:24Z",
+ "updated": "2026-12-08T18:48:29Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "\"Zäsur für die politische Kultur der Bundesrepublik\""
+  },
+  {
+   "c": "Welt",
+   "t": "EU-Reaktionen auf Siegmund-Wahl: \"Zweifellos die letzte Warnstufe\""
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Nach Siegmund-Wahl: AfD in Rheinland-Pfalz jubelt, andere Parteien erschüttert"
+  },
   {
    "c": "Deutschland",
    "t": "Posten in AfD-Landesregierung: CDU will Parteiausschluss Mohrings"
@@ -11,7 +23,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "RLP will mit mehreren Bundesländern AfD-Verbot prüfen"
+   "t": "AfD-Regierung in Sachsen-Anhalt - Menschen in RLP versammeln sich zu Mahnwachen"
   },
   {
    "c": "Deutschland",
@@ -23,7 +35,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Nach Siegmund-Wahl: AfD in Rheinland-Pfalz jubelt, andere Parteien erschüttert"
+   "t": "RLP will mit mehreren Bundesländern AfD-Verbot prüfen"
   },
   {
    "c": "Deutschland",
@@ -35,7 +47,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "AfD-Regierung in Sachsen-Anhalt - Menschen in RLP versammeln sich zu Mahnwachen"
+   "t": "Weniger Kinder, bessere Betreuung? Die Zukunft der Kitas in RLP"
   },
   {
    "c": "Deutschland",
@@ -47,23 +59,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Weniger Kinder, bessere Betreuung? Die Zukunft der Kitas in RLP"
-  },
-  {
-   "c": "Deutschland",
-   "t": "AfD-Kandidat Siegmund ist Ministerpräsident von Sachsen-Anhalt"
-  },
-  {
-   "c": "Welt",
-   "t": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn"
-  },
-  {
-   "c": "Mainz & Region",
    "t": "Glatteis und Schnee: Erste Unfälle in RLP"
   },
   {
    "c": "Deutschland",
-   "t": "Keine absolute Mehrheit im ersten Wahlgang für AfD-Kandidat Siegmund"
+   "t": "AfD-Kandidat Siegmund ist Ministerpräsident von Sachsen-Anhalt"
   },
   {
    "c": "Welt",
@@ -78,7 +78,7 @@
   "title": "tagesschau in 100 Sekunden",
   "date": "2026-12-08T18:38:14.622+01:00",
   "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1208/TV-20261208-1835-4800.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1208/AU-20261208-1836-3900.mp3",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1208/AU-20261208-1936-4600.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
