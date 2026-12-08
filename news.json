@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-08T08:29:11Z",
+ "updated": "2026-12-08T09:44:09Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab"
+   "t": "Keine absolute Mehrheit im ersten Wahlgang für AfD-Kandidat Siegmund"
   },
   {
    "c": "Welt",
@@ -11,11 +11,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "++ Protest aus RLP vor Wahl in Magdeburg ++ Arbeiten an Zellertalbahn dauern länger ++ Wunschliste für Zootiere ++"
+   "t": "Immer mehr schwerstkranke Menschen dürfen zuhause sterben"
   },
   {
    "c": "Deutschland",
-   "t": "Schwarz-rote Koalition kippt Zeitplan für Rentenpaket"
+   "t": "So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab"
   },
   {
    "c": "Welt",
@@ -27,7 +27,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Zahlreiche Proteste geplant zur Ministerpräsidentenwahl in Sachsen-Anhalt"
+   "t": "Schwarz-rote Koalition kippt Zeitplan für Rentenpaket"
   },
   {
    "c": "Welt",
@@ -39,7 +39,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "ARD-Umfrage: Leichte Verschiebung nach rechts"
+   "t": "Zahlreiche Proteste geplant zur Ministerpräsidentenwahl in Sachsen-Anhalt"
   },
   {
    "c": "Welt",
@@ -47,11 +47,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Immer mehr schwerstkranke Menschen dürfen zuhause sterben"
+   "t": "Glatteis, etwas Schnee und dann mild mit Sturmböen in RLP"
   },
   {
    "c": "Deutschland",
-   "t": "SPD und Grüne in Sachsen-Anhalt unterstützen CDU-Kandidatin Zieschang"
+   "t": "ARD-Umfrage: Leichte Verschiebung nach rechts"
   },
   {
    "c": "Welt",
@@ -59,11 +59,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Glatteis, etwas Schnee und dann mild mit Sturmböen in RLP"
+   "t": "Debatte um AfD-Verbot nimmt wieder Fahrt auf"
   },
   {
    "c": "Deutschland",
-   "t": "Glatteis sorgt in Deutschland für Unfälle und Stürze"
+   "t": "SPD und Grüne in Sachsen-Anhalt unterstützen CDU-Kandidatin Zieschang"
   },
   {
    "c": "Welt",
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Debatte um AfD-Verbot nimmt wieder Fahrt auf"
+   "t": "Trotz Wirtschaftsflaute: Landtag plant mehr Geld für Abgeordnete"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-08T04:50:07.642+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1208/TV-20261208-0447-5200.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1208/AU-20261208-0448-4000.mp3",
+  "date": "2026-12-08T10:34:13.516+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1208/TV-20261208-1031-4600.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1208/AU-20261208-1032-3500.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
