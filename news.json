@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:29:20Z",
+ "updated": "2026-12-08T04:36:57Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,7 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "Bangladesch: Kehrt Ex-Premier Hasina zurück aus dem Exil?"
+   "t": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa"
   },
   {
    "c": "Mainz & Region",
@@ -19,7 +19,7 @@
   },
   {
    "c": "Welt",
-   "t": "Israel: Eisenkots wackeliges Regierungskonstrukt"
+   "t": "Bangladesch: Kehrt Ex-Premier Hasina zurück aus dem Exil?"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "Brand in Wasserstoff-Pipeline legt Rotterdamer Hafen lahm"
+   "t": "Israel: Eisenkots wackeliges Regierungskonstrukt"
   },
   {
    "c": "Mainz & Region",
@@ -43,11 +43,11 @@
   },
   {
    "c": "Welt",
-   "t": "Guterres-Nachfolge: Warum die Favoritin Nusseibeh so umstritten ist"
+   "t": "Brand in Wasserstoff-Pipeline legt Rotterdamer Hafen lahm"
   },
   {
    "c": "Mainz & Region",
-   "t": "Ärger bei der Ausländerbehörde in Ludwigshafen: Was hat sich getan?"
+   "t": "Immer mehr schwerstkranke Menschen dürfen zuhause sterben"
   },
   {
    "c": "Deutschland",
@@ -55,11 +55,11 @@
   },
   {
    "c": "Welt",
-   "t": "Verschollenes Passagierflugzeug: Neue Suche nach Flug MH370"
+   "t": "Guterres-Nachfolge: Warum die Favoritin Nusseibeh so umstritten ist"
   },
   {
    "c": "Mainz & Region",
-   "t": "Baby in Trier ausgesetzt: Mutter hofft, dass ihr Sohn ihr einmal verzeiht"
+   "t": "Ärger bei der Ausländerbehörde in Ludwigshafen: Was hat sich getan?"
   },
   {
    "c": "Deutschland",
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Schwerer Unfall bei Kirn: Bus stürzt Böschung hinunter"
+   "t": "Baby in Trier ausgesetzt: Mutter hofft, dass ihr Sohn ihr einmal verzeiht"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-08T02:11:28.479+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1208/TV-20261208-0209-5700.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1208/AU-20261208-0210-4900.mp3",
+  "date": "2026-12-08T04:50:07.642+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1208/TV-20261208-0447-5200.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1208/AU-20261208-0448-4000.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
