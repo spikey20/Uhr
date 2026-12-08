@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-08T15:30:26Z",
+ "updated": "2026-12-08T16:58:02Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Internationale Pressestimmen: \"Alte Tabus sind gefallen, alles ist möglich\""
+   "t": "Posten in AfD-Landesregierung: CDU will Parteiausschluss Mohrings"
   },
   {
    "c": "Welt",
@@ -11,11 +11,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Weniger Kinder, bessere Betreuung? Die Zukunft der Kitas in RLP"
+   "t": "RLP will mit mehreren Bundesländern AfD-Verbot prüfen"
   },
   {
    "c": "Deutschland",
-   "t": "Sachsen-Anhalt: Was eine AfD-Regierung verändern könnte"
+   "t": "Internationale Pressestimmen: \"Alte Tabus sind gefallen, alles ist möglich\""
   },
   {
    "c": "Welt",
@@ -23,11 +23,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "RLP will mit mehreren Bundesländern AfD-Verbot prüfen"
+   "t": "Nach Siegmund-Wahl: AfD in Rheinland-Pfalz jubelt, andere Parteien erschüttert"
   },
   {
    "c": "Deutschland",
-   "t": "Steinmeier mahnt Siegmund zur Verfassungstreue"
+   "t": "Sachsen-Anhalt: Was eine AfD-Regierung ohne eigene Mehrheit verändern könnte"
   },
   {
    "c": "Welt",
@@ -39,11 +39,23 @@
   },
   {
    "c": "Deutschland",
-   "t": "AfD-Kandidat Siegmund ist Ministerpräsident von Sachsen-Anhalt"
+   "t": "Steinmeier mahnt Siegmund zur Verfassungstreue"
   },
   {
    "c": "Welt",
    "t": "Wadephul in China - Putin, Handel und viel Schnee"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Weniger Kinder, bessere Betreuung? Die Zukunft der Kitas in RLP"
+  },
+  {
+   "c": "Deutschland",
+   "t": "AfD-Kandidat Siegmund ist Ministerpräsident von Sachsen-Anhalt"
+  },
+  {
+   "c": "Welt",
+   "t": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn"
   },
   {
    "c": "Mainz & Region",
@@ -55,23 +67,11 @@
   },
   {
    "c": "Welt",
-   "t": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Gefährdungslage in Trier: Abdullah Z. hatte sein Aussehen verändert"
-  },
-  {
-   "c": "Deutschland",
-   "t": "So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab"
-  },
-  {
-   "c": "Welt",
    "t": "Albaniens schwieriger Kampf gegen die Mafia"
   },
   {
    "c": "Mainz & Region",
-   "t": "Gefahr für Allgemeinheit: Intensivstraftäterin muss in Sicherungsverwahrung"
+   "t": "Gefährdungslage in Trier: Abdullah Z. hatte sein Aussehen verändert"
   }
  ],
  "ts100": {
