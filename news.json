@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-07T21:30:20Z",
+ "updated": "2026-12-08T02:16:16Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "ARD-Umfrage: Leichte Verschiebung nach rechts"
+   "t": "Zahlreiche Proteste geplant zur Ministerpräsidentenwahl in Sachsen-Anhalt"
   },
   {
    "c": "Welt",
@@ -15,7 +15,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "SPD und Grüne in Sachsen-Anhalt unterstützen CDU-Kandidatin Zieschang"
+   "t": "ARD-Umfrage: Leichte Verschiebung nach rechts"
   },
   {
    "c": "Welt",
@@ -27,7 +27,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Glatteis sorgt in Deutschland für Unfälle und Stürze"
+   "t": "SPD und Grüne in Sachsen-Anhalt unterstützen CDU-Kandidatin Zieschang"
   },
   {
    "c": "Welt",
@@ -39,7 +39,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Sachsen-Anhalt: Einigt sich die demokratische Mitte noch?"
+   "t": "Glatteis sorgt in Deutschland für Unfälle und Stürze"
   },
   {
    "c": "Welt",
@@ -51,7 +51,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Warum Siegmund in Sachsen-Anhalt Ministerpräsident werden könnte"
+   "t": "Sachsen-Anhalt: Einigt sich die demokratische Mitte noch?"
   },
   {
    "c": "Welt",
@@ -63,7 +63,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Umfrage: Gesetzlich Versicherte warten 14 Tage auf Facharzttermin"
+   "t": "Neuneinhalb Jahre Haft für Pädokriminellen im \"White Tiger\"-Prozess"
   },
   {
    "c": "Welt",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-07T21:48:58.902+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1207/TV-20261207-2142-1600.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1207/AU-20261207-2143-0100.mp3",
+  "date": "2026-12-08T02:11:28.479+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1208/TV-20261208-0209-5700.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1208/AU-20261208-0210-4900.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
