@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:58:02Z",
+ "updated": "2026-12-08T17:51:24Z",
  "items": [
   {
    "c": "Deutschland",
@@ -35,7 +35,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Siegmund neuer Ministerpräsident von Sachsen-Anhalt - Abgeordnete aus RLP bei Demo gegen AfD in Magdeburg"
+   "t": "AfD-Regierung in Sachsen-Anhalt - Menschen in RLP versammeln sich zu Mahnwachen"
   },
   {
    "c": "Deutschland",
@@ -59,7 +59,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Glatteis, etwas Schnee und dann mild mit Sturmböen in RLP"
+   "t": "Glatteis und Schnee: Erste Unfälle in RLP"
   },
   {
    "c": "Deutschland",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-08T10:34:13.516+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1208/TV-20261208-1031-4600.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1208/AU-20261208-1032-3500.mp3",
+  "date": "2026-12-08T18:38:14.622+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1208/TV-20261208-1835-4800.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1208/AU-20261208-1836-3900.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
