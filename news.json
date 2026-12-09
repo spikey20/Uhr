@@ -1,9 +1,33 @@
 {
- "updated": "2026-12-09T13:16:49Z",
+ "updated": "2026-12-09T15:13:30Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Deutscher Wetterdienst warnt: Glatteis sorgt für zahlreiche Unfälle in Deutschland"
+   "t": "Patriarch des Motorsägenherstellers: Unternehmer Hans Peter Stihl ist tot"
+  },
+  {
+   "c": "Welt",
+   "t": "Teile von umstrittener Justizreform von israelischem Parlament gekippt"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Den Wäldern in Rheinland-Pfalz geht es schlechter"
+  },
+  {
+   "c": "Deutschland",
+   "t": "AfD will \"einschneidende Veränderungen\" - erst im Land, dann im Bund"
+  },
+  {
+   "c": "Welt",
+   "t": "Hisbollah legt Verkehr in Beirut lahm"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Überraschung: Prinz William besucht Weihnachtsstand von Eifelerin"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Politologe zur AfD: \"Die Entzauberung wird mitnichten eintreten\""
   },
   {
    "c": "Welt",
@@ -15,7 +39,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Debatte um Stimmen für Siegmund aus anderen Fraktionen"
+   "t": "Deutscher Wetterdienst warnt: Glatteis sorgt für zahlreiche Unfälle in Deutschland"
   },
   {
    "c": "Welt",
@@ -27,7 +51,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "12-Uhr-Regel an Tankstellen wird wieder abgeschafft"
+   "t": "Debatte um Stimmen für Siegmund aus anderen Fraktionen"
   },
   {
    "c": "Welt",
@@ -39,7 +63,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Diskussion über AfD-Verbotsverfahren: Wissenschaftler warnen vor Folgen"
+   "t": "12-Uhr-Regel an Tankstellen wird abgeschafft"
   },
   {
    "c": "Welt",
@@ -48,30 +72,6 @@
   {
    "c": "Mainz & Region",
    "t": "Nach Autounfall auf Koblenzer Brücke springt Mann in den Rhein"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Neuregelung der Organspende - welche Vorschläge gibt es?"
-  },
-  {
-   "c": "Welt",
-   "t": "Pakistan: Leben mit Wasserknappheit in Karatschi"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Leiche gefunden: Bahnstrecke Mainz-Koblenz drei Stunden gesperrt"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Nach Siegmund-Wahl: \"AfD wird in Sachsen-Anhalt ein Modell sehen\""
-  },
-  {
-   "c": "Welt",
-   "t": "EU-Reaktionen auf Siegmund-Wahl: \"Zweifellos die letzte Warnstufe\""
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Dachsschäden: Diese Bahnstrecken in der Pfalz werden 2027 monatelang gesperrt"
   }
  ],
  "ts100": {
