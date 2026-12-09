@@ -1,13 +1,37 @@
 {
- "updated": "2026-12-09T15:13:30Z",
+ "updated": "2026-12-09T17:04:44Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Patriarch des Motorsägenherstellers: Unternehmer Hans Peter Stihl ist tot"
+   "t": "Nach Siegmund-Wahl in Sachsen-Anhalt: Tumulte im Bundestag"
+  },
+  {
+   "c": "Welt",
+   "t": "Israel: Eisenkot schließt Koalitionsvereinbarung mit Ultraorthodoxen"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Ministerpräsident Schnieder und das AfD-Verbotsverfahren - Eine Analyse"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Das Fachwissen sitzt im Kabinett Siegmund in der zweiten Reihe"
   },
   {
    "c": "Welt",
    "t": "Teile von umstrittener Justizreform von israelischem Parlament gekippt"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Steuerzahlerbund gegen geplante Diätenerhöhung in RLP"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Organspende: Ist eine Widerspruchsregelung die Lösung?"
+  },
+  {
+   "c": "Welt",
+   "t": "Hisbollah legt Verkehr in Beirut lahm"
   },
   {
    "c": "Mainz & Region",
@@ -19,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Hisbollah legt Verkehr in Beirut lahm"
+   "t": "Weltgesundheitsorganisation: Malaria breitet sich immer stärker aus"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "Weltgesundheitsorganisation: Malaria breitet sich immer stärker aus"
+   "t": "Reporter ohne Grenzen: Weltweit deutlich weniger Journalisten getötet"
   },
   {
    "c": "Mainz & Region",
@@ -43,35 +67,11 @@
   },
   {
    "c": "Welt",
-   "t": "Reporter ohne Grenzen: Weltweit deutlich weniger Journalisten getötet"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Warum in der Vulkaneifel so viele junge Hausärzte arbeiten"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Debatte um Stimmen für Siegmund aus anderen Fraktionen"
-  },
-  {
-   "c": "Welt",
-   "t": "Prinzessin Dianas \"Rachekleid\" wird versteigert"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Weniger Kinder, bessere Betreuung? Die Zukunft der Kitas in RLP"
-  },
-  {
-   "c": "Deutschland",
-   "t": "12-Uhr-Regel an Tankstellen wird abgeschafft"
-  },
-  {
-   "c": "Welt",
    "t": "EU-Parlament: Zur Halbzeit eine gemischte Bilanz"
   },
   {
    "c": "Mainz & Region",
-   "t": "Nach Autounfall auf Koblenzer Brücke springt Mann in den Rhein"
+   "t": "Warum in der Vulkaneifel so viele junge Hausärzte arbeiten"
   }
  ],
  "ts100": {
