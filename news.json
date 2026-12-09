@@ -1,25 +1,13 @@
 {
- "updated": "2026-12-09T07:06:41Z",
+ "updated": "2026-12-09T09:31:57Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Zahl der Anträge auf Kriegsdienstverweigerung steigt"
+   "t": "Diskussion über AfD-Verbotsverfahren: Wissenschaftler warnen vor Folgen"
   },
   {
    "c": "Welt",
-   "t": "Pakistan: Leben mit Wasserknappheit in Karatschi"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "++ Mahnwachen nach AfD-Wahlsieg ++ Leichenfund an Bahnstrecke ++ Glättegefahr ++"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Wie die AfD-Regierung in Magdeburg die Berliner Koalition belastet"
-  },
-  {
-   "c": "Welt",
-   "t": "Israel im Umbruch: Netanjahu droht Machtverlust"
+   "t": "EU-Parlament: Zur Halbzeit eine gemischte Bilanz"
   },
   {
    "c": "Mainz & Region",
@@ -27,11 +15,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Siegmund nach Wahl im Interview: \"Guter Tag für Demokratie\""
+   "t": "Neuregelung der Organspende - welche Vorschläge gibt es?"
   },
   {
    "c": "Welt",
-   "t": "Angriff der Huthi-Miliz auf Riad: Kingdom-Tower-Wolkenkratzer getroffen"
+   "t": "Pakistan: Leben mit Wasserknappheit in Karatschi"
   },
   {
    "c": "Mainz & Region",
@@ -39,11 +27,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Tausende demonstrieren bundesweit gegen AfD-Regierung in Sachsen-Anhalt"
+   "t": "Nach Siegmund-Wahl: \"AfD wird in Sachsen-Anhalt ein Modell sehen\""
   },
   {
    "c": "Welt",
-   "t": "EU-Reaktionen auf Siegmund-Wahl: \"Zweifellos die letzte Warnstufe\""
+   "t": "Israel im Umbruch: Netanjahu droht Machtverlust"
   },
   {
    "c": "Mainz & Region",
@@ -51,11 +39,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "\"Zäsur für die politische Kultur der Bundesrepublik\""
+   "t": "Zahl der Anträge auf Kriegsdienstverweigerung steigt"
   },
   {
    "c": "Welt",
-   "t": "Zwei Jahre nach Assad-Sturz: Syrien richtet sich langsam wieder auf"
+   "t": "Angriff der Huthi-Miliz auf Riad: Kingdom-Tower-Wolkenkratzer getroffen"
   },
   {
    "c": "Mainz & Region",
@@ -63,7 +51,19 @@
   },
   {
    "c": "Deutschland",
-   "t": "Posten in AfD-Landesregierung: CDU will Parteiausschluss Mohrings"
+   "t": "Wie die AfD-Regierung in Magdeburg die Berliner Koalition belastet"
+  },
+  {
+   "c": "Welt",
+   "t": "EU-Reaktionen auf Siegmund-Wahl: \"Zweifellos die letzte Warnstufe\""
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Weniger Kinder, bessere Betreuung? Die Zukunft der Kitas in RLP"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Siegmund nach Wahl im Interview: \"Guter Tag für Demokratie\""
   },
   {
    "c": "Welt",
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Weniger Kinder, bessere Betreuung? Die Zukunft der Kitas in RLP"
+   "t": "Warum in der Vulkaneifel so viele junge Hausärzte arbeiten"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-09T05:02:18.065+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1209/TV-20261209-0459-4700.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1209/AU-20261209-0500-3300.mp3",
+  "date": "2026-12-09T10:04:20.500+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1209/TV-20261209-1003-1400.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1209/AU-20261209-1004-0400.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
