@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-09T11:33:47Z",
+ "updated": "2026-12-09T13:16:49Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Debatte um Stimmen für Siegmund aus anderen Fraktionen"
+   "t": "Deutscher Wetterdienst warnt: Glatteis sorgt für zahlreiche Unfälle in Deutschland"
   },
   {
    "c": "Welt",
-   "t": "Prinzessin Dianas \"Rachekleid\" wird versteigert"
+   "t": "Weltgesundheitsorganisation: Malaria breitet sich immer stärker aus"
   },
   {
    "c": "Mainz & Region",
@@ -15,47 +15,23 @@
   },
   {
    "c": "Deutschland",
+   "t": "Debatte um Stimmen für Siegmund aus anderen Fraktionen"
+  },
+  {
+   "c": "Welt",
+   "t": "Reporter ohne Grenzen: Weltweit deutlich weniger Journalisten getötet"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Warum in der Vulkaneifel so viele junge Hausärzte arbeiten"
+  },
+  {
+   "c": "Deutschland",
    "t": "12-Uhr-Regel an Tankstellen wird wieder abgeschafft"
   },
   {
    "c": "Welt",
-   "t": "EU-Parlament: Zur Halbzeit eine gemischte Bilanz"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Nach Siegmund-Wahl: AfD in Rheinland-Pfalz jubelt, andere Parteien erschüttert"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Diskussion über AfD-Verbotsverfahren: Wissenschaftler warnen vor Folgen"
-  },
-  {
-   "c": "Welt",
-   "t": "Pakistan: Leben mit Wasserknappheit in Karatschi"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "AfD-Regierung in Sachsen-Anhalt - Menschen in RLP versammeln sich zu Mahnwachen"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Neuregelung der Organspende - welche Vorschläge gibt es?"
-  },
-  {
-   "c": "Welt",
-   "t": "Israel im Umbruch: Netanjahu droht Machtverlust"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "RLP will mit mehreren Bundesländern AfD-Verbot prüfen"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Nach Siegmund-Wahl: \"AfD wird in Sachsen-Anhalt ein Modell sehen\""
-  },
-  {
-   "c": "Welt",
-   "t": "Angriff der Huthi-Miliz auf Riad: Kingdom-Tower-Wolkenkratzer getroffen"
+   "t": "Prinzessin Dianas \"Rachekleid\" wird versteigert"
   },
   {
    "c": "Mainz & Region",
@@ -63,7 +39,31 @@
   },
   {
    "c": "Deutschland",
-   "t": "Zahl der Anträge auf Kriegsdienstverweigerung steigt"
+   "t": "Diskussion über AfD-Verbotsverfahren: Wissenschaftler warnen vor Folgen"
+  },
+  {
+   "c": "Welt",
+   "t": "EU-Parlament: Zur Halbzeit eine gemischte Bilanz"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Nach Autounfall auf Koblenzer Brücke springt Mann in den Rhein"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Neuregelung der Organspende - welche Vorschläge gibt es?"
+  },
+  {
+   "c": "Welt",
+   "t": "Pakistan: Leben mit Wasserknappheit in Karatschi"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Leiche gefunden: Bahnstrecke Mainz-Koblenz drei Stunden gesperrt"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Nach Siegmund-Wahl: \"AfD wird in Sachsen-Anhalt ein Modell sehen\""
   },
   {
    "c": "Welt",
@@ -71,7 +71,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Warum in der Vulkaneifel so viele junge Hausärzte arbeiten"
+   "t": "Dachsschäden: Diese Bahnstrecken in der Pfalz werden 2027 monatelang gesperrt"
   }
  ],
  "ts100": {
