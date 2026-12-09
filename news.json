@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-09T09:31:57Z",
+ "updated": "2026-12-09T11:33:47Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Diskussion über AfD-Verbotsverfahren: Wissenschaftler warnen vor Folgen"
+   "t": "Debatte um Stimmen für Siegmund aus anderen Fraktionen"
+  },
+  {
+   "c": "Welt",
+   "t": "Prinzessin Dianas \"Rachekleid\" wird versteigert"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Viele Unfälle durch Regen und Glatteis in RLP"
+  },
+  {
+   "c": "Deutschland",
+   "t": "12-Uhr-Regel an Tankstellen wird wieder abgeschafft"
   },
   {
    "c": "Welt",
@@ -11,11 +23,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Regen und Glatteis in RLP"
+   "t": "Nach Siegmund-Wahl: AfD in Rheinland-Pfalz jubelt, andere Parteien erschüttert"
   },
   {
    "c": "Deutschland",
-   "t": "Neuregelung der Organspende - welche Vorschläge gibt es?"
+   "t": "Diskussion über AfD-Verbotsverfahren: Wissenschaftler warnen vor Folgen"
   },
   {
    "c": "Welt",
@@ -23,11 +35,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Nach Siegmund-Wahl: AfD in Rheinland-Pfalz jubelt, andere Parteien erschüttert"
+   "t": "AfD-Regierung in Sachsen-Anhalt - Menschen in RLP versammeln sich zu Mahnwachen"
   },
   {
    "c": "Deutschland",
-   "t": "Nach Siegmund-Wahl: \"AfD wird in Sachsen-Anhalt ein Modell sehen\""
+   "t": "Neuregelung der Organspende - welche Vorschläge gibt es?"
   },
   {
    "c": "Welt",
@@ -35,11 +47,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "AfD-Regierung in Sachsen-Anhalt - Menschen in RLP versammeln sich zu Mahnwachen"
+   "t": "RLP will mit mehreren Bundesländern AfD-Verbot prüfen"
   },
   {
    "c": "Deutschland",
-   "t": "Zahl der Anträge auf Kriegsdienstverweigerung steigt"
+   "t": "Nach Siegmund-Wahl: \"AfD wird in Sachsen-Anhalt ein Modell sehen\""
   },
   {
    "c": "Welt",
@@ -47,27 +59,15 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "RLP will mit mehreren Bundesländern AfD-Verbot prüfen"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Wie die AfD-Regierung in Magdeburg die Berliner Koalition belastet"
-  },
-  {
-   "c": "Welt",
-   "t": "EU-Reaktionen auf Siegmund-Wahl: \"Zweifellos die letzte Warnstufe\""
-  },
-  {
-   "c": "Mainz & Region",
    "t": "Weniger Kinder, bessere Betreuung? Die Zukunft der Kitas in RLP"
   },
   {
    "c": "Deutschland",
-   "t": "Siegmund nach Wahl im Interview: \"Guter Tag für Demokratie\""
+   "t": "Zahl der Anträge auf Kriegsdienstverweigerung steigt"
   },
   {
    "c": "Welt",
-   "t": "Großbritannien plant Social-Verbot für unter 16-Jährige ab Mai"
+   "t": "EU-Reaktionen auf Siegmund-Wahl: \"Zweifellos die letzte Warnstufe\""
   },
   {
    "c": "Mainz & Region",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-09T10:04:20.500+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1209/TV-20261209-1003-1400.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1209/AU-20261209-1004-0400.mp3",
+  "date": "2026-12-09T11:21:54.735+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1209/TV-20261209-1111-5700.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1209/AU-20261209-1112-4200.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
