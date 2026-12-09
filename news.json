@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:04:44Z",
+ "updated": "2026-12-09T18:36:45Z",
  "items": [
   {
    "c": "Deutschland",
@@ -59,7 +59,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Viele Unfälle durch Regen und Glatteis in RLP"
+   "t": "Bundeswehr-Standorte in Koblenz und Rennerod werden verstärkt"
   },
   {
    "c": "Deutschland",
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Warum in der Vulkaneifel so viele junge Hausärzte arbeiten"
+   "t": "Viele Unfälle durch Regen und Glatteis in RLP"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-09T11:21:54.735+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1209/TV-20261209-1111-5700.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1209/AU-20261209-1112-4200.mp3",
+  "date": "2026-12-09T18:41:10.620+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1209/TV-20261209-1839-2400.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1209/AU-20261209-1840-1100.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
