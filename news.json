@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-09T03:52:14Z",
+ "updated": "2026-12-09T05:18:28Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Siegmund nach Wahl im Interview: \"Guter Tag für Demokratie\""
+   "t": "Zahl der Anträge auf Kriegsdienstverweigerung steigt"
+  },
+  {
+   "c": "Welt",
+   "t": "Israel im Umbruch: Netanjahu droht Machtverlust"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "++ Mahnwachen nach AfD-Wahlsieg ++ Leichenfund an Bahnstrecke ++ Glättegefahr ++"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Wie die AfD-Regierung in Magdeburg die Berliner Koalition belastet"
   },
   {
    "c": "Welt",
@@ -15,7 +27,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Tausende demonstrieren bundesweit gegen AfD-Regierung in Sachsen-Anhalt"
+   "t": "Siegmund nach Wahl im Interview: \"Guter Tag für Demokratie\""
   },
   {
    "c": "Welt",
@@ -27,7 +39,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "\"Zäsur für die politische Kultur der Bundesrepublik\""
+   "t": "Tausende demonstrieren bundesweit gegen AfD-Regierung in Sachsen-Anhalt"
   },
   {
    "c": "Welt",
@@ -39,7 +51,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Posten in AfD-Landesregierung: CDU will Parteiausschluss Mohrings"
+   "t": "\"Zäsur für die politische Kultur der Bundesrepublik\""
   },
   {
    "c": "Welt",
@@ -51,7 +63,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Internationale Pressestimmen: \"Alte Tabus sind gefallen, alles ist möglich\""
+   "t": "Posten in AfD-Landesregierung: CDU will Parteiausschluss Mohrings"
   },
   {
    "c": "Welt",
@@ -60,25 +72,13 @@
   {
    "c": "Mainz & Region",
    "t": "Weniger Kinder, bessere Betreuung? Die Zukunft der Kitas in RLP"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Sachsen-Anhalt: Was eine AfD-Regierung ohne eigene Mehrheit verändern könnte"
-  },
-  {
-   "c": "Welt",
-   "t": "Albaniens schwieriger Kampf gegen die Mafia"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Regen und Glatteis in RLP"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-09T01:54:19.410+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1209/TV-20261209-0151-3200.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1209/AU-20261209-0152-1600.mp3",
+  "date": "2026-12-09T05:02:18.065+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1209/TV-20261209-0459-4700.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1209/AU-20261209-0500-3300.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
