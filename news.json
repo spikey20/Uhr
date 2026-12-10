@@ -1,17 +1,29 @@
 {
- "updated": "2026-12-10T05:14:53Z",
+ "updated": "2026-12-10T07:11:55Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Organspende-Beschluss: Zuspruch von Ärzten, Kritik von Patientenschützer"
+  },
+  {
+   "c": "Welt",
+   "t": "Nach Leitzinserhöhung - Trump schimpft über US-Notenbank"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "++ Backen mit Herz ++ Zuspruch für neue Organspende-Regelung ++ Gladiators Trier holen Gruppensieg ++"
+  },
   {
    "c": "Deutschland",
    "t": "Die erste Ministerpräsidentenkonferenz mit Siegmund"
   },
   {
    "c": "Welt",
-   "t": "Ergänzung zum Bargeld: Digitaler Euro soll 2029 kommen"
+   "t": "Frankreich: Folklore unter Verdacht"
   },
   {
    "c": "Mainz & Region",
-   "t": "++ Zuspruch für neue Organspenderegelung ++ Backen mit Herz ++ Gladiators Trier holen Gruppensieg ++"
+   "t": "Ministerpräsident Schnieder und das AfD-Verbotsverfahren - Eine Analyse"
   },
   {
    "c": "Deutschland",
@@ -23,7 +35,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Ministerpräsident Schnieder und das AfD-Verbotsverfahren - Eine Analyse"
+   "t": "Erstes Ministerpräsidententreffen mit einem AfD-Regierungschef"
   },
   {
    "c": "Deutschland",
@@ -35,7 +47,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Erstes Ministerpräsidententreffen mit einem AfD-Regierungschef"
+   "t": "Verfassungsgerichtshof in Koblenz prüft: Wer darf als Bürgermeister kandidieren?"
   },
   {
    "c": "Deutschland",
@@ -55,23 +67,11 @@
   },
   {
    "c": "Welt",
-   "t": "Hisbollah legt Verkehr in Beirut lahm"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Kliniken in der Pfalz befürworten neues Organspendegesetz"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Nach Siegmund-Wahl in Sachsen-Anhalt: Tumulte im Bundestag"
-  },
-  {
-   "c": "Welt",
    "t": "EU-Parlament: Zur Halbzeit eine gemischte Bilanz"
   },
   {
    "c": "Mainz & Region",
-   "t": "Bundeswehr-Standorte in Koblenz und Rennerod werden verstärkt"
+   "t": "Kliniken in der Pfalz befürworten neues Organspendegesetz"
   }
  ],
  "ts100": {
