@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-10T13:26:11Z",
+ "updated": "2026-12-10T15:16:52Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Schneller Wohnungen planen: Bundestag beschließt neues Baurecht"
+   "t": "Wie gefährdet ist der Verfassungsschutz in Sachsen-Anhalt?"
   },
   {
    "c": "Welt",
-   "t": "EU-Einigung: Militärtransporte haben im Krisenfall Vorfahrt"
+   "t": "Entscheidung über europäischen Haushalt auf Januar verschoben"
   },
   {
    "c": "Mainz & Region",
@@ -15,11 +15,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Mohring will auch als Teil der AfD-Regierung in CDU bleiben"
+   "t": "Pkw-Maut: Staatsanwaltschaft fordert Geldstrafe für Scheuer"
   },
   {
    "c": "Welt",
-   "t": "Australien: Social-Media-Verbot hat kaum etwas verändert"
+   "t": "EU-Einigung: Militärtransporte haben im Krisenfall Vorfahrt"
   },
   {
    "c": "Mainz & Region",
@@ -27,11 +27,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Was auf Sachsen-Anhalts Beamte zukommen könnte"
+   "t": "Schneller Wohnungen planen: Bundestag beschließt neues Baurecht"
   },
   {
    "c": "Welt",
-   "t": "Offenbar Attentatsversuch auf Kolumbiens Präsident"
+   "t": "Australien: Social-Media-Verbot hat kaum etwas verändert"
   },
   {
    "c": "Mainz & Region",
@@ -39,11 +39,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Organspende-Beschluss: Zuspruch von Ärzten, Kritik von Patientenschützer"
+   "t": "Mohring will auch als Teil der AfD-Regierung in CDU bleiben"
   },
   {
    "c": "Welt",
-   "t": "Nobelpreise in Stockholm: \"Das erlebt man nur einmal im Leben\""
+   "t": "Offenbar Attentatsversuch auf Kolumbiens Präsident"
   },
   {
    "c": "Mainz & Region",
@@ -51,11 +51,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Die erste Ministerpräsidentenkonferenz mit Siegmund"
+   "t": "Was auf Sachsen-Anhalts Beamte zukommen könnte"
   },
   {
    "c": "Welt",
-   "t": "Kinostart vor 25 Jahren: Hobbingen begeistert Touristen noch immer"
+   "t": "Nobelpreise in Stockholm: \"Das erlebt man nur einmal im Leben\""
   },
   {
    "c": "Mainz & Region",
@@ -63,7 +63,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Schwesig zur Kandidatur für SPD-Vorsitz: \"Wir müssen die Partei sein, die Haltung zeigt\""
+   "t": "Organspende-Beschluss: Zuspruch von Ärzten, Kritik von Patientenschützer"
   },
   {
    "c": "Welt",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-10T10:13:25.913+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1210/TV-20261210-1010-0900.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1210/AU-20261210-1011-1400.mp3",
+  "date": "2026-12-10T14:30:48.260+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1210/TV-20261210-1426-5800.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1210/AU-20261210-1427-4900.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
