@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:58:53Z",
+ "updated": "2026-12-11T01:23:15Z",
  "items": [
   {
    "c": "Deutschland",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-10T18:32:10.245+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1210/TV-20261210-1829-2100.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1210/AU-20261210-1830-1200.mp3",
+  "date": "2026-12-11T02:03:46.854+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1211/TV-20261211-0150-0700.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1211/AU-20261211-0150-5200.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
