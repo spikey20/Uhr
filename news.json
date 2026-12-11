@@ -1,13 +1,25 @@
 {
- "updated": "2026-12-11T17:57:18Z",
+ "updated": "2026-12-11T19:06:39Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "\"Freedom Day\": Initiative kauft deutschlandweit Schwarzfahrer frei"
+  },
+  {
+   "c": "Welt",
+   "t": "Russische Teams werden von Sportwettbewerben in EU verbannt"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Schweinepest in der Pfalz: Zwei tote Wildschweine bei Ottersheim infiziert"
+  },
   {
    "c": "Deutschland",
    "t": "Kühnert: \"Glaube nicht mehr an Zauberfaktor des Personalwechsels\""
   },
   {
    "c": "Welt",
-   "t": "Regierungswechsel in Israel: Ein anderer Ton, aber noch keine Wende"
+   "t": "Putin stimmt laut Trump zwei Feuerpausen zu"
   },
   {
    "c": "Mainz & Region",
@@ -19,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "Ukraine: Tote bei Angriff auf Bus - Autoexplosion in Kiew"
+   "t": "Regierungswechsel in Israel: Ein anderer Ton, aber noch keine Wende"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Zigaretten-Freimenge aus EU-Ausland sinkt deutlich auf eine Stange"
+   "t": "Ukraine: Tote bei Angriff auf Bus - Autoexplosion in Kiew"
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "Neue Minderheitsregierung: Israels wichtigste Minister unter Eisenkot"
+   "t": "Zigaretten-Freimenge aus EU-Ausland sinkt deutlich auf eine Stange"
   },
   {
    "c": "Mainz & Region",
@@ -55,23 +67,11 @@
   },
   {
    "c": "Welt",
-   "t": "Internationale Glückwünsche an Israels neuen Premier Eisenkot"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Rechtsextremist nach Party an der Mosel zu Geldstrafe verurteilt"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Bundestag beschließt schwarz-rote Pflegereform"
-  },
-  {
-   "c": "Welt",
    "t": "Von der Leyen will 2029 als EU-Kommissionspräsidentin aufhören"
   },
   {
    "c": "Mainz & Region",
-   "t": "Mehr Klassen geplant: Protest gegen IGS-Ausbaupläne in Mainz-Bingen"
+   "t": "Rechtsextremist nach Party an der Mosel zu Geldstrafe verurteilt"
   }
  ],
  "ts100": {
