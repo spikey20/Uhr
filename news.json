@@ -1,9 +1,33 @@
 {
- "updated": "2026-12-11T03:09:02Z",
+ "updated": "2026-12-11T05:07:33Z",
  "items": [
   {
    "c": "Deutschland",
+   "t": "Pflegereform im Bundestag: Wer künftig mehr zahlen soll"
+  },
+  {
+   "c": "Welt",
+   "t": "Produzieren unter Beschuss: Wirtschaft in der Ukraine"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "++ Land kürzt Geld für 29 RLP-Kommunen ++ Polizei fasst Serieneinbrecher in KL ++ Viele Weihnachtsbäume abgestorben ++"
+  },
+  {
+   "c": "Deutschland",
    "t": "Bundestag beschließt mehr Lärmschutz an Flughäfen"
+  },
+  {
+   "c": "Welt",
+   "t": "Neue Regierung Eisenkot: Israel zwischen \"Heilung\" und Kampfansage"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "29 Kommunen sollen fast 40 Millionen Euro verlieren"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Erste MPK mit AfD-Beteiligung: Die Länder üben den neuen Spagat"
   },
   {
    "c": "Welt",
@@ -15,7 +39,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Erste MPK mit AfD-Beteiligung: Die Länder üben den neuen Spagat"
+   "t": "Klingbeil will offenbar Bovenschulte als möglichen Nachfolger"
   },
   {
    "c": "Welt",
@@ -27,7 +51,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Klingbeil will offenbar Bovenschulte als möglichen Nachfolger"
+   "t": "Schnieder warnt vor Normalisierung von AfD-Ministern"
   },
   {
    "c": "Welt",
@@ -39,31 +63,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Schnieder warnt vor Normalisierung von AfD-Ministern"
-  },
-  {
-   "c": "Welt",
-   "t": "Jahrespressekonferenz: Putin gibt sich siegessicher und schwört Volk ein"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Verfassungsgerichtshof in Koblenz prüft: Wer darf als Bürgermeister kandidieren?"
-  },
-  {
-   "c": "Deutschland",
    "t": "Kann die AfD die Medienstaatsverträge kündigen?"
-  },
-  {
-   "c": "Welt",
-   "t": "Entscheidung über europäischen Haushalt auf Januar verschoben"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Organempfängerin Hügelschäfer: Ohne Organspende wäre ich nicht mehr da"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Sachsen-Anhalt : AfD will Medienstaatsverträge kündigen"
   },
   {
    "c": "Welt",
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Kliniken in der Pfalz befürworten neues Organspendegesetz"
+   "t": "Verfassungsgerichtshof in Koblenz prüft: Wer darf als Bürgermeister kandidieren?"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-11T02:03:46.854+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1211/TV-20261211-0150-0700.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1211/AU-20261211-0150-5200.mp3",
+  "date": "2026-12-11T04:55:06.618+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1211/TV-20261211-0449-4700.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1211/AU-20261211-0450-3100.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
