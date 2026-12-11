@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-11T16:23:38Z",
+ "updated": "2026-12-11T17:57:18Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Bundestag beschließt Reform des Wohngelds - keine Erhöhung 2027"
+   "t": "Kühnert: \"Glaube nicht mehr an Zauberfaktor des Personalwechsels\""
   },
   {
    "c": "Welt",
-   "t": "Ukraine: Tote bei Angriff auf Bus - Autoexplosion in Kiew"
+   "t": "Regierungswechsel in Israel: Ein anderer Ton, aber noch keine Wende"
   },
   {
    "c": "Mainz & Region",
@@ -15,11 +15,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "AfD-Ministerpräsident: Landtagsvize für Abschaffung der geheimen Wahl"
+   "t": "Klingbeil kandidiert nicht wieder als SPD-Chef"
   },
   {
    "c": "Welt",
-   "t": "Zigaretten-Freimenge aus EU-Ausland sinkt deutlich auf eine Stange"
+   "t": "Ukraine: Tote bei Angriff auf Bus - Autoexplosion in Kiew"
   },
   {
    "c": "Mainz & Region",
@@ -27,11 +27,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Gesellschaft für deutsche Sprache - \"Anpassungskrise\" ist Wort des Jahres"
+   "t": "Bundestag beschließt Reform des Wohngelds - keine Erhöhung 2027"
   },
   {
    "c": "Welt",
-   "t": "Neue Minderheitsregierung: Israels wichtigste Minister unter Eisenkot"
+   "t": "Zigaretten-Freimenge aus EU-Ausland sinkt deutlich auf eine Stange"
   },
   {
    "c": "Mainz & Region",
@@ -39,11 +39,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Bundestag beschließt schwarz-rote Pflegereform"
+   "t": "AfD-Ministerpräsident: Landtagsvize für Abschaffung der geheimen Wahl"
   },
   {
    "c": "Welt",
-   "t": "Internationale Glückwünsche an Israels neuen Premier Eisenkot"
+   "t": "Neue Minderheitsregierung: Israels wichtigste Minister unter Eisenkot"
   },
   {
    "c": "Mainz & Region",
@@ -51,11 +51,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Bewerber für SPD-Vorsitz: Schwesig, Heil - und was ist mit Klingbeil?"
+   "t": "Gesellschaft für deutsche Sprache - \"Anpassungskrise\" ist Wort des Jahres"
   },
   {
    "c": "Welt",
-   "t": "Wirbelsturm \"Kaani\" erreicht die Malediven"
+   "t": "Internationale Glückwünsche an Israels neuen Premier Eisenkot"
   },
   {
    "c": "Mainz & Region",
@@ -63,7 +63,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "CDU-Bundesvorstand spricht sich für Parteiausschluss Mohrings aus"
+   "t": "Bundestag beschließt schwarz-rote Pflegereform"
   },
   {
    "c": "Welt",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-11T14:35:43.018+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1211/TV-20261211-1434-0300.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1211/AU-20261211-1434-5100.mp3",
+  "date": "2026-12-11T18:41:37.221+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1211/TV-20261211-1832-2000.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1211/AU-20261211-1833-1000.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
