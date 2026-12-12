@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:00:49Z",
+ "updated": "2026-12-12T04:56:42Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,7 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "\"Gezielter Angriff auf Muslime\": Anschlag auf islamisches Zentrum in den USA"
+   "t": "US-Kongress verabschiedet Haushaltsgesetz und wendet Shutdown ab"
   },
   {
    "c": "Mainz & Region",
@@ -19,11 +19,11 @@
   },
   {
    "c": "Welt",
-   "t": "Niederlande planen vorerst keine neuen AKW an deutscher Grenze"
+   "t": "\"Gezielter Angriff auf Muslime\": Anschlag auf islamisches Zentrum in den USA"
   },
   {
    "c": "Mainz & Region",
-   "t": "Spritpreisdeckel: Was bringt die Änderung für Autofahrer in RLP?"
+   "t": "Fahrplanwechsel - Das ändert sich ab Sonntag für Reisende in Rheinland-Pfalz"
   },
   {
    "c": "Deutschland",
@@ -31,11 +31,11 @@
   },
   {
    "c": "Welt",
-   "t": "Russische Teams werden von Sportwettbewerben in EU verbannt"
+   "t": "Niederlande planen vorerst keine neuen AKW an deutscher Grenze"
   },
   {
    "c": "Mainz & Region",
-   "t": "29 Kommunen sollen fast 40 Millionen Euro verlieren"
+   "t": "Bahnstrecke entlang der Sieg monatelang gesperrt - Betzdorf und Wissen betroffen"
   },
   {
    "c": "Deutschland",
@@ -43,11 +43,11 @@
   },
   {
    "c": "Welt",
-   "t": "Putin stimmt laut Trump zwei Feuerpausen zu"
+   "t": "Russische Teams werden von Sportwettbewerben in EU verbannt"
   },
   {
    "c": "Mainz & Region",
-   "t": "Rechte Rheinseite: Züge können wieder fahren"
+   "t": "Spritpreisdeckel: Was bringt die Änderung für Autofahrer in RLP?"
   },
   {
    "c": "Deutschland",
@@ -55,11 +55,11 @@
   },
   {
    "c": "Welt",
-   "t": "Regierungswechsel in Israel: Ein anderer Ton, aber noch keine Wende"
+   "t": "Putin stimmt laut Trump zwei Feuerpausen zu"
   },
   {
    "c": "Mainz & Region",
-   "t": "Urteil im Fall um Frauenleiche bei Monreal: Lebenslange Haft für Ehemann"
+   "t": "29 Kommunen sollen fast 40 Millionen Euro verlieren"
   },
   {
    "c": "Deutschland",
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Rechtsextremist nach Party an der Mosel zu Geldstrafe verurteilt"
+   "t": "Urteil im Fall um Frauenleiche bei Monreal: Lebenslange Haft für Ehemann"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-12T03:12:43.305+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1212/TV-20261212-0310-5700.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1212/AU-20261212-0311-4800.mp3",
+  "date": "2026-12-12T04:51:15.413+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1212/TV-20261212-0449-3200.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1212/AU-20261212-0450-2000.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
