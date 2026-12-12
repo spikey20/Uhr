@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:55:28Z",
+ "updated": "2026-12-12T18:54:46Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,7 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "Belgien: Regierung von De Wever tritt nach Haushaltsstreit zurück"
+   "t": "Puigdemont will weiter für Unabhängigkeit Kataloniens kämpfen"
   },
   {
    "c": "Mainz & Region",
@@ -19,7 +19,7 @@
   },
   {
    "c": "Welt",
-   "t": "Blockade im Schwarzen Meer: Ukrainischen Landwirten droht die Pleite"
+   "t": "Belgien: Regierung von De Wever tritt nach Haushaltsstreit zurück"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "Spanien: Wer ist Vox-Chef Abascal?"
+   "t": "Blockade im Schwarzen Meer: Ukrainischen Landwirten droht die Pleite"
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Britin Ethel Caterham: Ältester Mensch der Welt mit 117 Jahren gestorben"
+   "t": "Spanien: Wer ist Vox-Chef Abascal?"
   },
   {
    "c": "Mainz & Region",
@@ -55,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "Cyberangriffe in Australien: Millionen Datensätze erbeutet"
+   "t": "Britin Ethel Caterham: Ältester Mensch der Welt mit 117 Jahren gestorben"
   },
   {
    "c": "Mainz & Region",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-12T16:48:42.149+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1212/TV-20261212-1630-0300.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1212/AU-20261212-1630-4900.mp3",
+  "date": "2026-12-12T19:35:11.699+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1212/TV-20261212-1930-1900.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1212/AU-20261212-1931-0400.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
