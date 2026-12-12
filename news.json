@@ -1,13 +1,25 @@
 {
- "updated": "2026-12-12T14:24:33Z",
+ "updated": "2026-12-12T15:33:39Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Ist die Unabhängigkeit der Gerichte in Sachsen-Anhalt in Gefahr?"
+  },
+  {
+   "c": "Welt",
+   "t": "Blockade im Schwarzen Meer: Ukrainischen Landwirten droht die Pleite"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Rund 2.000 Menschen in Mainz und Koblenz demonstrieren gegen Rechts"
+  },
   {
    "c": "Deutschland",
    "t": "Der Stuhl des Kanzlers wackelt nach der Abstimmung in Sachsen-Anhalt"
   },
   {
    "c": "Welt",
-   "t": "Blockade im Schwarzen Meer: Ukrainischen Landwirten droht die Pleite"
+   "t": "Spanien: Wer ist Vox-Chef Abascal?"
   },
   {
    "c": "Mainz & Region",
@@ -19,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "Spanien: Wer ist Vox-Chef Abascal?"
+   "t": "Britin Ethel Caterham: Ältester Mensch der Welt mit 117 Jahren gestorben"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Britin Ethel Caterham: Ältester Mensch der Welt mit 117 Jahren gestorben"
+   "t": "Cyberangriffe in Australien: Millionen Datensätze erbeutet"
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "Cyberangriffe in Australien: Millionen Datensätze erbeutet"
+   "t": "Katalanischer Separatistenführer Puigdemont zurück in Spanien"
   },
   {
    "c": "Mainz & Region",
@@ -55,30 +67,18 @@
   },
   {
    "c": "Welt",
-   "t": "Katalanischer Separatistenführer Puigdemont zurück in Spanien"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Spritpreisdeckel: Was bringt die Änderung für Autofahrer in RLP?"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Bundestag beschließt Reform des Wohngelds - keine Erhöhung 2027"
-  },
-  {
-   "c": "Welt",
    "t": "Serbien: Tote und mehr als 1.600 Verletzte bei Explosionen in Sprengstofffabrik"
   },
   {
    "c": "Mainz & Region",
-   "t": "29 Kommunen sollen fast 40 Millionen Euro verlieren"
+   "t": "Spritpreisdeckel: Was bringt die Änderung für Autofahrer in RLP?"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
   "date": "2026-12-12T10:08:14.363+01:00",
   "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1212/TV-20261212-1003-4100.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1212/AU-20261212-1004-2500.mp3",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1212/AU-20261212-1630-4900.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
