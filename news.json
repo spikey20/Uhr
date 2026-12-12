@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:54:46Z",
+ "updated": "2026-12-12T20:14:12Z",
  "items": [
   {
    "c": "Deutschland",
@@ -23,7 +23,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Unfallserie auf der B41 bei Idar-Oberstein wegen Straßenglätte"
+   "t": "Tödlicher Verkehrsunfall in Ludwigshafen"
   },
   {
    "c": "Deutschland",
@@ -35,7 +35,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Fahrplanwechsel - Das ändert sich ab Sonntag für Reisende in Rheinland-Pfalz"
+   "t": "Unfallserie auf der B41 bei Idar-Oberstein wegen Straßenglätte"
   },
   {
    "c": "Deutschland",
@@ -47,7 +47,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Bahnstrecke entlang der Sieg monatelang gesperrt - Betzdorf und Wissen betroffen"
+   "t": "Fahrplanwechsel - Das ändert sich ab Sonntag für Reisende in Rheinland-Pfalz"
   },
   {
    "c": "Deutschland",
@@ -59,7 +59,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Schritt für Schritt zum Phantombild: Mainzer LKA-Ermittler macht Erinnerung sichtbar"
+   "t": "Bahnstrecke entlang der Sieg monatelang gesperrt - Betzdorf und Wissen betroffen"
   },
   {
    "c": "Deutschland",
@@ -67,18 +67,18 @@
   },
   {
    "c": "Welt",
-   "t": "Serbien: Tote und mehr als 1.600 Verletzte bei Explosionen in Sprengstofffabrik"
+   "t": "Serbien: Tote und mehr als 1.700 Verletzte bei Explosionen in Sprengstofffabrik"
   },
   {
    "c": "Mainz & Region",
-   "t": "Schweinepest in der Pfalz: Zwei tote Wildschweine bei Ottersheim infiziert"
+   "t": "Schritt für Schritt zum Phantombild: Mainzer LKA-Ermittler macht Erinnerung sichtbar"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-12T19:35:11.699+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1212/TV-20261212-1930-1900.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1212/AU-20261212-1931-0400.mp3",
+  "date": "2026-12-12T21:09:55.668+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1212/TV-20261212-2108-1200.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1212/AU-20261212-2109-0300.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
