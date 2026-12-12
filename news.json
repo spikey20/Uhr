@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:10:50Z",
+ "updated": "2026-12-12T09:50:20Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,11 +7,11 @@
   },
   {
    "c": "Welt",
-   "t": "Israel: Die USA setzen auf Eisenkot - selbst Trump lobt ihn"
+   "t": "Prag - Sehnsuchtsort deutschsprachiger Rechtsextremisten"
   },
   {
    "c": "Mainz & Region",
-   "t": "Mainzer Phantombildzeichner macht Erinnerung zum Bild"
+   "t": "Schritt für Schritt zum Phantombild: Mainzer LKA-Ermittler macht Erinnerung sichtbar"
   },
   {
    "c": "Deutschland",
@@ -19,7 +19,7 @@
   },
   {
    "c": "Welt",
-   "t": "US-Kongress verabschiedet Haushaltsgesetz und wendet Shutdown ab"
+   "t": "Tote und Hunderte Verletzte bei Explosion Sprengstofffabrik nahe Belgrad"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "\"Gezielter Angriff auf Muslime\": Anschlag auf islamisches Zentrum in den USA"
+   "t": "Israel: Die USA setzen auf Eisenkot - selbst Trump lobt ihn"
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Niederlande planen vorerst keine neuen AKW an deutscher Grenze"
+   "t": "US-Kongress verabschiedet Haushaltsgesetz und wendet Shutdown ab"
   },
   {
    "c": "Mainz & Region",
@@ -55,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "Russische Teams werden von Sportwettbewerben in EU verbannt"
+   "t": "\"Gezielter Angriff auf Muslime\": Anschlag auf islamisches Zentrum in den USA"
   },
   {
    "c": "Mainz & Region",
@@ -67,7 +67,7 @@
   },
   {
    "c": "Welt",
-   "t": "Zigaretten-Freimenge aus EU-Ausland sinkt deutlich auf eine Stange"
+   "t": "Russische Teams werden von Sportwettbewerben in EU verbannt"
   },
   {
    "c": "Mainz & Region",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-12T04:51:15.413+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1212/TV-20261212-0449-3200.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1212/AU-20261212-0450-2000.mp3",
+  "date": "2026-12-12T10:08:14.363+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1212/TV-20261212-1003-4100.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1212/AU-20261212-1004-2500.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
