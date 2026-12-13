@@ -1,21 +1,9 @@
 {
- "updated": "2026-12-13T11:06:57Z",
+ "updated": "2026-12-13T12:29:57Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Die Linke beschließt Anti-AfD-Plan nach Siegmund-Wahl"
-  },
-  {
-   "c": "Welt",
    "t": "Schnee und Glätte: Tote und viele Verletzte bei Busunfall"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Autofahrer nach mutmaßlichem Straßenrennen in Trier schwer verletzt"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Neue Parteispitze: SPD-Politiker werben für Jung als Co-Parteichef"
   },
   {
    "c": "Welt",
@@ -23,7 +11,31 @@
   },
   {
    "c": "Mainz & Region",
+   "t": "Autofahrer nach mutmaßlichem Straßenrennen in Trier schwer verletzt"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Die Linke beschließt Anti-AfD-Plan nach Siegmund-Wahl"
+  },
+  {
+   "c": "Welt",
+   "t": "Zahl der Dengue-Toten in Peru mehr als verdreifacht"
+  },
+  {
+   "c": "Mainz & Region",
    "t": "Rund 2.000 Menschen in Mainz und Koblenz demonstrieren gegen Rechts"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Neue Parteispitze: SPD-Politiker werben für Jung als Co-Parteichef"
+  },
+  {
+   "c": "Welt",
+   "t": "Spendenaktion: Bedürftige Polen freuen sich über ein \"edles Paket\""
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Unfall mit Quad: Mann im Donnersbergkreis tödlich verunglückt"
   },
   {
    "c": "Deutschland",
@@ -31,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Zahl der Dengue-Toten in Peru mehr als verdreifacht"
+   "t": "Putin soll laut Trump virtuell am G20-Gipfel in Florida teilnehmen"
   },
   {
    "c": "Mainz & Region",
@@ -43,19 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "Spendenaktion: Bedürftige Polen freuen sich über ein \"edles Paket\""
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Unfallserie auf der B41 bei Idar-Oberstein wegen Straßenglätte"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Der Stuhl des Kanzlers wackelt nach der Abstimmung in Sachsen-Anhalt"
-  },
-  {
-   "c": "Welt",
-   "t": "Putin soll laut Trump virtuell am G20-Gipfel in Florida teilnehmen"
+   "t": "Venezuela: Warten auf die Öl-Dividende"
   },
   {
    "c": "Mainz & Region",
@@ -63,7 +63,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "SPD-Präsidium: Schwesig darf ihren Co-Chef selbst vorschlagen"
+   "t": "Der Stuhl des Kanzlers wackelt nach der Abstimmung in Sachsen-Anhalt"
   },
   {
    "c": "Welt",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-13T09:34:47.839+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1213/TV-20261213-0931-0900.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1213/AU-20261213-0932-1300.mp3",
+  "date": "2026-12-13T13:14:51.925+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1213/TV-20261213-1304-0200.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1213/AU-20261213-1304-4800.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
