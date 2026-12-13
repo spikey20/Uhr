@@ -1,13 +1,25 @@
 {
- "updated": "2026-12-13T12:29:57Z",
+ "updated": "2026-12-13T13:57:23Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Wegen AfD-Ministerpräsident Siegmund: Zukunft von MPK-Ost unklar"
+  },
+  {
+   "c": "Welt",
+   "t": "Israels Regierung plant Untersuchung des 7. Oktobers"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Zwei tote Kinder in Wohnung - Mutter tot in Rheinland-Pfalz gefunden"
+  },
   {
    "c": "Deutschland",
    "t": "Schnee und Glätte: Tote und viele Verletzte bei Busunfall"
   },
   {
    "c": "Welt",
-   "t": "Frankreich: Wie Lisnard zum ernsthaften Le-Pen-Konkurrenten wurden"
+   "t": "G20-Gipfel: Viele Schwerpunkte - aber der Ukraine-Krieg fehlt offiziell"
   },
   {
    "c": "Mainz & Region",
@@ -19,11 +31,11 @@
   },
   {
    "c": "Welt",
-   "t": "Zahl der Dengue-Toten in Peru mehr als verdreifacht"
+   "t": "Frankreich: Wie Lisnard zum ernsthaften Le-Pen-Konkurrenten wurden"
   },
   {
    "c": "Mainz & Region",
-   "t": "Rund 2.000 Menschen in Mainz und Koblenz demonstrieren gegen Rechts"
+   "t": "Fahrplanwechsel - Das ändert sich jetzt für Reisende in Rheinland-Pfalz"
   },
   {
    "c": "Deutschland",
@@ -31,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Spendenaktion: Bedürftige Polen freuen sich über ein \"edles Paket\""
+   "t": "Zahl der Dengue-Toten in Peru mehr als verdreifacht"
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "Putin soll laut Trump virtuell am G20-Gipfel in Florida teilnehmen"
+   "t": "Spendenaktion: Bedürftige Polen freuen sich über ein \"edles Paket\""
   },
   {
    "c": "Mainz & Region",
@@ -55,30 +67,18 @@
   },
   {
    "c": "Welt",
-   "t": "Venezuela: Warten auf die Öl-Dividende"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Fahrplanwechsel - Das ändert sich ab Sonntag für Reisende in Rheinland-Pfalz"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Der Stuhl des Kanzlers wackelt nach der Abstimmung in Sachsen-Anhalt"
-  },
-  {
-   "c": "Welt",
    "t": "Explosionen in serbischer Sprengstofffabrik: Staatstrauer und Spurensuche"
   },
   {
    "c": "Mainz & Region",
-   "t": "Bahnstrecke entlang der Sieg monatelang gesperrt - Betzdorf und Wissen betroffen"
+   "t": "Rund 2.000 Menschen in Mainz und Koblenz demonstrieren gegen Rechts"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-13T13:14:51.925+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1213/TV-20261213-1304-0200.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1213/AU-20261213-1304-4800.mp3",
+  "date": "2026-12-13T14:23:12.417+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1213/TV-20261213-1417-1600.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1213/AU-20261213-1418-0300.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
