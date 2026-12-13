@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:58:54Z",
+ "updated": "2026-12-13T15:59:40Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,7 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "McAdenville: Eine ganze Stadt leuchtet für Weihnachten"
+   "t": "Papst will sieben neue Kardinäle ernennen"
   },
   {
    "c": "Mainz & Region",
@@ -19,7 +19,7 @@
   },
   {
    "c": "Welt",
-   "t": "Israels Regierung plant Untersuchung des 7. Oktobers"
+   "t": "McAdenville: Eine ganze Stadt leuchtet für Weihnachten"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "G20-Gipfel: Viele Schwerpunkte - aber der Ukraine-Krieg fehlt offiziell"
+   "t": "Israels Regierung plant Untersuchung des 7. Oktobers"
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Frankreich: Wie Lisnard zum ernsthaften Le-Pen-Konkurrenten wurden"
+   "t": "G20-Gipfel: Viele Schwerpunkte - aber der Ukraine-Krieg fehlt offiziell"
   },
   {
    "c": "Mainz & Region",
@@ -55,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "Zahl der Dengue-Toten in Peru mehr als verdreifacht"
+   "t": "Frankreich: Wie Lisnard zum ernsthaften Le-Pen-Konkurrenten wurden"
   },
   {
    "c": "Mainz & Region",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-13T14:23:12.417+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1213/TV-20261213-1417-1600.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1213/AU-20261213-1418-0300.mp3",
+  "date": "2026-12-13T16:51:01.807+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1213/TV-20261213-1641-3600.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1213/AU-20261213-1642-2500.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
