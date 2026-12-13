@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-13T03:15:22Z",
+ "updated": "2026-12-13T05:35:31Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Debatte über neue SPD-Führung: Heil, Jung oder Lauterbach als Co von Schwesig?"
+   "t": "Die Linke beschließt Anti-AfD-Plan nach Siegmund-Wahl"
   },
   {
    "c": "Welt",
@@ -15,7 +15,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren"
+   "t": "Debatte über neue SPD-Führung: Heil, Jung oder Lauterbach als Co von Schwesig?"
   },
   {
    "c": "Welt",
@@ -27,7 +27,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Ist die Unabhängigkeit der Gerichte in Sachsen-Anhalt in Gefahr?"
+   "t": "Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren"
   },
   {
    "c": "Welt",
@@ -39,7 +39,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Der Stuhl des Kanzlers wackelt nach der Abstimmung in Sachsen-Anhalt"
+   "t": "Ist die Unabhängigkeit der Gerichte in Sachsen-Anhalt in Gefahr?"
   },
   {
    "c": "Welt",
@@ -51,7 +51,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "SPD-Präsidium: Schwesig darf ihren Co-Chef selbst vorschlagen"
+   "t": "Der Stuhl des Kanzlers wackelt nach der Abstimmung in Sachsen-Anhalt"
   },
   {
    "c": "Welt",
@@ -63,7 +63,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "\"Freedom Day\": Initiative kauft deutschlandweit Schwarzfahrer frei"
+   "t": "SPD-Präsidium: Schwesig darf ihren Co-Chef selbst vorschlagen"
   },
   {
    "c": "Welt",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-13T02:39:49.235+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1213/TV-20261213-0227-1800.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1213/AU-20261213-0228-0500.mp3",
+  "date": "2026-12-13T04:58:12.311+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1213/TV-20261213-0455-2400.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1213/AU-20261213-0456-1500.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
