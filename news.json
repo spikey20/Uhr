@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:44:09Z",
+ "updated": "2026-12-13T21:52:48Z",
  "items": [
   {
    "c": "Deutschland",
@@ -47,7 +47,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Rechte Rheinseite: Züge fahren doch noch nicht"
+   "t": "Rechte Rheinseite: Züge fahren doch noch nicht planmäßig"
   },
   {
    "c": "Deutschland",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-13T19:55:25.223+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1213/TV-20261213-1953-1300.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1213/AU-20261213-1954-0100.mp3",
+  "date": "2026-12-13T21:52:44.734+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1213/TV-20261213-2151-0100.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1213/AU-20261213-2151-4700.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
