@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T13:57:23Z",
+ "updated": "2026-12-13T14:58:54Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,7 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "Israels Regierung plant Untersuchung des 7. Oktobers"
+   "t": "McAdenville: Eine ganze Stadt leuchtet für Weihnachten"
   },
   {
    "c": "Mainz & Region",
@@ -19,15 +19,27 @@
   },
   {
    "c": "Welt",
-   "t": "G20-Gipfel: Viele Schwerpunkte - aber der Ukraine-Krieg fehlt offiziell"
+   "t": "Israels Regierung plant Untersuchung des 7. Oktobers"
   },
   {
    "c": "Mainz & Region",
-   "t": "Autofahrer nach mutmaßlichem Straßenrennen in Trier schwer verletzt"
+   "t": "Schweinepest in der Pfalz: Waldgebiete bei Ottersheim bis 10. Januar gesperrt"
   },
   {
    "c": "Deutschland",
    "t": "Die Linke beschließt Anti-AfD-Plan nach Siegmund-Wahl"
+  },
+  {
+   "c": "Welt",
+   "t": "G20-Gipfel: Viele Schwerpunkte - aber der Ukraine-Krieg fehlt offiziell"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Rechte Rheinseite: Züge fahren doch noch nicht"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Neue Parteispitze: SPD-Politiker werben für Jung als Co-Parteichef"
   },
   {
    "c": "Welt",
@@ -39,7 +51,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Neue Parteispitze: SPD-Politiker werben für Jung als Co-Parteichef"
+   "t": "Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren"
   },
   {
    "c": "Welt",
@@ -47,19 +59,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Unfall mit Quad: Mann im Donnersbergkreis tödlich verunglückt"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren"
-  },
-  {
-   "c": "Welt",
-   "t": "Spendenaktion: Bedürftige Polen freuen sich über ein \"edles Paket\""
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Tödlicher Verkehrsunfall in Ludwigshafen"
+   "t": "Autofahrer nach mutmaßlichem Straßenrennen in Trier schwer verletzt"
   },
   {
    "c": "Deutschland",
@@ -67,11 +67,11 @@
   },
   {
    "c": "Welt",
-   "t": "Explosionen in serbischer Sprengstofffabrik: Staatstrauer und Spurensuche"
+   "t": "Spendenaktion: Bedürftige Polen freuen sich über ein \"edles Paket\""
   },
   {
    "c": "Mainz & Region",
-   "t": "Rund 2.000 Menschen in Mainz und Koblenz demonstrieren gegen Rechts"
+   "t": "Unfall mit Quad: Mann im Donnersbergkreis tödlich verunglückt"
   }
  ],
  "ts100": {
