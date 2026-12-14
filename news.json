@@ -1,9 +1,33 @@
 {
- "updated": "2026-12-14T03:07:12Z",
+ "updated": "2026-12-14T05:17:26Z",
  "items": [
   {
    "c": "Deutschland",
    "t": "Ringen um SPD-Vorsitz - Arbeitnehmerflügel will Heil als Co-Parteichef"
+  },
+  {
+   "c": "Welt",
+   "t": "G20 in Miami - Trumps etwas anderer Gipfel"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "++ Keine GEMA-Gebühren für Vereinsfeste ++ Mordprozess in Kaiserslautern startet ++ Kein Bahnverkehr rechte Rheinseite ++"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Sind die Migrationspläne der AfD in Sachsen-Anhalt rechtlich zulässig?"
+  },
+  {
+   "c": "Welt",
+   "t": "Erdbeben in China - Mindestens 39 Tote im Nordwesten des Landes"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "RLP übernimmt GEMA-Gebühren für bis zu vier Veranstaltungen pro Jahr"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Wegen AfD-Ministerpräsident Siegmund: Zukunft von MPK-Ost unklar"
   },
   {
    "c": "Welt",
@@ -15,7 +39,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Sind die Migrationspläne der AfD in Sachsen-Anhalt rechtlich zulässig?"
+   "t": "Schnee und Glätte: Tote und viele Verletzte bei Busunfall"
   },
   {
    "c": "Welt",
@@ -27,7 +51,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Wegen AfD-Ministerpräsident Siegmund: Zukunft von MPK-Ost unklar"
+   "t": "Die Linke beschließt Anti-AfD-Plan nach Siegmund-Wahl"
   },
   {
    "c": "Welt",
@@ -39,7 +63,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Schnee und Glätte: Tote und viele Verletzte bei Busunfall"
+   "t": "Neue Parteispitze: SPD-Politiker werben für Jung als Co-Parteichef"
   },
   {
    "c": "Welt",
@@ -48,37 +72,13 @@
   {
    "c": "Mainz & Region",
    "t": "Schweinepest in der Pfalz: Waldgebiete bei Ottersheim bis 10. Januar gesperrt"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Die Linke beschließt Anti-AfD-Plan nach Siegmund-Wahl"
-  },
-  {
-   "c": "Welt",
-   "t": "Papst will sieben neue Kardinäle ernennen"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Unfall mit Quad: Mann im Donnersbergkreis tödlich verunglückt"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Neue Parteispitze: SPD-Politiker werben für Jung als Co-Parteichef"
-  },
-  {
-   "c": "Welt",
-   "t": "Frankreich: Wie Lisnard zum ernsthaften Le-Pen-Konkurrenten wurde"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Autofahrer nach mutmaßlichem Straßenrennen in Trier schwer verletzt"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-14T02:53:55.303+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1214/TV-20261214-0252-0400.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1214/AU-20261214-0252-5600.mp3",
+  "date": "2026-12-14T06:05:32.544+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1214/TV-20261214-0603-5600.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1214/AU-20261214-0604-4900.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
