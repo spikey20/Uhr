@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-14T13:36:07Z",
+ "updated": "2026-12-14T15:44:50Z",
  "items": [
   {
    "c": "Deutschland",
    "t": "Expertengruppe empfiehlt Neuregelung von Bußgeld bei Mietwucher"
+  },
+  {
+   "c": "Welt",
+   "t": "Südafrika von G20-Gipfel ausgeladen: Frust beim Gründungsmitglied"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Toter Säugling in Einkaufstüte in Schifferstadt gefunden"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Kommission übergibt Vorschläge für Änderungen im Mietrecht"
   },
   {
    "c": "Welt",
@@ -15,23 +27,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Kommission übergibt Vorschläge für Änderungen im Mietrecht"
-  },
-  {
-   "c": "Welt",
-   "t": "Israels Regierung setzt Untersuchungskommission zu Hamas-Überfall ein"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Tödlicher Zugunfall: Frau stirbt auf Bahnübergang in Ingelheim"
-  },
-  {
-   "c": "Deutschland",
    "t": "Ringen um SPD-Vorsitz: Arbeitnehmerflügel will Heil als Co-Parteichef"
   },
   {
    "c": "Welt",
-   "t": "EU einigt sich auf Sanktionen gegen russischen Sport"
+   "t": "Israels Regierung setzt Untersuchungskommission zu Hamas-Überfall ein"
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Ecuador ruft wegen El Niño Notstand aus"
+   "t": "EU einigt sich auf Sanktionen gegen russischen Sport"
   },
   {
    "c": "Mainz & Region",
@@ -55,11 +55,11 @@
   },
   {
    "c": "Welt",
-   "t": "UN fordern Ausweitung der Winterhilfe für den Gazastreifen"
+   "t": "Ecuador ruft wegen El Niño Notstand aus"
   },
   {
    "c": "Mainz & Region",
-   "t": "Rheinland-Pfalz hat ein Toiletten-Problem - für mehrfach behinderte Menschen"
+   "t": "Wirtschaftsfaktor Weihnachtsmarkt: Wer verdient an Glühwein und Geschenkartikeln?"
   },
   {
    "c": "Deutschland",
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Mordprozess in Kaiserslautern: 41-Jähriger soll Ehefrau auf Spielplatz getötet haben"
+   "t": "Rheinland-Pfalz hat ein Toiletten-Problem - für mehrfach behinderte Menschen"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-14T11:06:39.125+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1214/TV-20261214-1048-0000.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1214/AU-20261214-1048-5500.mp3",
+  "date": "2026-12-14T14:39:08.090+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1214/TV-20261214-1437-1300.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1214/AU-20261214-1438-0500.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
