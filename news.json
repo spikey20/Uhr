@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:56:28Z",
+ "updated": "2026-12-14T11:46:16Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,7 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "Ecuador ruft wegen El Niño Notstand aus"
+   "t": "Israels Regierung setzt Untersuchungskommission zu Hamas-Überfall ein"
   },
   {
    "c": "Mainz & Region",
@@ -19,6 +19,30 @@
   },
   {
    "c": "Welt",
+   "t": "EU einigt sich auf Sanktionen gegen russischen Sport"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Tödlicher Zugunfall: Frau stirbt auf Bahnübergang in Ingelheim"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Sind die Migrationspläne der AfD in Sachsen-Anhalt rechtlich zulässig?"
+  },
+  {
+   "c": "Welt",
+   "t": "Ecuador ruft wegen El Niño Notstand aus"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Badespaß im Pool endet mit Großeinsatz der Feuerwehr"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Wegen AfD-Ministerpräsident Siegmund: Zukunft von MPK-Ost unklar"
+  },
+  {
+   "c": "Welt",
    "t": "UN fordern Ausweitung der Winterhilfe für den Gazastreifen"
   },
   {
@@ -27,7 +51,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Sind die Migrationspläne der AfD in Sachsen-Anhalt rechtlich zulässig?"
+   "t": "Schnee und Glätte: Tote und viele Verletzte bei Busunfall"
   },
   {
    "c": "Welt",
@@ -39,7 +63,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Wegen AfD-Ministerpräsident Siegmund: Zukunft von MPK-Ost unklar"
+   "t": "Die Linke beschließt Anti-AfD-Plan nach Siegmund-Wahl"
   },
   {
    "c": "Welt",
@@ -48,36 +72,12 @@
   {
    "c": "Mainz & Region",
    "t": "Mordprozess in Kaiserslautern: 41-Jähriger soll Ehefrau auf Spielplatz getötet haben"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Schnee und Glätte: Tote und viele Verletzte bei Busunfall"
-  },
-  {
-   "c": "Welt",
-   "t": "G20 in Miami - Trumps etwas anderer Gipfel"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Zwei tote Kinder in Wohnung - Mutter tot in Rheinland-Pfalz gefunden"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Die Linke beschließt Anti-AfD-Plan nach Siegmund-Wahl"
-  },
-  {
-   "c": "Welt",
-   "t": "Serbien verstärkt Sicherheitsvorkehrungen an Militäreinrichtungen"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "++ Heftige Störungen bei WhatsApp und Co. ++ Vereine können GEMA sparen ++ Mordprozess in Kaiserslautern beginnt ++"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-14T09:06:40.622+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1214/TV-20261214-0904-3300.webxl.h264.mp4",
+  "date": "2026-12-14T11:06:39.125+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1214/TV-20261214-1048-0000.webxl.h264.mp4",
   "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1214/AU-20261214-1048-5500.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
