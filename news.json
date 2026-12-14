@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:17:26Z",
+ "updated": "2026-12-14T07:28:00Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,11 +7,11 @@
   },
   {
    "c": "Welt",
-   "t": "G20 in Miami - Trumps etwas anderer Gipfel"
+   "t": "Ecuador ruft wegen El Niño Notstand aus"
   },
   {
    "c": "Mainz & Region",
-   "t": "++ Keine GEMA-Gebühren für Vereinsfeste ++ Mordprozess in Kaiserslautern startet ++ Kein Bahnverkehr rechte Rheinseite ++"
+   "t": "++ Heftige Störungen bei WhatsApp und Co. ++ Vereine können GEMA sparen ++ Mordprozess in Kaiserslautern beginnt ++"
   },
   {
    "c": "Deutschland",
@@ -19,7 +19,7 @@
   },
   {
    "c": "Welt",
-   "t": "Erdbeben in China - Mindestens 39 Tote im Nordwesten des Landes"
+   "t": "UN fordern Ausweitung der Winterhilfe für den Gazastreifen"
   },
   {
    "c": "Mainz & Region",
@@ -31,11 +31,11 @@
   },
   {
    "c": "Welt",
-   "t": "G20-Treffen in Miami: Hoffnung auf Wachstum, Sorge vor Eskalation"
+   "t": "Australien gedenkt der Opfer des Anschlags am Bondi Beach"
   },
   {
    "c": "Mainz & Region",
-   "t": "Rheinland-Pfalz hat ein Toiletten-Problem - für mehrfach behinderte Menschen"
+   "t": "Bundesgartenschau 2029: Eintrittspreise stehen fest"
   },
   {
    "c": "Deutschland",
@@ -43,11 +43,11 @@
   },
   {
    "c": "Welt",
-   "t": "Ausschreitungen im Libanon: Eine erbitterte Machtprobe"
+   "t": "Explosionen in Sprengstofffabrik: Große Trauer und viele Spekulationen"
   },
   {
    "c": "Mainz & Region",
-   "t": "Zwei tote Kinder in Wohnung - Mutter tot in Rheinland-Pfalz gefunden"
+   "t": "Rheinland-Pfalz hat ein Toiletten-Problem - für mehrfach behinderte Menschen"
   },
   {
    "c": "Deutschland",
@@ -55,11 +55,11 @@
   },
   {
    "c": "Welt",
-   "t": "EU-Außenministertreffen planen neues Sanktionspaket"
+   "t": "G20 in Miami - Trumps etwas anderer Gipfel"
   },
   {
    "c": "Mainz & Region",
-   "t": "Rechte Rheinseite: Züge fahren doch noch nicht planmäßig"
+   "t": "Zwei tote Kinder in Wohnung - Mutter tot in Rheinland-Pfalz gefunden"
   },
   {
    "c": "Deutschland",
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Schweinepest in der Pfalz: Waldgebiete bei Ottersheim bis 10. Januar gesperrt"
+   "t": "Rechte Rheinseite: Züge fahren doch noch nicht planmäßig"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-14T06:05:32.544+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1214/TV-20261214-0603-5600.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1214/AU-20261214-0604-4900.mp3",
+  "date": "2026-12-14T08:05:51.753+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1214/TV-20261214-0804-0600.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1214/AU-20261214-0804-5700.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
