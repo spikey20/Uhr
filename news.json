@@ -1,13 +1,25 @@
 {
- "updated": "2026-12-15T17:20:24Z",
+ "updated": "2026-12-15T18:40:52Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Steuererleichterung und Arbeitsrecht: Regierung vertagt Reformen"
+  },
+  {
+   "c": "Welt",
+   "t": "Merz auf G20-Gipfel: KI, Ukraine - und ein Lob von Trump"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Nach Felssturz: Sicherungsarbeiten am Loreleyfelsen dauern länger als geplant"
+  },
   {
    "c": "Deutschland",
    "t": "AfD gesichert rechtsextremistisch? Verfassungsschutz legt neue Belege vor"
   },
   {
    "c": "Welt",
-   "t": "Merz auf G20-Gipfel: KI, Ukraine - und ein Lob von Trump"
+   "t": "ESA-Treffen in Rom: Europa will bei Raumfahrt unabhängiger werden"
   },
   {
    "c": "Mainz & Region",
@@ -19,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "ESA-Treffen in Rom: Europa will bei Raumfahrt unabhängiger werden"
+   "t": "Großer Gefangenenaustausch zwischen Ukraine und Russland gestartet"
   },
   {
    "c": "Mainz & Region",
@@ -31,18 +43,6 @@
   },
   {
    "c": "Welt",
-   "t": "Großer Gefangenenaustausch zwischen Ukraine und Russland gestartet"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Nach Felssturz: Sicherungsarbeiten am Loreleyfelsen dauern länger als geplant"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Dobrindt will Vergesellschaftungen per Gesetz erschweren"
-  },
-  {
-   "c": "Welt",
    "t": "EU-Parlament will \"Verbrenner-Aus\" aufweichen"
   },
   {
@@ -51,7 +51,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Sachsen-Anhalt: Siegmund will Gendersprache verbieten und viel sparen"
+   "t": "Dobrindt will Vergesellschaftungen per Gesetz erschweren"
   },
   {
    "c": "Welt",
@@ -63,7 +63,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Wie AfD-Chefin Weidel von Siegmunds Erfolg profitieren will"
+   "t": "Sachsen-Anhalt: Siegmund will Gendersprache verbieten und viel sparen"
   },
   {
    "c": "Welt",
