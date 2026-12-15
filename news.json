@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T06:10:36Z",
+ "updated": "2026-12-15T08:32:14Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,7 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "Übergangspräsidentin begnadigt mehr als 1.000 Menschen in Venezuela"
+   "t": "Klimaanpassung: Europas Wälder brauchen Milliarden neue Setzlinge"
   },
   {
    "c": "Mainz & Region",
@@ -19,7 +19,7 @@
   },
   {
    "c": "Welt",
-   "t": "EU-Parlament stimmt ab: Mehr Zeit für den Abschied vom Verbrenner?"
+   "t": "Übergangspräsidentin begnadigt mehr als 1.000 Menschen in Venezuela"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida"
+   "t": "EU-Parlament stimmt ab: Mehr Zeit für den Abschied vom Verbrenner?"
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "USA drohen Kuba erneut und bieten Führung Exil in der Türkei an"
+   "t": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida"
   },
   {
    "c": "Mainz & Region",
@@ -55,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "Prozessauftakt zu geplanten Anschlägen auf Synagogen in Köln und Malmö"
+   "t": "USA drohen Kuba erneut und bieten Führung Exil in der Türkei an"
   },
   {
    "c": "Mainz & Region",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-15T07:10:26.363+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1215/TV-20261215-0706-2100.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1215/AU-20261215-0707-1400.mp3",
+  "date": "2026-12-15T09:14:57.805+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1215/TV-20261215-0912-0000.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1215/AU-20261215-0912-5500.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
