@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:37:36Z",
+ "updated": "2026-12-15T02:32:05Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,7 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "Prozessauftakt zu geplanten Anschlägen auf Synagogen in Köln und Malmö"
+   "t": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida"
   },
   {
    "c": "Mainz & Region",
@@ -19,7 +19,7 @@
   },
   {
    "c": "Welt",
-   "t": "Indigenen-Anführer Raoni Metuktire: Der Hüter des Amazonas ist tot"
+   "t": "USA drohen Kuba erneut und bieten Führung Exil in der Türkei an"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "G20-Gipfel in Miami: Opulenter Auftakt, umstrittene Tagesordnung"
+   "t": "Prozessauftakt zu geplanten Anschlägen auf Synagogen in Köln und Malmö"
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Nach Explosionen in Serbien: Große Hilfsbereitschaft, doch die Fragen bleiben"
+   "t": "Indigenen-Anführer Raoni Metuktire: Der Hüter des Amazonas ist tot"
   },
   {
    "c": "Mainz & Region",
@@ -55,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "Untersuchungskommission zu Hamas-Überfall: Eisenkot will \"aus Fehlern lernen\""
+   "t": "G20-Gipfel in Miami: Opulenter Auftakt, umstrittene Tagesordnung"
   },
   {
    "c": "Mainz & Region",
@@ -67,7 +67,7 @@
   },
   {
    "c": "Welt",
-   "t": "Grooming-Gang-Skandal: Großbritannien ringt um Aufklärung"
+   "t": "Nach Explosionen in Serbien: Große Hilfsbereitschaft, doch die Fragen bleiben"
   },
   {
    "c": "Mainz & Region",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-14T19:40:07.775+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1214/TV-20261214-1938-3600.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1214/AU-20261214-1939-2400.mp3",
+  "date": "2026-12-15T02:13:04.753+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1215/TV-20261215-0210-1000.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1215/AU-20261215-0210-5700.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
