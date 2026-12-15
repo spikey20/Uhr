@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T02:32:05Z",
+ "updated": "2026-12-15T04:25:19Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,11 +7,11 @@
   },
   {
    "c": "Welt",
-   "t": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida"
+   "t": "Übergangspräsidentin begnadigt mehr als 1.000 Menschen in Venezuela"
   },
   {
    "c": "Mainz & Region",
-   "t": "Toter Säugling in Einkaufstüte in Schifferstadt gefunden"
+   "t": "Trotz leerer Kassen: Darum erheben nur vier Kommunen im Land die Grundsteuer C"
   },
   {
    "c": "Deutschland",
@@ -19,11 +19,11 @@
   },
   {
    "c": "Welt",
-   "t": "USA drohen Kuba erneut und bieten Führung Exil in der Türkei an"
+   "t": "EU-Parlament stimmt ab: Mehr Zeit für den Abschied vom Verbrenner?"
   },
   {
    "c": "Mainz & Region",
-   "t": "Warum das Tierheim in Mainz keine Tiere abgibt"
+   "t": "Toter Säugling in Einkaufstüte in Schifferstadt gefunden"
   },
   {
    "c": "Deutschland",
@@ -31,11 +31,11 @@
   },
   {
    "c": "Welt",
-   "t": "Prozessauftakt zu geplanten Anschlägen auf Synagogen in Köln und Malmö"
+   "t": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida"
   },
   {
    "c": "Mainz & Region",
-   "t": "Konzept für Abschaffung der Straßenausbaubeiträge in RLP steht"
+   "t": "Warum das Tierheim in Mainz keine Tiere abgibt"
   },
   {
    "c": "Deutschland",
@@ -43,11 +43,11 @@
   },
   {
    "c": "Welt",
-   "t": "Indigenen-Anführer Raoni Metuktire: Der Hüter des Amazonas ist tot"
+   "t": "USA drohen Kuba erneut und bieten Führung Exil in der Türkei an"
   },
   {
    "c": "Mainz & Region",
-   "t": "Bundesgartenschau 2029: Eintrittspreise stehen fest"
+   "t": "Konzept für Abschaffung der Straßenausbaubeiträge in RLP steht"
   },
   {
    "c": "Deutschland",
@@ -55,11 +55,11 @@
   },
   {
    "c": "Welt",
-   "t": "G20-Gipfel in Miami: Opulenter Auftakt, umstrittene Tagesordnung"
+   "t": "Prozessauftakt zu geplanten Anschlägen auf Synagogen in Köln und Malmö"
   },
   {
    "c": "Mainz & Region",
-   "t": "Jagd auf Westerwälder Wolf ist zeitlich unbegrenzt möglich"
+   "t": "Bundesgartenschau 2029: Eintrittspreise stehen fest"
   },
   {
    "c": "Deutschland",
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Badespaß im Pool endet mit Großeinsatz der Feuerwehr"
+   "t": "Jagd auf Westerwälder Wolf ist zeitlich unbegrenzt möglich"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-15T02:13:04.753+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1215/TV-20261215-0210-1000.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1215/AU-20261215-0210-5700.mp3",
+  "date": "2026-12-15T04:56:54.278+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1215/TV-20261215-0454-1900.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1215/AU-20261215-0455-0000.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
