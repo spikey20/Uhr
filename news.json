@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-15T08:32:14Z",
+ "updated": "2026-12-15T10:32:05Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Wie AfD-Chefin Weidel von Siegmunds Erfolg profitieren will"
+  },
+  {
+   "c": "Welt",
+   "t": "Russland und Ukraine tauschen mehr als 3.000 Gefangene aus"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Trotz leerer Kassen: Darum erheben nur vier Kommunen im Land die Grundsteuer C"
+  },
   {
    "c": "Deutschland",
    "t": "Was sich im Mietrecht ändern soll - und was nicht"
@@ -11,7 +23,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "++ Ermittlungen zu totem Säugling ++ Wolf soll abgeschossen werden ++ Abschaffung der Straßenausbaubeiträge ++"
+   "t": "Nicht alles läuft rund: Förderschulen vor dem Sprung in die digitale Welt"
   },
   {
    "c": "Deutschland",
@@ -23,7 +35,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Trotz leerer Kassen: Darum erheben nur vier Kommunen im Land die Grundsteuer C"
+   "t": "Konzept für Abschaffung der Straßenausbaubeiträge in RLP steht"
   },
   {
    "c": "Deutschland",
@@ -35,7 +47,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Nicht alles läuft rund: Förderschulen vor dem Sprung in die digitale Welt"
+   "t": "Toter Säugling in Einkaufstüte in Schifferstadt gefunden"
   },
   {
    "c": "Deutschland",
@@ -47,7 +59,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Konzept für Abschaffung der Straßenausbaubeiträge in RLP steht"
+   "t": "Jagd auf Westerwälder Wolf ist zeitlich unbegrenzt möglich"
   },
   {
    "c": "Deutschland",
@@ -55,30 +67,18 @@
   },
   {
    "c": "Welt",
-   "t": "USA drohen Kuba erneut und bieten Führung Exil in der Türkei an"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Toter Säugling in Einkaufstüte in Schifferstadt gefunden"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Ringen um SPD-Vorsitz: Arbeitnehmerflügel will Heil als Co-Parteichef"
-  },
-  {
-   "c": "Welt",
    "t": "Nach Explosionen in Serbien: Große Hilfsbereitschaft, doch die Fragen bleiben"
   },
   {
    "c": "Mainz & Region",
-   "t": "Jagd auf Westerwälder Wolf ist zeitlich unbegrenzt möglich"
+   "t": "Tödlicher Unfall auf B50: Staatsanwaltschaft ermittelt gegen 36-Jährigen"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-15T09:14:57.805+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1215/TV-20261215-0912-0000.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1215/AU-20261215-0912-5500.mp3",
+  "date": "2026-12-15T10:46:11.474+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1215/TV-20261215-1044-3000.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1215/AU-20261215-1045-1800.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
