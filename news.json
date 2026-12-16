@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:37:10Z",
+ "updated": "2026-12-16T07:47:31Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,7 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "USA: ICE-Beamter angeklagt, der tödliche Schüsse auf Alex Pretti abgab"
+   "t": "Die Lehren aus dem G20-Gipfel"
   },
   {
    "c": "Mainz & Region",
@@ -19,11 +19,11 @@
   },
   {
    "c": "Welt",
-   "t": "Kuba will mehr als 700 Gefangene begnadigen"
+   "t": "USA: ICE-Beamter angeklagt, der tödliche Schüsse auf Alex Pretti abgab"
   },
   {
    "c": "Mainz & Region",
-   "t": "Schwarz-Rot plant Rekordschulden in den kommenden beiden Jahren"
+   "t": "Schwarz-Rot plant Rekordschulden - Landtag befasst sich mit Haushaltsentwurf"
   },
   {
    "c": "Deutschland",
@@ -31,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende"
+   "t": "Kuba will mehr als 700 Gefangene begnadigen"
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Raketenbeschuss durch Russland: Angriffe auf Kiew mit mehreren Toten"
+   "t": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende"
   },
   {
    "c": "Mainz & Region",
@@ -55,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "Gipfel in Miami: KI und Energie dominieren G20-Abschluss"
+   "t": "Raketenbeschuss durch Russland: Angriffe auf Kiew mit mehreren Toten"
   },
   {
    "c": "Mainz & Region",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-16T07:18:21.971+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1216/TV-20261216-0712-3000.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1216/AU-20261216-0713-2300.mp3",
+  "date": "2026-12-16T08:11:54.550+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1216/TV-20261216-0807-0100.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1216/AU-20261216-0807-5300.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
