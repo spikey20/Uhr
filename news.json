@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:44:22Z",
+ "updated": "2026-12-16T09:41:15Z",
  "items": [
   {
    "c": "Deutschland",
@@ -11,7 +11,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "++ Rekord-Schulden in RLP ++ Entlaufene Katze hat großes Glück ++ Falsche Lehrerin vor Gericht ++"
+   "t": "Schwarz-Rot plant Rekordschulden - Landtag befasst sich mit Haushaltsentwurf"
   },
   {
    "c": "Deutschland",
@@ -23,7 +23,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Schwarz-Rot plant Rekordschulden - Landtag befasst sich mit Haushaltsentwurf"
+   "t": "Trotz Rekordförderung vom Land: RLP-Kommunen müssen weiter Schulden machen"
   },
   {
    "c": "Deutschland",
@@ -35,7 +35,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Trotz Rekordförderung vom Land: RLP-Kommunen müssen weiter Schulden machen"
+   "t": "Corona-Impfung: OLG Koblenz verhandelt Klagen gegen BioNTech und AstraZeneca"
   },
   {
    "c": "Deutschland",
@@ -47,7 +47,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Nach Felssturz: Sicherungsarbeiten am Loreleyfelsen dauern länger als geplant"
+   "t": "Krankenhaus Pirmasens: So soll der Neubau für OPs und Intensivstation werden"
   },
   {
    "c": "Deutschland",
@@ -59,7 +59,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Corona-Impfung: OLG Koblenz verhandelt Klagen gegen BioNTech und AstraZeneca"
+   "t": "Rhein-Selz-Park in Nierstein: IT-Dienstleister baut riesiges Rechenzentrum"
   },
   {
    "c": "Deutschland",
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Krankenhaus Pirmasens: So soll der Neubau für OPs und Intensivstation werden"
+   "t": "Voestalpine-Aus: Wie entlassene Arbeiter ihren Neustart geschafft haben"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
   "date": "2026-12-16T09:18:49.711+01:00",
   "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1216/TV-20261216-0908-3600.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1216/AU-20261216-0918-2600.mp3",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1216/AU-20261216-0956-1000.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
