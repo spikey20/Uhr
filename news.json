@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-16T12:37:52Z",
+ "updated": "2026-12-16T14:40:11Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Wohnungswirtschaft begrüßt Pläne gegen Vergesellschaftungen"
+  },
+  {
+   "c": "Welt",
+   "t": "Ukraine und Russland setzen Gefangenenaustausch fort"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Arbeitsmarkt unter Druck: Mehr Arbeitslose, mehr Rentner und fehlende Fachkräfte"
+  },
   {
    "c": "Deutschland",
    "t": "Ab heute gilt der digitale Führerschein"
@@ -11,7 +23,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Digitaler Führerschein kommt: Was jetzt wichtig ist - und wo es Probleme gibt"
+   "t": "Digitaler Führerschein: Was jetzt wichtig ist - und wo es Probleme gibt"
   },
   {
    "c": "Deutschland",
@@ -23,7 +35,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Corona-Impfung: OLG Koblenz verhandelt Klagen gegen BioNTech und AstraZeneca"
+   "t": "Krank nach Corona-Impfung: Bekommen Betroffene Schadenersatz?"
   },
   {
    "c": "Deutschland",
@@ -35,7 +47,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Schwarz-Rot plant Rekordschulden - Landtag befasst sich mit Haushaltsentwurf"
+   "t": "Schwarz-Rot plant Rekordschulden - Haushaltsentwurf im Landtag vorgestellt"
   },
   {
    "c": "Deutschland",
@@ -60,18 +72,6 @@
   {
    "c": "Mainz & Region",
    "t": "Krankenhaus Pirmasens: So soll der Neubau für OPs und Intensivstation werden"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Breite Kritik an Siegmunds Regierungserklärung"
-  },
-  {
-   "c": "Welt",
-   "t": "ESA-Treffen in Rom: Europa will bei Raumfahrt unabhängiger werden"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Voestalpine-Aus: Wie entlassene Arbeiter ihren Neustart geschafft haben"
   }
  ],
  "ts100": {
