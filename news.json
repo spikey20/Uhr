@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:32:27Z",
+ "updated": "2026-12-16T01:54:01Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,7 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "Krieg gegen die Ukraine: Angriffe auf Kiew mit mehreren Toten"
+   "t": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende"
   },
   {
    "c": "Mainz & Region",
@@ -19,7 +19,7 @@
   },
   {
    "c": "Welt",
-   "t": "Gipfel in Miami: KI und Energie dominieren G20-Abschluss"
+   "t": "Raketenbeschuss durch Russland: Angriffe auf Kiew mit mehreren Toten"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "Merz auf G20-Gipfel: KI, Ukraine - und ein Lob von Trump"
+   "t": "Gipfel in Miami: KI und Energie dominieren G20-Abschluss"
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "ESA-Treffen in Rom: Europa will bei Raumfahrt unabhängiger werden"
+   "t": "Merz auf G20-Gipfel: KI, Ukraine - und ein Lob von Trump"
   },
   {
    "c": "Mainz & Region",
@@ -55,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "Großer Gefangenenaustausch zwischen Ukraine und Russland gestartet"
+   "t": "ESA-Treffen in Rom: Europa will bei Raumfahrt unabhängiger werden"
   },
   {
    "c": "Mainz & Region",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-15T23:10:35.227+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1215/TV-20261215-2256-1800.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1215/AU-20261215-2257-1900.mp3",
+  "date": "2026-12-16T02:31:15.478+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1216/TV-20261216-0228-3100.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1216/AU-20261216-0229-1900.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
