@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-17T04:14:41Z",
+ "updated": "2026-12-17T05:11:55Z",
  "items": [
   {
    "c": "Deutschland",
    "t": "Frauen und Familien: Regierung will mehr Syrern den Schutz aberkennen"
+  },
+  {
+   "c": "Welt",
+   "t": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "++ Landtag debattiert Rekordschulden ++ Schweinepest in der Südpfalz breitet sich aus ++ Polizei warnt vor \"Affen Vapes\" ++"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an"
   },
   {
    "c": "Welt",
@@ -15,23 +27,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an"
-  },
-  {
-   "c": "Welt",
-   "t": "UN-Sicherheitsrat uneinig über Guterres-Nachfolge"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Digitaler Führerschein: Was jetzt wichtig ist - und wo es Probleme gibt"
-  },
-  {
-   "c": "Deutschland",
    "t": "Afghanistan-Aufnahmeprogramm: Weitere Familien durften einreisen"
   },
   {
    "c": "Welt",
-   "t": "UN-Soldaten bei israelischem Beschuss getötet"
+   "t": "UN-Sicherheitsrat uneinig über Guterres-Nachfolge"
   },
   {
    "c": "Mainz & Region",
@@ -43,11 +43,11 @@
   },
   {
    "c": "Welt",
-   "t": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter"
+   "t": "UN-Soldaten bei israelischem Beschuss getötet"
   },
   {
    "c": "Mainz & Region",
-   "t": "Krank nach Corona-Impfung: Bekommen Betroffene Schadenersatz?"
+   "t": "Digitaler Führerschein: Was jetzt wichtig ist - und wo es Probleme gibt"
   },
   {
    "c": "Deutschland",
@@ -55,11 +55,11 @@
   },
   {
    "c": "Welt",
-   "t": "Streit über Gedenkfeier für Holocaust-Überlebende Kolinka"
+   "t": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter"
   },
   {
    "c": "Mainz & Region",
-   "t": "Schwarz-Rot plant fast drei Milliarden Euro neue Schulden"
+   "t": "Krank nach Corona-Impfung: Bekommen Betroffene Schadenersatz?"
   },
   {
    "c": "Deutschland",
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Trotz Rekordförderung vom Land: RLP-Kommunen müssen weiter Schulden machen"
+   "t": "Schwarz-Rot plant fast drei Milliarden Euro neue Schulden"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-17T02:19:50.852+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1217/TV-20261217-0218-1400.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1217/AU-20261217-0501-2500.mp3",
+  "date": "2026-12-17T06:07:52.811+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1217/TV-20261217-0604-3800.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1217/AU-20261217-0605-2500.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
