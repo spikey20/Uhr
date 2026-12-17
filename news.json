@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:05:05Z",
+ "updated": "2026-12-17T21:59:16Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,11 +7,11 @@
   },
   {
    "c": "Welt",
-   "t": "Auch US-Senat überstimmt Trumps Epstein-Veto"
+   "t": "US-Handelsminister Lutnick streitet Vorwürfe im Nvidia-Skandal ab"
   },
   {
    "c": "Mainz & Region",
-   "t": "Ärztehaus an der Mosel vor dem Aus: Ärzte können sich Praxis nicht leisten"
+   "t": "Zwei Polizisten bei Kontrolle schwer verletzt - Fahrer auf der Flucht"
   },
   {
    "c": "Deutschland",
@@ -19,7 +19,7 @@
   },
   {
    "c": "Welt",
-   "t": "US-Repräsentantenhaus überstimmt Trumps Veto bei Epstein-Gesetz"
+   "t": "Auch US-Senat überstimmt Trumps Epstein-Veto"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "Spektakulärer Schmuggelfall: Fünf gestohlene Baobabs wieder eingepflanzt"
+   "t": "US-Repräsentantenhaus überstimmt Trumps Veto bei Epstein-Gesetz"
   },
   {
    "c": "Mainz & Region",
@@ -43,6 +43,18 @@
   },
   {
    "c": "Welt",
+   "t": "Spektakulärer Schmuggelfall: Fünf gestohlene Baobabs wieder eingepflanzt"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Ärztehaus an der Mosel vor dem Aus: Ärzte können sich Praxis nicht leisten"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Bundestag beschließt Beschleunigung des Glasfaserausbaus"
+  },
+  {
+   "c": "Welt",
    "t": "Premier Burnham will britisches Parlament reformieren"
   },
   {
@@ -51,7 +63,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Bundestag beschließt Beschleunigung des Glasfaserausbaus"
+   "t": "Immer mehr Infektionen: Robert Koch-Institut sieht Beginn von Grippewelle"
   },
   {
    "c": "Welt",
@@ -60,18 +72,6 @@
   {
    "c": "Mainz & Region",
    "t": "Lufthansa-Maschine lässt 60 Tonnen Kerosin über der Pfalz ab"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Immer mehr Infektionen: Robert Koch-Institut sieht Beginn von Grippewelle"
-  },
-  {
-   "c": "Welt",
-   "t": "Großbritannien: BBC soll nach deutschem Vorbild finanziert werden"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Felsbrocken krachen auf Straße im Kreis Bad Kreuznach"
   }
  ],
  "ts100": {
