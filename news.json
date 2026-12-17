@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:20:30Z",
+ "updated": "2026-12-17T15:10:54Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,19 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "Explodierte Fabrik in Serbien: Welche Folgen hat das für die Rüstung?"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Kontroverse im Landtag über Haushaltspläne"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Immer mehr Infektionen: Robert Koch-Institut sieht Beginn von Grippewelle"
-  },
-  {
-   "c": "Welt",
-   "t": "Anhörung zum Nvidia-Skandal: US-Handelsminister Lutnick vor US-Kongress"
+   "t": "Spektakulärer Schmuggelfall: Fünf gestohlene Baobabs wieder eingepflanzt"
   },
   {
    "c": "Mainz & Region",
@@ -27,11 +15,23 @@
   },
   {
    "c": "Deutschland",
+   "t": "Immer mehr Infektionen: Robert Koch-Institut sieht Beginn von Grippewelle"
+  },
+  {
+   "c": "Welt",
+   "t": "Premier Burnham will britisches Parlament reformieren"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Kontroverse im Landtag über Haushaltspläne"
+  },
+  {
+   "c": "Deutschland",
    "t": "Prominente fordern Vorbereitung von AfD-Verbotsantrag"
   },
   {
    "c": "Welt",
-   "t": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein"
+   "t": "Explodierte Fabrik in Serbien: Welche Folgen hat das für die Rüstung?"
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel"
+   "t": "Anhörung zum Nvidia-Skandal: US-Handelsminister Lutnick vor US-Kongress"
   },
   {
    "c": "Mainz & Region",
@@ -55,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen"
+   "t": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein"
   },
   {
    "c": "Mainz & Region",
