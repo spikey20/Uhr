@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-17T06:06:02Z",
+ "updated": "2026-12-17T07:32:06Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Frauen und Familien: Regierung will mehr Syrern den Schutz aberkennen"
+   "t": "Was kann die AfD in der Bildungspolitik in Sachsen-Anhalt ändern?"
+  },
+  {
+   "c": "Welt",
+   "t": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "++ Landtag debattiert Milliarden-Schulden ++ Schweinepest in der Südpfalz breitet sich aus ++ Polizei warnt vor \"Affen Vapes\" ++"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Bundestag stimmt über Änderungen im Mietrecht ab"
   },
   {
    "c": "Welt",
@@ -11,11 +23,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "++ Landtag debattiert Rekordschulden ++ Schweinepest in der Südpfalz breitet sich aus ++ Polizei warnt vor \"Affen Vapes\" ++"
+   "t": "Landtag debattiert über Haushaltsentwurf mit drei Milliarden Euro neuen Schulden"
   },
   {
    "c": "Deutschland",
-   "t": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an"
+   "t": "11KM-Podcast: AfD und Hells Angels: Wie tief sind die Verbindungen?"
   },
   {
    "c": "Welt",
@@ -27,7 +39,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Afghanistan-Aufnahmeprogramm: Weitere Familien durften einreisen"
+   "t": "Frauen und Familien: Regierung will mehr Syrern den Schutz aberkennen"
   },
   {
    "c": "Welt",
@@ -39,7 +51,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "SPD-Vorsitz: Mit Heil gegen die Langeweile?"
+   "t": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an"
   },
   {
    "c": "Welt",
@@ -47,23 +59,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Digitaler Führerschein: Was jetzt wichtig ist - und wo es Probleme gibt"
+   "t": "Als die D-Mark noch klimperte: 25 Jahre Euro"
   },
   {
    "c": "Deutschland",
-   "t": "Sachsen-Anhalt: Landtag bringt Kündigung von Medienstaatsverträgen auf den Weg"
-  },
-  {
-   "c": "Welt",
-   "t": "UN-Soldaten bei israelischem Beschuss getötet"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Schwarz-Rot plant fast drei Milliarden Euro neue Schulden"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Wohnungswirtschaft begrüßt Pläne gegen Vergesellschaftungen"
+   "t": "Afghanistan-Aufnahmeprogramm: Weitere Familien durften einreisen"
   },
   {
    "c": "Welt",
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Trotz Rekordförderung vom Land: RLP-Kommunen müssen weiter Schulden machen"
+   "t": "Krank nach Corona-Impfung: Bekommen Betroffene Schadenersatz?"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-17T06:07:52.811+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1217/TV-20261217-0604-3800.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1217/AU-20261217-0605-2500.mp3",
+  "date": "2026-12-17T08:12:39.002+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1217/TV-20261217-0804-3200.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1217/AU-20261217-0805-2500.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
