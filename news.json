@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:35:41Z",
+ "updated": "2026-12-17T19:33:27Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,7 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "US-Repräsentantenhaus überstimmt Trumps Veto bei Epstein-Gesetz"
+   "t": "Auch US-Senat überstimmt Trumps Epstein-Veto"
   },
   {
    "c": "Mainz & Region",
@@ -19,7 +19,7 @@
   },
   {
    "c": "Welt",
-   "t": "Spektakulärer Schmuggelfall: Fünf gestohlene Baobabs wieder eingepflanzt"
+   "t": "US-Repräsentantenhaus überstimmt Trumps Veto bei Epstein-Gesetz"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "Premier Burnham will britisches Parlament reformieren"
+   "t": "Spektakulärer Schmuggelfall: Fünf gestohlene Baobabs wieder eingepflanzt"
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Explodierte Fabrik in Serbien: Welche Folgen hat das für die Rüstung?"
+   "t": "Premier Burnham will britisches Parlament reformieren"
   },
   {
    "c": "Mainz & Region",
@@ -55,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "Anhörung zum Nvidia-Skandal: US-Handelsminister Lutnick vor US-Kongress"
+   "t": "Explodierte Fabrik in Serbien: Welche Folgen hat das für die Rüstung?"
   },
   {
    "c": "Mainz & Region",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-17T11:55:27.324+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1217/TV-20261217-1132-1800.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1217/AU-20261217-1133-0400.mp3",
+  "date": "2026-12-17T19:56:05.503+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1217/TV-20261217-1946-5100.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1217/AU-20261217-1947-3800.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
