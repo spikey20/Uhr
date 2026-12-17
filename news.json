@@ -1,13 +1,25 @@
 {
- "updated": "2026-12-17T15:10:54Z",
+ "updated": "2026-12-17T16:03:12Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Betreiber von Online-Drogenhandel im Darknet muss in Haft"
+  },
+  {
+   "c": "Welt",
+   "t": "Spektakulärer Schmuggelfall: Fünf gestohlene Baobabs wieder eingepflanzt"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Ärztehaus an der Mosel vor dem Aus: Ärzte können sich Praxis nicht leisten"
+  },
   {
    "c": "Deutschland",
    "t": "Bundestag beschließt Beschleunigung des Glasfaserausbaus"
   },
   {
    "c": "Welt",
-   "t": "Spektakulärer Schmuggelfall: Fünf gestohlene Baobabs wieder eingepflanzt"
+   "t": "Premier Burnham will britisches Parlament reformieren"
   },
   {
    "c": "Mainz & Region",
@@ -19,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "Premier Burnham will britisches Parlament reformieren"
+   "t": "Explodierte Fabrik in Serbien: Welche Folgen hat das für die Rüstung?"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Explodierte Fabrik in Serbien: Welche Folgen hat das für die Rüstung?"
+   "t": "Anhörung zum Nvidia-Skandal: US-Handelsminister Lutnick vor US-Kongress"
   },
   {
    "c": "Mainz & Region",
@@ -43,18 +55,6 @@
   },
   {
    "c": "Welt",
-   "t": "Anhörung zum Nvidia-Skandal: US-Handelsminister Lutnick vor US-Kongress"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Felsbrocken krachen auf Straße im Kreis Bad Kreuznach"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Schwesig stellt sich hinter Koalition und Kanzler"
-  },
-  {
-   "c": "Welt",
    "t": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein"
   },
   {
@@ -63,7 +63,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Ex-Verkehrsminister Scheuer wegen Falschaussage im Ausschuss zur Pkw-Maut verurteilt"
+   "t": "Schwesig stellt sich hinter Koalition und Kanzler"
   },
   {
    "c": "Welt",
@@ -71,7 +71,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Ärztehaus an der Mosel vor dem Aus: Ärzte können sich Praxis nicht leisten"
+   "t": "Felsbrocken krachen auf Straße im Kreis Bad Kreuznach"
   }
  ],
  "ts100": {
