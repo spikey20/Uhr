@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-18T02:34:54Z",
+ "updated": "2026-12-18T04:36:44Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Bundestag schließt Lücke bei Rentenausgleich nach Scheidung"
+  },
+  {
+   "c": "Welt",
+   "t": "US-Präsident unter Druck: Trump mit Epstein-Veto krachend gescheitert"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Zwei Polizisten bei Kontrolle schwer verletzt - Fahrer auf der Flucht"
+  },
   {
    "c": "Deutschland",
    "t": "Initiative von zehn Bundesländern: Bundesrat berät über AfD-Prüfverfahren"
@@ -11,7 +23,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Zwei Polizisten bei Kontrolle schwer verletzt - Fahrer auf der Flucht"
+   "t": "Marode Straßen: Warum der Landeszuschuss umstritten ist"
   },
   {
    "c": "Deutschland",
@@ -60,25 +72,13 @@
   {
    "c": "Mainz & Region",
    "t": "Als die D-Mark noch klimperte: 25 Jahre Euro"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Betreiber von Online-Drogenhandel im Darknet muss in Haft"
-  },
-  {
-   "c": "Welt",
-   "t": "Explodierte Fabrik in Serbien: Welche Folgen hat das für die Rüstung?"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Lufthansa-Maschine lässt 60 Tonnen Kerosin über der Pfalz ab"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-18T01:39:07.427+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1218/TV-20261218-0137-0400.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1218/AU-20261218-0137-5400.mp3",
+  "date": "2026-12-18T04:44:22.092+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1218/TV-20261218-0442-4500.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1218/AU-20261218-0443-3400.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
