@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:36:44Z",
+ "updated": "2026-12-18T05:30:22Z",
  "items": [
   {
    "c": "Deutschland",
@@ -11,7 +11,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Zwei Polizisten bei Kontrolle schwer verletzt - Fahrer auf der Flucht"
+   "t": "++ Zwei Polizisten bei Kontrolle schwer verletzt - Fahrer flüchtig ++ Warum billige Butter ein Problem ist ++ Zirkus mit Roboter-Tieren ++"
   },
   {
    "c": "Deutschland",
@@ -35,7 +35,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "RLP-Landtagsabgeordnete können mit 57 ohne Abzüge in Ruhestand"
+   "t": "Zwei Polizisten bei Kontrolle schwer verletzt - Fahrer auf der Flucht"
   },
   {
    "c": "Deutschland",
@@ -47,7 +47,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Kontroverse im Landtag über Haushaltspläne"
+   "t": "RLP-Landtagsabgeordnete können mit 57 ohne Abzüge in Ruhestand"
   },
   {
    "c": "Deutschland",
@@ -59,7 +59,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Ärztehaus an der Mosel vor dem Aus: Ärzte können sich Praxis nicht leisten"
+   "t": "Kontroverse im Landtag über Haushaltspläne"
   },
   {
    "c": "Deutschland",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-18T04:44:22.092+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1218/TV-20261218-0442-4500.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1218/AU-20261218-0443-3400.mp3",
+  "date": "2026-12-18T06:05:36.992+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1218/TV-20261218-0604-0100.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1218/AU-20261218-0604-4900.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
