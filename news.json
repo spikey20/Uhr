@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-18T07:51:27Z",
+ "updated": "2026-12-18T08:39:35Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Außenministertreffen in Berlin: Was das Format E4-R4 erreichen will"
+  },
+  {
+   "c": "Welt",
+   "t": "Peru: Tote und Verletzte durch Erdrutsch"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "++ Autofahrer verletzt Polizisten schwer und flüchtet ++ B421 nach Felssturz gesperrt ++ Zirkus mit Roboter-Tieren ++"
+  },
   {
    "c": "Deutschland",
    "t": "11KM: Warum die Sanierung bei der Bahn kaum vorankommt"
@@ -11,11 +23,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "++ Autofahrer verletzt Polizisten schwer und flüchtet ++ B421 nach Felssturz gesperrt ++ Zirkus mit Roboter-Tieren ++"
+   "t": "Zwei Polizisten bei Kontrolle schwer verletzt - Fahrer auf der Flucht"
   },
   {
    "c": "Deutschland",
-   "t": "NSU-Opfer-Anwältin Basay-Yildiz kandidiert für Steinmeier-Nachfolge"
+   "t": "NSU-Opfer-Anwältin Basay-Yıldız kandidiert für Steinmeier-Nachfolge"
   },
   {
    "c": "Welt",
@@ -23,7 +35,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Zwei Polizisten bei Kontrolle schwer verletzt - Fahrer auf der Flucht"
+   "t": "Urteil zu AfD-Klage gegen Pflicht zur Verfassungstreue bei Oberbürgermeisterwahl"
   },
   {
    "c": "Deutschland",
@@ -35,7 +47,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Urteil zu AfD-Klage gegen Pflicht zur Verfassungstreue bei Oberbürgermeisterwahl"
+   "t": "Marode Straßen: Warum der Landeszuschuss umstritten ist"
   },
   {
    "c": "Deutschland",
@@ -47,23 +59,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Marode Straßen: Warum der Landeszuschuss umstritten ist"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Initiative von zehn Bundesländern: Bundesrat berät über AfD-Prüfverfahren"
-  },
-  {
-   "c": "Welt",
-   "t": "Spektakulärer Schmuggelfall: Fünf gestohlene Baobabs wieder eingepflanzt"
-  },
-  {
-   "c": "Mainz & Region",
    "t": "RLP-Landtagsabgeordnete können mit 57 ohne Abzüge in Ruhestand"
   },
   {
    "c": "Deutschland",
-   "t": "Bundeswehr: Wehrübung für Reservisten zukünftig verpflichtend"
+   "t": "Initiative von zehn Bundesländern: Bundesrat berät über AfD-Prüfverfahren"
   },
   {
    "c": "Welt",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-18T08:09:30.706+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1218/TV-20261218-0805-2700.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1218/AU-20261218-0806-2300.mp3",
+  "date": "2026-12-18T09:10:40.914+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1218/TV-20261218-0906-4700.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1218/AU-20261218-0907-4400.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
