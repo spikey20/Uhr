@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:39:35Z",
+ "updated": "2026-12-18T09:35:51Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,19 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "Peru: Tote und Verletzte durch Erdrutsch"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "++ Autofahrer verletzt Polizisten schwer und flüchtet ++ B421 nach Felssturz gesperrt ++ Zirkus mit Roboter-Tieren ++"
-  },
-  {
-   "c": "Deutschland",
-   "t": "11KM: Warum die Sanierung bei der Bahn kaum vorankommt"
-  },
-  {
-   "c": "Welt",
-   "t": "US-Präsident unter Druck: Trump mit Epstein-Veto krachend gescheitert"
+   "t": "Krim-Brücke: Ukraine greift offenbar erneut an"
   },
   {
    "c": "Mainz & Region",
@@ -27,11 +15,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "NSU-Opfer-Anwältin Basay-Yıldız kandidiert für Steinmeier-Nachfolge"
+   "t": "11KM: Warum die Sanierung bei der Bahn kaum vorankommt"
   },
   {
    "c": "Welt",
-   "t": "US-Handelsminister Lutnick streitet Vorwürfe im Nvidia-Skandal ab"
+   "t": "Peru: Tote und Verletzte durch Erdrutsch"
   },
   {
    "c": "Mainz & Region",
@@ -39,11 +27,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Bund-Länder-Arbeitsgruppe prüft: Hätte ein AfD-Verbotsantrag eine Chance?"
+   "t": "NSU-Opfer-Anwältin Basay-Yıldız kandidiert für Steinmeier-Nachfolge"
   },
   {
    "c": "Welt",
-   "t": "Auch US-Senat überstimmt Trumps Epstein-Veto"
+   "t": "US-Präsident unter Druck: Trump mit Epstein-Veto krachend gescheitert"
   },
   {
    "c": "Mainz & Region",
@@ -51,15 +39,27 @@
   },
   {
    "c": "Deutschland",
-   "t": "Bundestag schließt Lücke bei Rentenausgleich nach Scheidung"
+   "t": "Bund-Länder-Arbeitsgruppe prüft: Hätte ein AfD-Verbotsantrag eine Chance?"
   },
   {
    "c": "Welt",
-   "t": "US-Repräsentantenhaus überstimmt Trumps Veto bei Epstein-Gesetz"
+   "t": "US-Handelsminister Lutnick streitet Vorwürfe im Nvidia-Skandal ab"
   },
   {
    "c": "Mainz & Region",
    "t": "RLP-Landtagsabgeordnete können mit 57 ohne Abzüge in Ruhestand"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Bundestag schließt Lücke bei Rentenausgleich nach Scheidung"
+  },
+  {
+   "c": "Welt",
+   "t": "Auch US-Senat überstimmt Trumps Epstein-Veto"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Als die D-Mark noch klimperte: 25 Jahre Euro"
   },
   {
    "c": "Deutschland",
@@ -71,7 +71,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Als die D-Mark noch klimperte: 25 Jahre Euro"
+   "t": "Roboter-Tiere in der Manege: So feiert der Weihnachtscircus Trier Jubiläum"
   }
  ],
  "ts100": {
