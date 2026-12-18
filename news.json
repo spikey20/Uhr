@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-18T14:15:06Z",
+ "updated": "2026-12-18T15:07:43Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Wehrpflichtgesetz geändert: Neue Regel für Auslandsaufenthalte"
+   "t": "Ex-Kanzler Schröder lässt Position bei russischer Supermarktkette Hyperglobus ruhen"
   },
   {
    "c": "Welt",
@@ -15,7 +15,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Bundestag beschließt dreimonatige Speicherpflicht von IP-Adressen"
+   "t": "Wehrpflichtgesetz geändert: Neue Regel für Auslandsaufenthalte"
   },
   {
    "c": "Welt",
@@ -27,7 +27,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Bundesrat für Plan zur Prüfung eines AfD-Verbotsverfahrens"
+   "t": "Bundestag beschließt dreimonatige Speicherpflicht von IP-Adressen"
   },
   {
    "c": "Welt",
@@ -39,7 +39,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Nach Zugeständnissen der Regierung: Bundesrat beschließt Spritpreisdeckel"
+   "t": "Bundesrat für Plan zur Prüfung eines AfD-Verbotsverfahrens"
   },
   {
    "c": "Welt",
@@ -47,11 +47,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Zwei Polizisten bei Kontrolle schwer verletzt - Fahrer auf der Flucht"
+   "t": "Polizisten bei versuchter Festnahme verletzt: Verdächtiger auf der Flucht"
   },
   {
    "c": "Deutschland",
-   "t": "Länder-Antrag im Bundesrat zur AfD: Dobrindt legt Gegenvorschlag vor"
+   "t": "Nach Zugeständnissen der Regierung: Bundesrat beschließt Spritpreisdeckel"
   },
   {
    "c": "Welt",
@@ -63,7 +63,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Außenministertreffen in Berlin: Was das Format E4-R4 erreichen will"
+   "t": "Länder-Antrag im Bundesrat zur AfD: Dobrindt legt Gegenvorschlag vor"
   },
   {
    "c": "Welt",
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Von der Andau bis zu Harry Potter: Lebkuchenhäuschen in Mainz prämiert"
+   "t": "Neue Sisi-Ausstellung in Speyer: Ein Leben der Extreme"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-18T09:10:40.914+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1218/TV-20261218-0906-4700.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1218/AU-20261218-0907-4400.mp3",
+  "date": "2026-12-18T15:38:38.632+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1218/TV-20261218-1537-0200.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1218/AU-20261218-1537-5300.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
