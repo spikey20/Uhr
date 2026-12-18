@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-18T12:05:08Z",
+ "updated": "2026-12-18T13:24:14Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Bundesrat beschließt Plan zur Prüfung eines AfD-Verbotsverfahrens"
+   "t": "Bundestag beschließt dreimonatige Speicherpflicht von IP-Adressen"
+  },
+  {
+   "c": "Welt",
+   "t": "Mindestens 14 Tote bei Bootsunglück vor Lampedusa"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Landespflegekammer soll aufgelöst werden"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Bundesrat für Plan zur Prüfung eines AfD-Verbotsverfahrens"
   },
   {
    "c": "Welt",
@@ -55,23 +67,11 @@
   },
   {
    "c": "Welt",
-   "t": "US-Handelsminister Lutnick streitet Vorwürfe im Nvidia-Skandal ab"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Roboter-Tiere in der Manege: So feiert der Weihnachtscircus Trier Jubiläum"
-  },
-  {
-   "c": "Deutschland",
-   "t": "NSU-Opfer-Anwältin Basay-Yıldız kandidiert für Steinmeier-Nachfolge"
-  },
-  {
-   "c": "Welt",
    "t": "Premier Burnham will britisches Parlament reformieren"
   },
   {
    "c": "Mainz & Region",
-   "t": "Lufthansa-Maschine lässt 60 Tonnen Kerosin über der Pfalz ab"
+   "t": "Roboter-Tiere in der Manege: So feiert der Weihnachtscircus Trier Jubiläum"
   }
  ],
  "ts100": {
