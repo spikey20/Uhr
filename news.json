@@ -1,13 +1,25 @@
 {
- "updated": "2026-12-18T13:24:14Z",
+ "updated": "2026-12-18T14:15:06Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Wehrpflichtgesetz geändert: Neue Regel für Auslandsaufenthalte"
+  },
+  {
+   "c": "Welt",
+   "t": "Netanjahu-Lager mobilisiert nach Krawallen gegen Eisenkot"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Weiße Weihnachten? Was die Wetterprognosen sagen"
+  },
   {
    "c": "Deutschland",
    "t": "Bundestag beschließt dreimonatige Speicherpflicht von IP-Adressen"
   },
   {
    "c": "Welt",
-   "t": "Mindestens 14 Tote bei Bootsunglück vor Lampedusa"
+   "t": "Mindestens 15 Tote bei Bootsunglück vor Lampedusa"
   },
   {
    "c": "Mainz & Region",
@@ -55,23 +67,11 @@
   },
   {
    "c": "Welt",
-   "t": "US-Präsident unter Druck: Trump mit Epstein-Veto krachend gescheitert"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Von der Andau bis zu Harry Potter: Lebkuchenhäuschen in Mainz prämiert"
-  },
-  {
-   "c": "Deutschland",
-   "t": "11KM: Warum die Sanierung bei der Bahn kaum vorankommt"
-  },
-  {
-   "c": "Welt",
    "t": "Premier Burnham will britisches Parlament reformieren"
   },
   {
    "c": "Mainz & Region",
-   "t": "Roboter-Tiere in der Manege: So feiert der Weihnachtscircus Trier Jubiläum"
+   "t": "Von der Andau bis zu Harry Potter: Lebkuchenhäuschen in Mainz prämiert"
   }
  ],
  "ts100": {
