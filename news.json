@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-18T09:35:51Z",
+ "updated": "2026-12-18T10:32:23Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Außenministertreffen in Berlin: Was das Format E4-R4 erreichen will"
+   "t": "Nach Zugeständnissen der Regierung: Bundesrat beschließt Spritpreisdeckel"
+  },
+  {
+   "c": "Welt",
+   "t": "Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "AfD scheitert mit Klage gegen Pflicht zur Verfassungstreue"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Länder-Antrag im Bundesrat zur AfD: Dobrindt legt Gegenvorschlag vor"
   },
   {
    "c": "Welt",
@@ -15,7 +27,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "11KM: Warum die Sanierung bei der Bahn kaum vorankommt"
+   "t": "Außenministertreffen in Berlin: Was das Format E4-R4 erreichen will"
   },
   {
    "c": "Welt",
@@ -23,11 +35,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Urteil zu AfD-Klage gegen Pflicht zur Verfassungstreue bei Oberbürgermeisterwahl"
+   "t": "Marode Straßen: Warum der Landeszuschuss umstritten ist"
   },
   {
    "c": "Deutschland",
-   "t": "NSU-Opfer-Anwältin Basay-Yıldız kandidiert für Steinmeier-Nachfolge"
+   "t": "11KM: Warum die Sanierung bei der Bahn kaum vorankommt"
   },
   {
    "c": "Welt",
@@ -35,11 +47,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Marode Straßen: Warum der Landeszuschuss umstritten ist"
+   "t": "RLP-Landtagsabgeordnete können mit 57 ohne Abzüge in Ruhestand"
   },
   {
    "c": "Deutschland",
-   "t": "Bund-Länder-Arbeitsgruppe prüft: Hätte ein AfD-Verbotsantrag eine Chance?"
+   "t": "NSU-Opfer-Anwältin Basay-Yıldız kandidiert für Steinmeier-Nachfolge"
   },
   {
    "c": "Welt",
@@ -47,23 +59,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "RLP-Landtagsabgeordnete können mit 57 ohne Abzüge in Ruhestand"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Bundestag schließt Lücke bei Rentenausgleich nach Scheidung"
-  },
-  {
-   "c": "Welt",
-   "t": "Auch US-Senat überstimmt Trumps Epstein-Veto"
-  },
-  {
-   "c": "Mainz & Region",
    "t": "Als die D-Mark noch klimperte: 25 Jahre Euro"
   },
   {
    "c": "Deutschland",
-   "t": "Initiative von zehn Bundesländern: Bundesrat berät über AfD-Prüfverfahren"
+   "t": "Bund-Länder-Arbeitsgruppe prüft: Hätte ein AfD-Verbotsantrag eine Chance?"
   },
   {
    "c": "Welt",
