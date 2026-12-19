@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:26:28Z",
+ "updated": "2026-12-19T19:06:33Z",
  "items": [
   {
    "c": "Deutschland",
@@ -15,7 +15,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten vorsorglich fest"
+   "t": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten fest"
   },
   {
    "c": "Welt",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-19T16:32:44.287+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1219/TV-20261219-1629-2900.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1219/AU-20261219-1630-1800.mp3",
+  "date": "2026-12-19T19:24:34.611+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1219/TV-20261219-1922-5900.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1219/AU-20261219-1923-5200.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
