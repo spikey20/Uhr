@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19T03:28:35Z",
+ "updated": "2026-12-19T04:10:49Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Kollision an Bahnübergang: Zwei Tote bei ICE-Unfall in Brandenburg"
+   "t": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut"
   },
   {
    "c": "Welt",
@@ -15,7 +15,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\""
+   "t": "Kollision an Bahnübergang: Zwei Tote bei ICE-Unfall in Brandenburg"
   },
   {
    "c": "Welt",
@@ -27,7 +27,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen"
+   "t": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\""
   },
   {
    "c": "Welt",
@@ -39,7 +39,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Aigner offiziell für Amt der Bundespräsidentin vorgeschlagen"
+   "t": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen"
   },
   {
    "c": "Welt",
@@ -51,7 +51,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Bundesrat zu AfD-Prüfverfahren: Lebhafte Debatte - klares Ergebnis"
+   "t": "Aigner offiziell für Amt der Bundespräsidentin vorgeschlagen"
   },
   {
    "c": "Welt",
@@ -63,7 +63,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Von Pflegereform bis Zuckersteuer: Was der Bundesrat noch gebilligt hat"
+   "t": "Bundesrat zu AfD-Prüfverfahren: Lebhafte Debatte - klares Ergebnis"
   },
   {
    "c": "Welt",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-19T01:42:42.744+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1219/TV-20261219-0140-5100.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1219/AU-20261219-0141-3500.mp3",
+  "date": "2026-12-19T05:03:19.648+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1219/TV-20261219-0501-5500.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1219/AU-20261219-0502-4700.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
