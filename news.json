@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-19T14:56:47Z",
+ "updated": "2026-12-19T15:56:52Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten vorsorglich fest"
+  },
+  {
+   "c": "Welt",
+   "t": "Proteste gegen hohe Lebenshaltungskosten in Frankreich"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Kinderbetreuung bei Schichtarbeit: Wie Eltern in RLP das schaffen"
+  },
   {
    "c": "Deutschland",
    "t": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut"
@@ -11,7 +23,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Kinderbetreuung bei Schichtarbeit: Wie Eltern in RLP das schaffen"
+   "t": "Weiße Weihnachten? Was die Wetterprognosen sagen"
   },
   {
    "c": "Deutschland",
@@ -23,7 +35,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Weiße Weihnachten? Was die Wetterprognosen sagen"
+   "t": "Weihnachtsmarkt in Ingelheim setzt auf Mehrweg statt Einweg"
   },
   {
    "c": "Deutschland",
@@ -35,7 +47,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Weihnachtsmarkt in Ingelheim setzt auf Mehrweg statt Einweg"
+   "t": "Rote Blöcke in Ludwigshafen: In diese Container sollen die Bewohner bald umziehen"
   },
   {
    "c": "Deutschland",
@@ -47,7 +59,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Rote Blöcke in Ludwigshafen: In diese Container sollen die Bewohner bald umziehen"
+   "t": "Polizisten bei versuchter Festnahme verletzt: Verdächtiger auf der Flucht"
   },
   {
    "c": "Deutschland",
@@ -59,26 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Polizisten bei versuchter Festnahme verletzt: Verdächtiger auf der Flucht"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Von Pflegereform bis Zuckersteuer: Was der Bundesrat noch gebilligt hat"
-  },
-  {
-   "c": "Welt",
-   "t": "Estland stellt Schutzanlagen an der Grenze zu Russland fertig"
-  },
-  {
-   "c": "Mainz & Region",
    "t": "Mainz-Bingen: Mehr Klassen für Gesamtschulen in Ingelheim und Nieder-Olm"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-19T09:38:02.221+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1219/TV-20261219-0936-2900.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1219/AU-20261219-0937-1400.mp3",
+  "date": "2026-12-19T16:32:44.287+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1219/TV-20261219-1629-2900.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1219/AU-20261219-1630-1800.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
