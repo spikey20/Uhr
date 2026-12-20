@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:39:55Z",
+ "updated": "2026-12-20T08:32:01Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,7 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv"
+   "t": "Neue Welle von Cyberangriffen in Australien"
   },
   {
    "c": "Mainz & Region",
@@ -19,7 +19,7 @@
   },
   {
    "c": "Welt",
-   "t": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien"
+   "t": "Angriffe auf Ecuadors Fischer: \"Das Meer ist zum Schlachtfeld geworden\""
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich"
+   "t": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv"
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Proteste gegen hohe Lebenshaltungskosten in Frankreich"
+   "t": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien"
   },
   {
    "c": "Mainz & Region",
@@ -55,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "Nach überstimmtem Trump-Veto - Oklahoma klagt wegen Epstein-Akten"
+   "t": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich"
   },
   {
    "c": "Mainz & Region",
@@ -67,7 +67,7 @@
   },
   {
    "c": "Welt",
-   "t": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor"
+   "t": "Proteste gegen hohe Lebenshaltungskosten in Frankreich"
   },
   {
    "c": "Mainz & Region",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-20T05:06:45.695+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1220/TV-20261220-0501-1500.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1220/AU-20261220-0502-1100.mp3",
+  "date": "2026-12-20T09:25:53.318+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1220/TV-20261220-0923-4900.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1220/AU-20261220-0924-3500.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
