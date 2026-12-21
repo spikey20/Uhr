@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-21T11:14:56Z",
+ "updated": "2026-12-21T13:32:57Z",
  "items": [
   {
    "c": "Deutschland",
    "t": "SPD für Kompromisslösung bei AfD-Verbotsprüfung"
+  },
+  {
+   "c": "Welt",
+   "t": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Baby in Trier ausgesetzt: Mutter muss für mehr als fünf Jahre ins Gefängnis"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Prozess um Verbrechen im Schwarzwald: War es ein rassistischer Mord?"
   },
   {
    "c": "Welt",
@@ -15,23 +27,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Prozess um Verbrechen im Schwarzwald: War es ein rassistischer Mord?"
-  },
-  {
-   "c": "Welt",
-   "t": "Nach Explosionen in Serbien: Polens TNT-Fabrik im Fokus"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Demo in Trier für Demokratie und gegen Rechtsextremismus"
-  },
-  {
-   "c": "Deutschland",
    "t": "Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden"
   },
   {
    "c": "Welt",
-   "t": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober"
+   "t": "Nach Explosionen in Serbien: Polens TNT-Fabrik im Fokus"
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Brisante Wende im griechischen Abhörskandal"
+   "t": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober"
   },
   {
    "c": "Mainz & Region",
@@ -55,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung"
+   "t": "Brisante Wende im griechischen Abhörskandal"
   },
   {
    "c": "Mainz & Region",
