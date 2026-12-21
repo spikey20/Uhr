@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:42:13Z",
+ "updated": "2026-12-21T15:37:58Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,7 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst"
+   "t": "Mord an Journalist Hrant Dink: Neue Ermittlungen in der Türkei"
   },
   {
    "c": "Mainz & Region",
@@ -19,7 +19,7 @@
   },
   {
    "c": "Welt",
-   "t": "Nach Machtwechsel in Serbien: Ex-Ministerpräsident wegen Korruptionsvorwürfen verhaftet"
+   "t": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder"
+   "t": "Nach Machtwechsel in Serbien: Ex-Ministerpräsident wegen Korruptionsvorwürfen verhaftet"
   },
   {
    "c": "Mainz & Region",
@@ -43,6 +43,18 @@
   },
   {
    "c": "Welt",
+   "t": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Für wen lohnt sich das neue Altersvorsorgedepot?"
+  },
+  {
+   "c": "Deutschland",
+   "t": "AfD und jüdisches Leben: Zwischen Schutzversprechen und \"Schuldkult\""
+  },
+  {
+   "c": "Welt",
    "t": "Innerparteiliche Gräben: Trump attackiert 17 Republikaner heftig"
   },
   {
@@ -51,7 +63,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "AfD und jüdisches Leben: Zwischen Schutzversprechen und \"Schuldkult\""
+   "t": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn"
   },
   {
    "c": "Welt",
@@ -59,19 +71,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Tödlicher Falschfahrer-Unfall bei Alzey: Polizei sucht Zeugen"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn"
-  },
-  {
-   "c": "Welt",
-   "t": "Brisante Wende im griechischen Abhörskandal"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Neustadt: Frau zwischen zwei Autos eingeklemmt"
+   "t": "\"Zu verschenken\"-Kisten: Was ist erlaubt, was geht nicht?"
   }
  ],
  "ts100": {
