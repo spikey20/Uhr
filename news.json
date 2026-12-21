@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:03:47Z",
+ "updated": "2026-12-21T21:07:05Z",
  "items": [
   {
    "c": "Deutschland",
@@ -11,7 +11,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Lkw auf A63 bei Nieder-Olm in Flammen"
+   "t": "Lkw ausgebrannt - A63 weiter voll gesperrt"
   },
   {
    "c": "Deutschland",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-21T18:52:45.752+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1221/TV-20261221-1850-5500.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1221/AU-20261221-1851-4900.mp3",
+  "date": "2026-12-21T21:10:06.209+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1221/TV-20261221-2107-1800.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1221/AU-20261221-2108-0700.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
