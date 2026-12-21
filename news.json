@@ -1,9 +1,33 @@
 {
- "updated": "2026-12-21T13:32:57Z",
+ "updated": "2026-12-21T14:42:13Z",
  "items": [
   {
    "c": "Deutschland",
    "t": "SPD für Kompromisslösung bei AfD-Verbotsprüfung"
+  },
+  {
+   "c": "Welt",
+   "t": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Knapp drei Milliarden Euro neue Schulden: Lebt Rheinland-Pfalz über seine Verhältnisse?"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Prozess um Verbrechen im Schwarzwald: War es ein rassistischer Mord?"
+  },
+  {
+   "c": "Welt",
+   "t": "Nach Machtwechsel in Serbien: Ex-Ministerpräsident wegen Korruptionsvorwürfen verhaftet"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Polizisten in Katzenelnbogen verletzt: Verdächtiger festgenommen"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden"
   },
   {
    "c": "Welt",
@@ -15,7 +39,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Prozess um Verbrechen im Schwarzwald: War es ein rassistischer Mord?"
+   "t": "Schwarz-rote Koalition: Warum die Steuerreform nicht vor Weihnachten kommt"
   },
   {
    "c": "Welt",
@@ -27,7 +51,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden"
+   "t": "AfD und jüdisches Leben: Zwischen Schutzversprechen und \"Schuldkult\""
   },
   {
    "c": "Welt",
@@ -39,19 +63,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Schwarz-rote Koalition: Warum die Steuerreform nicht vor Weihnachten kommt"
-  },
-  {
-   "c": "Welt",
-   "t": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "\"Zu verschenken\"-Kisten: Was ist erlaubt, was geht nicht?"
-  },
-  {
-   "c": "Deutschland",
-   "t": "AfD und jüdisches Leben: Zwischen Schutzversprechen und \"Schuldkult\""
+   "t": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn"
   },
   {
    "c": "Welt",
@@ -59,26 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Pro: Gute Alternative zu Kleinanzeigen oder Mülltonne"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn"
-  },
-  {
-   "c": "Welt",
-   "t": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Contra: Gut gemeint ist nicht immer gut gemacht"
+   "t": "Neustadt: Frau zwischen zwei Autos eingeklemmt"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-21T10:50:28.616+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1221/TV-20261221-1045-3900.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1221/AU-20261221-1046-3400.mp3",
+  "date": "2026-12-21T14:38:39.242+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1221/TV-20261221-1436-1600.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1221/AU-20261221-1437-1400.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
