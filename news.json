@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T06:58:03Z",
+ "updated": "2026-12-21T08:20:40Z",
  "items": [
   {
    "c": "Deutschland",
@@ -23,7 +23,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Demo in Trier für Demokratie und gegen Rechtsextremismus"
+   "t": "Wirtschaft fordert mehr Tempo bei Reformen"
   },
   {
    "c": "Deutschland",
@@ -35,7 +35,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Falschfahrer verursacht tödlichen Unfall auf A61 bei Alzey"
+   "t": "Demo in Trier für Demokratie und gegen Rechtsextremismus"
   },
   {
    "c": "Deutschland",
@@ -47,7 +47,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "\"Zu verschenken\"-Kisten: Was ist erlaubt, was geht nicht?"
+   "t": "Falschfahrer verursacht tödlichen Unfall auf A61 bei Alzey"
   },
   {
    "c": "Deutschland",
@@ -59,7 +59,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Pro: Gute Alternative zu Kleinanzeigen oder Mülltonne"
+   "t": "\"Zu verschenken\"-Kisten: Was ist erlaubt, was geht nicht?"
   },
   {
    "c": "Deutschland",
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Contra: Gut gemeint ist nicht immer gut gemacht"
+   "t": "Pro: Gute Alternative zu Kleinanzeigen oder Mülltonne"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-21T05:07:49.495+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1221/TV-20261221-0459-3200.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1221/AU-20261221-0500-2100.mp3",
+  "date": "2026-12-21T09:16:54.675+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1221/TV-20261221-0908-3400.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1221/AU-20261221-0909-4000.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
