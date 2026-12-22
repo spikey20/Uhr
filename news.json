@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-22T06:44:03Z",
+ "updated": "2026-12-22T07:55:32Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung"
+  },
+  {
+   "c": "Welt",
+   "t": "Iran meldet neue Angriffe auf US-Ziele in Kuwait"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "++ Lkw-Brand auf der A63 ++ Deutsche Umwelthilfe findet Parken zu billig ++ Schäferin bangt um Herde ++"
+  },
   {
    "c": "Deutschland",
    "t": "Kosten für Pflegeheime deutlich gestiegen"
@@ -11,7 +23,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "++ Lkw-Brand auf der A63 ++ Erdbeben durch Geothermie in der Südpfalz ++ Anklage wegen versuchten Totschlags ++"
+   "t": "Wie Menschen mit Beeinträchtigung in Kaiserslautern zehn Meter hohe Wände hochklettern"
   },
   {
    "c": "Deutschland",
@@ -60,18 +72,6 @@
   {
    "c": "Mainz & Region",
    "t": "Für wen lohnt sich das neue Altersvorsorgedepot?"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Schwarz-rote Koalition: Warum die Steuerreform nicht vor Weihnachten kommt"
-  },
-  {
-   "c": "Welt",
-   "t": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Wirtschaft fordert mehr Tempo bei Reformen"
   }
  ],
  "ts100": {
