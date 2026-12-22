@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T10:37:46Z",
+ "updated": "2026-12-22T11:30:33Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Mit Roboterhunden gegen den Stress für Kinder im Krankenhaus"
+   "t": "Aus für telefonische Krankschreibung - oder nicht?"
   },
   {
    "c": "Welt",
@@ -15,11 +15,23 @@
   },
   {
    "c": "Deutschland",
-   "t": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung"
+   "t": "Mit Roboterhunden gegen den Stress für Kinder im Krankenhaus"
   },
   {
    "c": "Welt",
    "t": "Stimmung in Russland: \"Vollständiger Sieg\" oder Verhandlungen?"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Weniger Geld vom Land - Städte im Norden von RLP empört"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung"
+  },
+  {
+   "c": "Welt",
+   "t": "US-Kongress verbietet Wetten auf Todesfälle und Kriege"
   },
   {
    "c": "Mainz & Region",
@@ -31,18 +43,6 @@
   },
   {
    "c": "Welt",
-   "t": "US-Kongress verbietet Wetten auf Todesfälle und Kriege"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Wie Menschen mit Beeinträchtigung in Kaiserslautern zehn Meter hohe Wände hochklettern"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Prüfung von AfD-Verbot: Dobrindt bremst Länderinitiative aus - und jetzt?"
-  },
-  {
-   "c": "Welt",
    "t": "Spanien: Rekord für Tourismus - Rund 100 Millionen Besucher in 2026"
   },
   {
@@ -51,7 +51,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "SPD für Kompromisslösung bei AfD-Verbotsprüfung"
+   "t": "Prüfung von AfD-Verbot: Dobrindt bremst Länderinitiative aus - und jetzt?"
   },
   {
    "c": "Welt",
@@ -59,11 +59,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Mann aus Hillesheim wegen versuchten Totschlags angeklagt"
+   "t": "Wie Menschen mit Beeinträchtigung in Kaiserslautern zehn Meter hohe Wände hochklettern"
   },
   {
    "c": "Deutschland",
-   "t": "Prozess um Verbrechen im Schwarzwald: War es ein rassistischer Mord?"
+   "t": "SPD für Kompromisslösung bei AfD-Verbotsprüfung"
   },
   {
    "c": "Welt",
@@ -71,7 +71,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Crash an Kreuzung bei Windesheim - zwei Schwerverletzte"
+   "t": "Mann aus Hillesheim wegen versuchten Totschlags angeklagt"
   }
  ],
  "ts100": {
