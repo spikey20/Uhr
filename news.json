@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:39:09Z",
+ "updated": "2026-12-22T13:50:10Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,7 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "Türkei: Hunderte Jahre Haft für Ekrem İmamoğlu gefordert"
+   "t": "Lotterie \"El Gordo\" versetzt spanische Stadt in Freudentaumel"
   },
   {
    "c": "Mainz & Region",
@@ -19,6 +19,18 @@
   },
   {
    "c": "Welt",
+   "t": "Türkei: Hunderte Jahre Haft für Ekrem İmamoğlu gefordert"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Leichte Erdbeben in der Südpfalz: Warum in Insheim der Boden wackelte"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung"
+  },
+  {
+   "c": "Welt",
    "t": "Besuch in Mar-a-Lago: Israels neuer Premier Eisenkot trifft Trump"
   },
   {
@@ -27,23 +39,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung"
-  },
-  {
-   "c": "Welt",
-   "t": "Energiekrise: Iran schließt Schulen und Behörden für einen Tag"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Weniger Geld vom Land - Städte im Norden von RLP empört"
-  },
-  {
-   "c": "Deutschland",
    "t": "Kosten für Pflegeheime deutlich gestiegen"
   },
   {
    "c": "Welt",
-   "t": "Stimmung in Russland: \"Vollständiger Sieg\" oder Verhandlungen?"
+   "t": "Energiekrise: Iran schließt Schulen und Behörden für einen Tag"
   },
   {
    "c": "Mainz & Region",
@@ -55,11 +55,11 @@
   },
   {
    "c": "Welt",
-   "t": "US-Kongress verbietet Wetten auf Todesfälle und Kriege"
+   "t": "Stimmung in Russland: \"Vollständiger Sieg\" oder Verhandlungen?"
   },
   {
    "c": "Mainz & Region",
-   "t": "Brennendes Wohnhaus in Birkenheide: Brand unter Kontrolle"
+   "t": "Hund musste nach Jagd bei Rockenhausen eingeschläfert werden"
   },
   {
    "c": "Deutschland",
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Schafe in Kinderbeuern verschwunden - Halterin bangt um ihre Herde"
+   "t": "Weniger Geld vom Land - Städte im Norden von RLP empört"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-22T11:03:55.765+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1222/TV-20261222-1102-0200.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1222/AU-20261222-1102-5800.mp3",
+  "date": "2026-12-22T13:47:27.314+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1222/TV-20261222-1340-0500.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1222/AU-20261222-1448-2400.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
