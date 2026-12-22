@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:52:23Z",
+ "updated": "2026-12-22T04:40:09Z",
  "items": [
   {
    "c": "Deutschland",
@@ -11,7 +11,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Lkw ausgebrannt - A63 nach Stunden wieder frei"
+   "t": "Auch an Weihnachten: Bestatter Niklas Leuschen ist für Familien da"
   },
   {
    "c": "Deutschland",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-22T01:54:56.072+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1222/TV-20261222-0139-1400.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1222/AU-20261222-0140-0100.mp3",
+  "date": "2026-12-22T04:47:21.875+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1222/TV-20261222-0444-3700.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1222/AU-20261222-0445-2400.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
