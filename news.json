@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:39:32Z",
+ "updated": "2026-12-22T10:37:46Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,11 +7,11 @@
   },
   {
    "c": "Welt",
-   "t": "Stimmung in Russland: \"Vollständiger Sieg\" oder Verhandlungen?"
+   "t": "Energiekrise: Iran schließt Schulen und Behörden für einen Tag"
   },
   {
    "c": "Mainz & Region",
-   "t": "Wie Menschen mit Beeinträchtigung in Kaiserslautern zehn Meter hohe Wände hochklettern"
+   "t": "Deutsche Umwelthilfe kritisiert niedrige Parkgebühren - auch in RLP"
   },
   {
    "c": "Deutschland",
@@ -19,7 +19,7 @@
   },
   {
    "c": "Welt",
-   "t": "US-Kongress verbietet Wetten auf Todesfälle und Kriege"
+   "t": "Stimmung in Russland: \"Vollständiger Sieg\" oder Verhandlungen?"
   },
   {
    "c": "Mainz & Region",
@@ -31,6 +31,18 @@
   },
   {
    "c": "Welt",
+   "t": "US-Kongress verbietet Wetten auf Todesfälle und Kriege"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Wie Menschen mit Beeinträchtigung in Kaiserslautern zehn Meter hohe Wände hochklettern"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Prüfung von AfD-Verbot: Dobrindt bremst Länderinitiative aus - und jetzt?"
+  },
+  {
+   "c": "Welt",
    "t": "Spanien: Rekord für Tourismus - Rund 100 Millionen Besucher in 2026"
   },
   {
@@ -39,7 +51,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Prüfung von AfD-Verbot: Dobrindt bremst Länderinitiative aus - und jetzt?"
+   "t": "SPD für Kompromisslösung bei AfD-Verbotsprüfung"
   },
   {
    "c": "Welt",
@@ -47,19 +59,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Knapp drei Milliarden Euro neue Schulden: Lebt Rheinland-Pfalz über seine Verhältnisse?"
-  },
-  {
-   "c": "Deutschland",
-   "t": "SPD für Kompromisslösung bei AfD-Verbotsprüfung"
-  },
-  {
-   "c": "Welt",
-   "t": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "AfD-Fraktion in RLP muss Abgeordneten Haupt wieder aufnehmen"
+   "t": "Mann aus Hillesheim wegen versuchten Totschlags angeklagt"
   },
   {
    "c": "Deutschland",
@@ -67,18 +67,18 @@
   },
   {
    "c": "Welt",
-   "t": "Nach Explosion: Russland bietet Serbien Katastrophenhilfe an"
+   "t": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?"
   },
   {
    "c": "Mainz & Region",
-   "t": "Mann aus Hillesheim wegen versuchten Totschlags angeklagt"
+   "t": "Crash an Kreuzung bei Windesheim - zwei Schwerverletzte"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-22T09:26:10.384+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1222/TV-20261222-0924-1000.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1222/AU-20261222-0925-1200.mp3",
+  "date": "2026-12-22T11:03:55.765+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1222/TV-20261222-1102-0200.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1222/AU-20261222-1102-5800.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
