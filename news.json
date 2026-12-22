@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-22T07:55:32Z",
+ "updated": "2026-12-22T08:44:27Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Mit Roboterhunden gegen den Stress für Kinder im Krankenhaus"
+  },
+  {
+   "c": "Welt",
+   "t": "Spanien: Rekord für Tourismus - Rund 100 Millionen Besucher in 2026"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "++ Lkw-Brand auf der A63 ++ Deutsche Umwelthilfe findet Parken zu billig ++ Schäferin bangt um Herde ++"
+  },
   {
    "c": "Deutschland",
    "t": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung"
@@ -11,7 +23,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "++ Lkw-Brand auf der A63 ++ Deutsche Umwelthilfe findet Parken zu billig ++ Schäferin bangt um Herde ++"
+   "t": "Wie Menschen mit Beeinträchtigung in Kaiserslautern zehn Meter hohe Wände hochklettern"
   },
   {
    "c": "Deutschland",
@@ -23,7 +35,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Wie Menschen mit Beeinträchtigung in Kaiserslautern zehn Meter hohe Wände hochklettern"
+   "t": "Auch an Weihnachten: Bestatter Niklas Leuschen ist für Familien da"
   },
   {
    "c": "Deutschland",
@@ -35,7 +47,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Auch an Weihnachten: Bestatter Niklas Leuschen ist für Familien da"
+   "t": "Knapp drei Milliarden Euro neue Schulden: Lebt Rheinland-Pfalz über seine Verhältnisse?"
   },
   {
    "c": "Deutschland",
@@ -47,7 +59,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Knapp drei Milliarden Euro neue Schulden: Lebt Rheinland-Pfalz über seine Verhältnisse?"
+   "t": "AfD-Fraktion in RLP muss Abgeordneten Haupt wieder aufnehmen"
   },
   {
    "c": "Deutschland",
@@ -55,30 +67,18 @@
   },
   {
    "c": "Welt",
-   "t": "UN-Sicherheitsrat nominiert Pollard als vorläufige Generalsekretärin"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "AfD-Fraktion in RLP muss Abgeordneten Haupt wieder aufnehmen"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden"
-  },
-  {
-   "c": "Welt",
    "t": "Nach der Explosion in einer Sprengstofffabrik ist Serbien in der Zwickmühle"
   },
   {
    "c": "Mainz & Region",
-   "t": "Für wen lohnt sich das neue Altersvorsorgedepot?"
+   "t": "Schafe in Kinderbeuern verschwunden - Halterin bangt um ihre Herde"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-22T04:47:21.875+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1222/TV-20261222-0444-3700.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1222/AU-20261222-0445-2400.mp3",
+  "date": "2026-12-22T09:26:10.384+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1222/TV-20261222-0924-1000.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1222/AU-20261222-0925-1200.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
