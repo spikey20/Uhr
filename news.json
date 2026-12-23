@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-23T09:40:11Z",
+ "updated": "2026-12-23T10:38:29Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "\"Barber Angels\" arbeiten kostenlos: Ein Haarschnitt für mehr Selbstvertrauen"
+  },
+  {
+   "c": "Welt",
+   "t": "Trump-Stiftung kauft Rotkreuz-Grundstück nahe dem Weißen Haus"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Weihnachtsgurke und Wichteltür: Diese neuen Bräuche erobern RLP"
+  },
   {
    "c": "Deutschland",
    "t": "Hilfsorganisationen sehen anhaltend hohe Spendenbereitschaft"
@@ -55,30 +67,18 @@
   },
   {
    "c": "Welt",
-   "t": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Krank an den Feiertagen - was tun?"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Absage an Prüfung von AfD-Verbotsverfahren: Kritik an Kanzler Merz"
-  },
-  {
-   "c": "Welt",
    "t": "Lotterie \"El Gordo\" versetzt spanische Stadt in Freudentaumel"
   },
   {
    "c": "Mainz & Region",
-   "t": "So feiern Gefangene in der Pfalz Weihnachten"
+   "t": "Krank an den Feiertagen - was tun?"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-23T09:56:27.151+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1223/TV-20261223-0935-4600.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1223/AU-20261223-0936-4200.mp3",
+  "date": "2026-12-23T11:06:43.373+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1223/TV-20261223-1058-1200.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1223/AU-20261223-1059-1200.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
