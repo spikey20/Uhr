@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T12:39:11Z",
+ "updated": "2026-12-23T13:49:07Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Zahl an Grippe- und Corona-Fällen nimmt deutlich zu"
+   "t": "Weihnachten: Wie eine sinnvolle Spende aussehen kann"
   },
   {
    "c": "Welt",
@@ -15,7 +15,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "\"Barber Angels\" arbeiten kostenlos: Ein Haarschnitt für mehr Selbstvertrauen"
+   "t": "Wetter an Weihnachten wird windig und grau"
   },
   {
    "c": "Welt",
@@ -23,11 +23,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Weihnachtsgurke und Wichteltür: Diese neuen Bräuche erobern RLP"
+   "t": "Lichterglanz und Glühweinduft: Das sind die schönsten Weihnachtsmärkte"
   },
   {
    "c": "Deutschland",
-   "t": "Hilfsorganisationen sehen anhaltend hohe Spendenbereitschaft"
+   "t": "Zahl an Grippe- und Corona-Fällen nimmt deutlich zu"
   },
   {
    "c": "Welt",
@@ -35,11 +35,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Christliche Gottesdienste an Weihnachten in RLP"
+   "t": "Weihnachtsgurke und Wichteltür: Diese neuen Bräuche erobern RLP"
   },
   {
    "c": "Deutschland",
-   "t": "Kosten für Pflege: Kommunen müssen weiter einspringen"
+   "t": "\"Barber Angels\" arbeiten kostenlos: Ein Haarschnitt für mehr Selbstvertrauen"
   },
   {
    "c": "Welt",
@@ -47,11 +47,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Schlendern, Staunen, Staub wischen - So kommen Sie \"aufgeräumt\" nach 2027"
+   "t": "Christliche Gottesdienste an Weihnachten in RLP"
   },
   {
    "c": "Deutschland",
-   "t": "Syrische Mutter mit Kind hängt am Flughafen München fest"
+   "t": "Hilfsorganisationen sehen anhaltend hohe Spendenbereitschaft"
   },
   {
    "c": "Welt",
@@ -63,7 +63,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Absage an Bund-Länder-Gruppe: Ist ein AfD-Verbotsantrag jetzt vom Tisch?"
+   "t": "Kosten für Pflege: Kommunen müssen weiter einspringen"
   },
   {
    "c": "Welt",
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Lichterglanz und Glühweinduft: Das sind die schönsten Weihnachtsmärkte"
+   "t": "Schlendern, Staunen, Staub wischen - So kommen Sie \"aufgeräumt\" nach 2027"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
   "date": "2026-12-23T11:06:43.373+01:00",
   "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1223/TV-20261223-1058-1200.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1223/AU-20261223-1059-1200.mp3",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1223/AU-20261223-1430-4500.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
