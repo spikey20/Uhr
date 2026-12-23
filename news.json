@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:44:08Z",
+ "updated": "2026-12-23T09:40:11Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,19 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "++ Einzelhandel: Weihnachtsgeschäft verhalten ++ Röntgenschätze entdeckt ++ Staus: Weihnachtsreisewelle rollt an ++"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Kosten für Pflege: Kommunen müssen weiter einspringen"
-  },
-  {
-   "c": "Welt",
-   "t": "USA: Wenn die Drohne das Weihnachtsgeschenk bringt"
+   "t": "Serbien: Studentische Liste nominiert Dejan Soskic als Regierungschef"
   },
   {
    "c": "Mainz & Region",
@@ -27,11 +15,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Syrische Mutter mit Kind hängt am Flughafen München fest"
+   "t": "Kosten für Pflege: Kommunen müssen weiter einspringen"
   },
   {
    "c": "Welt",
-   "t": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen"
+   "t": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen"
   },
   {
    "c": "Mainz & Region",
@@ -39,11 +27,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Absage an Bund-Länder-Gruppe: Ist ein AfD-Verbotsantrag jetzt vom Tisch?"
+   "t": "Syrische Mutter mit Kind hängt am Flughafen München fest"
   },
   {
    "c": "Welt",
-   "t": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja"
+   "t": "USA: Wenn die Drohne das Weihnachtsgeschenk bringt"
   },
   {
    "c": "Mainz & Region",
@@ -51,15 +39,27 @@
   },
   {
    "c": "Deutschland",
-   "t": "Wirtschaftsministerin Reiche: Mit Energie anecken"
+   "t": "Absage an Bund-Länder-Gruppe: Ist ein AfD-Verbotsantrag jetzt vom Tisch?"
   },
   {
    "c": "Welt",
-   "t": "US-Zentrale des Roten Kreuzes vor Verkauf an Trump-Stiftung?"
+   "t": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen"
   },
   {
    "c": "Mainz & Region",
    "t": "Weihnachtsgeschäft in RLP: Viele Händler rechnen mit weniger Umsatz"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Wirtschaftsministerin Reiche: Mit Energie anecken"
+  },
+  {
+   "c": "Welt",
+   "t": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Krank an den Feiertagen - was tun?"
   },
   {
    "c": "Deutschland",
@@ -71,13 +71,13 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Krank an den Feiertagen - was tun?"
+   "t": "So feiern Gefangene in der Pfalz Weihnachten"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-23T05:01:40.017+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1223/TV-20261223-0459-5900.webxl.h264.mp4",
+  "date": "2026-12-23T09:56:27.151+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1223/TV-20261223-0935-4600.webxl.h264.mp4",
   "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1223/AU-20261223-0936-4200.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
