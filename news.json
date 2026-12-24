@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:40:00Z",
+ "updated": "2026-12-24T04:41:59Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,7 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "USA kündigen weitere Pause im Handelsstreit mit China an"
+   "t": "Vereinte Nationen: Catherine Pollard als Interims-UN-Generalsekretärin bestätigt"
   },
   {
    "c": "Mainz & Region",
@@ -19,7 +19,7 @@
   },
   {
    "c": "Welt",
-   "t": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe"
+   "t": "USA kündigen weitere Pause im Handelsstreit mit China an"
   },
   {
    "c": "Mainz & Region",
@@ -31,6 +31,18 @@
   },
   {
    "c": "Welt",
+   "t": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Hier gibt es auch nach Weihnachten noch Glühwein"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Weihnachten: Wie eine sinnvolle Spende aussehen kann"
+  },
+  {
+   "c": "Welt",
    "t": "Starkregen und Überflutungen: Südamerika kämpft mit Auswirkungen von El Niño"
   },
   {
@@ -39,23 +51,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Weihnachten: Wie eine sinnvolle Spende aussehen kann"
-  },
-  {
-   "c": "Welt",
-   "t": "Präsidentschaftswahl in Frankreich vorverlegt"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Weihnachtsgeschäft in RLP: Viele Händler rechnen mit weniger Umsatz"
-  },
-  {
-   "c": "Deutschland",
    "t": "Wetter an Weihnachten wird windig und grau"
   },
   {
    "c": "Welt",
-   "t": "Weihnachten in Nazareth - Zwischen Flucht und Hoffnung"
+   "t": "Präsidentschaftswahl in Frankreich vorverlegt"
   },
   {
    "c": "Mainz & Region",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-24T01:53:17.634+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1224/TV-20261224-0151-1100.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1224/AU-20261224-0151-5800.mp3",
+  "date": "2026-12-24T05:04:02.754+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1224/TV-20261224-0459-4500.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1224/AU-20261224-0500-3600.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
