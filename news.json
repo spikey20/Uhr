@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T08:46:50Z",
+ "updated": "2026-12-24T09:40:35Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "\"Gegenmittel zu Hass und Wut\" - Steinmeier ermutigt zur Dankbarkeit"
+   "t": "Gemeinsames Festmahl gegen die Einsamkeit im Alter"
   },
   {
    "c": "Welt",
@@ -15,7 +15,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Weniger Kontrollen an deutschen Grenzen ab 1. Januar"
+   "t": "Mehr Angriffe auf Mitarbeiter der Deutschen Bahn"
   },
   {
    "c": "Welt",
@@ -27,7 +27,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Advent und Weihnachten erleben viele als Zeit großer Einsamkeit"
+   "t": "\"Gegenmittel zu Hass und Wut\" - Steinmeier ermutigt zur Dankbarkeit"
   },
   {
    "c": "Welt",
@@ -39,7 +39,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Weihnachten: Wie eine sinnvolle Spende aussehen kann"
+   "t": "Weniger Kontrollen an deutschen Grenzen ab 1. Januar"
   },
   {
    "c": "Welt",
@@ -51,7 +51,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Wetter an Weihnachten wird windig und grau"
+   "t": "Advent und Weihnachten erleben viele als Zeit großer Einsamkeit"
   },
   {
    "c": "Welt",
@@ -63,7 +63,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Zahl an Grippe- und Corona-Fällen nimmt deutlich zu"
+   "t": "Weihnachten: Wie eine sinnvolle Spende aussehen kann"
   },
   {
    "c": "Welt",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-24T05:04:02.754+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1224/TV-20261224-0459-4500.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1224/AU-20261224-0500-3600.mp3",
+  "date": "2026-12-24T10:07:03.329+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1224/TV-20261224-1003-2600.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1224/AU-20261224-1004-1600.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
