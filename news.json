@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:38:52Z",
+ "updated": "2026-12-25T19:35:38Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,7 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "Finnischer Grenzschutz: Abgeschossener Marschflugkörper stammt aus Russland"
+   "t": "EU: Sorgenvoller Blick auf viele Wahlen"
   },
   {
    "c": "Mainz & Region",
@@ -19,7 +19,7 @@
   },
   {
    "c": "Welt",
-   "t": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden"
+   "t": "Charles' Weihnachtsansprache: Das Verbindende nicht aus den Augen verlieren"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen"
+   "t": "Finnischer Grenzschutz: Abgeschossener Marschflugkörper stammt aus Russland"
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Ukraine meldet Tote und Verletzte trotz Waffenruhe"
+   "t": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden"
   },
   {
    "c": "Mainz & Region",
@@ -55,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "Weihnachtspredigt vom Papst: Ein eindringlicher Appell für Menschenwürde"
+   "t": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen"
   },
   {
    "c": "Mainz & Region",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-25T16:46:19.402+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1225/TV-20261225-1643-0500.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1225/AU-20261225-1644-0000.mp3",
+  "date": "2026-12-25T20:24:46.688+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1225/TV-20261225-1947-0800.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1225/AU-20261225-1947-5900.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
