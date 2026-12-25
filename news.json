@@ -1,13 +1,25 @@
 {
- "updated": "2026-12-25T16:03:36Z",
+ "updated": "2026-12-25T17:05:05Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Kirchen rufen zu mehr Mitgefühl auf"
+  },
+  {
+   "c": "Welt",
+   "t": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Warum ein ADAC-Pannenhelfer freiwillig an Weihnachten arbeitet"
+  },
   {
    "c": "Deutschland",
    "t": "Steinmeiers Weihnachtsansprache: \"Unsere Demokratie ist stärker, als manche glauben\""
   },
   {
    "c": "Welt",
-   "t": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden"
+   "t": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen"
   },
   {
    "c": "Mainz & Region",
@@ -19,18 +31,6 @@
   },
   {
    "c": "Welt",
-   "t": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Warum ein ADAC-Pannenhelfer freiwillig an Weihnachten arbeitet"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Richterbund kritisiert Personalie von AfD-Justizminister in Sachsen-Anhalt"
-  },
-  {
-   "c": "Welt",
    "t": "Ukraine meldet Tote und Verletzte trotz Waffenruhe"
   },
   {
@@ -39,11 +39,23 @@
   },
   {
    "c": "Deutschland",
-   "t": "Gemeinsames Festmahl gegen die Einsamkeit im Alter"
+   "t": "Richterbund kritisiert Personalie von AfD-Justizminister in Sachsen-Anhalt"
   },
   {
    "c": "Welt",
    "t": "Weihnachtspredigt vom Papst: Ein eindringlicher Appell für Menschenwürde"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Hier gibt es auch nach Weihnachten noch Glühwein"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Gemeinsames Festmahl gegen die Einsamkeit im Alter"
+  },
+  {
+   "c": "Welt",
+   "t": "Astronauten im Außeneinsatz zur Reparatur der ISS"
   },
   {
    "c": "Mainz & Region",
@@ -55,23 +67,11 @@
   },
   {
    "c": "Welt",
-   "t": "Astronauten im Außeneinsatz zur Reparatur der ISS"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Kirchenvertreter werben für mehr Mitgefühl und menschliche Wärme"
-  },
-  {
-   "c": "Deutschland",
-   "t": "\"Gegenmittel zu Hass und Wut\" - Steinmeier ermutigt zur Dankbarkeit"
-  },
-  {
-   "c": "Welt",
    "t": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden"
   },
   {
    "c": "Mainz & Region",
-   "t": "Christliche Gottesdienste an Weihnachten in RLP"
+   "t": "Kirchenvertreter werben für mehr Mitgefühl und menschliche Wärme"
   }
  ],
  "ts100": {
