@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:51:14Z",
+ "updated": "2026-12-25T04:43:41Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,15 +7,27 @@
   },
   {
    "c": "Welt",
-   "t": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf"
+   "t": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt"
   },
   {
    "c": "Mainz & Region",
-   "t": "Hier gibt es auch nach Weihnachten noch Glühwein"
+   "t": "Der Aufsteiger und der Achterbahnfahrer - Das politische Jahr 2026 in RLP"
   },
   {
    "c": "Deutschland",
    "t": "Gemeinsames Festmahl gegen die Einsamkeit im Alter"
+  },
+  {
+   "c": "Welt",
+   "t": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Warum ein ADAC-Pannenhelfer freiwillig an Weihnachten arbeitet"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Mehr Angriffe auf Mitarbeiter der Deutschen Bahn"
   },
   {
    "c": "Welt",
@@ -27,7 +39,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Mehr Angriffe auf Mitarbeiter der Deutschen Bahn"
+   "t": "\"Gegenmittel zu Hass und Wut\" - Steinmeier ermutigt zur Dankbarkeit"
   },
   {
    "c": "Welt",
@@ -39,7 +51,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "\"Gegenmittel zu Hass und Wut\" - Steinmeier ermutigt zur Dankbarkeit"
+   "t": "Weniger Kontrollen an deutschen Grenzen ab 1. Januar"
   },
   {
    "c": "Welt",
@@ -51,18 +63,6 @@
   },
   {
    "c": "Deutschland",
-   "t": "Weniger Kontrollen an deutschen Grenzen ab 1. Januar"
-  },
-  {
-   "c": "Welt",
-   "t": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Wie der Zoo Kaiserslautern Weihnachten feiert"
-  },
-  {
-   "c": "Deutschland",
    "t": "Advent und Weihnachten erleben viele als Zeit großer Einsamkeit"
   },
   {
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Vier Männer retten 67-Jährigen aus der Nahe"
+   "t": "Wie der Zoo Kaiserslautern Weihnachten feiert"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-25T02:19:12.898+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1225/TV-20261225-0212-2500.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1225/AU-20261225-0213-1800.mp3",
+  "date": "2026-12-25T05:12:04.029+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1225/TV-20261225-0510-4400.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1225/AU-20261225-0511-3500.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
