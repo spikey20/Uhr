@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-26T11:57:08Z",
+ "updated": "2026-12-26T12:34:15Z",
  "items": [
   {
    "c": "Deutschland",
    "t": "Künstliche Intelligenz: Wildberger warnt vor Abhängigkeit von USA und China"
+  },
+  {
+   "c": "Welt",
+   "t": "DR Kongo: Zahl der Ebola-Toten steigt auf mehr als 7.000"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "E-Scooter-Unfälle: Drei Tote und Hunderte Verletzte"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Kirchen rufen zu mehr Mitgefühl auf"
   },
   {
    "c": "Welt",
@@ -15,23 +27,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Kirchen rufen zu mehr Mitgefühl auf"
-  },
-  {
-   "c": "Welt",
-   "t": "Mindestens 17 Tote durch Erdrutsche nach Starkregen in Ecuador"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "E-Scooter-Unfälle: Drei Tote und Hunderte Verletzte"
-  },
-  {
-   "c": "Deutschland",
    "t": "Steinmeiers Weihnachtsansprache: \"Unsere Demokratie ist stärker, als manche glauben\""
   },
   {
    "c": "Welt",
-   "t": "Viele Tote bei Gefechten mit Boko Haram im Tschad"
+   "t": "Mindestens 17 Tote durch Erdrutsche nach Starkregen in Ecuador"
   },
   {
    "c": "Mainz & Region",
@@ -43,11 +43,11 @@
   },
   {
    "c": "Welt",
-   "t": "Fracking-Boom wird zum Risiko für Argentiniens Umwelt"
+   "t": "Viele Tote bei Gefechten mit Boko Haram im Tschad"
   },
   {
    "c": "Mainz & Region",
-   "t": "Vier Männer werden an Heiligabend zu Lebensrettern"
+   "t": "Wandern an Weihnachten: Diese Hütten in der Pfalz haben geöffnet"
   },
   {
    "c": "Deutschland",
@@ -55,11 +55,11 @@
   },
   {
    "c": "Welt",
-   "t": "Chile schließt Kupfermine wegen Umweltzerstörung"
+   "t": "Fracking-Boom wird zum Risiko für Argentiniens Umwelt"
   },
   {
    "c": "Mainz & Region",
-   "t": "Wandern an Weihnachten: Diese Hütten in der Pfalz haben geöffnet"
+   "t": "Hier gibt es auch nach Weihnachten noch Glühwein"
   },
   {
    "c": "Deutschland",
@@ -71,7 +71,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Hier gibt es auch nach Weihnachten noch Glühwein"
+   "t": "Kirchenvertreter werben für mehr Mitgefühl und menschliche Wärme"
   }
  ],
  "ts100": {
