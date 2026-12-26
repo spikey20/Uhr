@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:14:46Z",
+ "updated": "2026-12-26T09:05:07Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,7 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "Fracking-Boom wird zum Risiko für Argentiniens Umwelt"
+   "t": "Mindestens 17 Tote durch Erdrutsche nach Starkregen in Ecuador"
   },
   {
    "c": "Mainz & Region",
@@ -19,7 +19,7 @@
   },
   {
    "c": "Welt",
-   "t": "Chile schließt Kupfermine wegen Umweltzerstörung"
+   "t": "Viele Tote bei Gefechten mit Boko Haram im Tschad"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "Finnland meldet Luftraumverletzung durch Russland"
+   "t": "Fracking-Boom wird zum Risiko für Argentiniens Umwelt"
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Nach Ende der Waffenruhe: Ukraine meldet neue Angriffe auf Kiew"
+   "t": "Chile schließt Kupfermine wegen Umweltzerstörung"
   },
   {
    "c": "Mainz & Region",
@@ -55,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte"
+   "t": "Finnland meldet Luftraumverletzung durch Russland"
   },
   {
    "c": "Mainz & Region",
@@ -67,7 +67,7 @@
   },
   {
    "c": "Welt",
-   "t": "EU: Sorgenvoller Blick auf viele Wahlen"
+   "t": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte"
   },
   {
    "c": "Mainz & Region",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-26T05:02:49.288+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1226/TV-20261226-0452-5000.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1226/AU-20261226-0453-3800.mp3",
+  "date": "2026-12-26T09:45:16.692+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1226/TV-20261226-0943-4400.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1226/AU-20261226-0944-3100.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
