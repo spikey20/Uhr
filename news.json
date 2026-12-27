@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:59:11Z",
+ "updated": "2026-12-27T16:30:31Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,7 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "Felix Dserschinski: Die Rückkehr eines Symbols des \"Roten Terrors\""
+   "t": "Astronauten beginnen weiteren Außeneinsatz an der ISS"
   },
   {
    "c": "Mainz & Region",
@@ -19,7 +19,7 @@
   },
   {
    "c": "Welt",
-   "t": "Mindestens vier Tote bei russischen Angriffen in der Ukraine"
+   "t": "Kamerun: Mehr als 20 Tote bei Konzert in Kamerun"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba"
+   "t": "Felix Dserschinski: Die Rückkehr eines Symbols des \"Roten Terrors\""
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten"
+   "t": "Mindestens vier Tote bei russischen Angriffen in der Ukraine"
   },
   {
    "c": "Mainz & Region",
@@ -55,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "El Niño sorgt in Südamerika für Hitzewellen und Überschwemmungen"
+   "t": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba"
   },
   {
    "c": "Mainz & Region",
@@ -67,7 +67,7 @@
   },
   {
    "c": "Welt",
-   "t": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte"
+   "t": "Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten"
   },
   {
    "c": "Mainz & Region",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-27T09:54:03.010+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1227/TV-20261227-0950-0000.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1227/AU-20261227-0951-0300.mp3",
+  "date": "2026-12-27T17:18:41.807+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1227/TV-20261227-1711-2300.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1227/AU-20261227-1712-0700.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
