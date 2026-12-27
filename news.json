@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:27:41Z",
+ "updated": "2026-12-27T19:57:41Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,7 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "Sicherheitsrat Israels berät: Eisenkot und Herzog verurteilen Gewalt"
+   "t": "FAQ: Kommt es zu einer Eskalation zwischen den USA und Kuba?"
   },
   {
    "c": "Mainz & Region",
@@ -19,11 +19,11 @@
   },
   {
    "c": "Welt",
-   "t": "Astronauten beginnen weiteren Außeneinsatz an der ISS"
+   "t": "Sicherheitsrat Israels berät: Eisenkot und Herzog verurteilen Gewalt"
   },
   {
    "c": "Mainz & Region",
-   "t": "Wohnhausbrände in Sien und Haßloch"
+   "t": "Schwerverletzter bei Verkehrsunfall auf der A61 zwischen Sinzig und Niederzissen"
   },
   {
    "c": "Deutschland",
@@ -31,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "Kamerun: Mehr als 20 Tote bei Konzert in Kamerun"
+   "t": "Astronauten beginnen weiteren Außeneinsatz an der ISS"
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Felix Dserschinski: Die Rückkehr eines Symbols des \"Roten Terrors\""
+   "t": "Kamerun: Mehr als 20 Tote bei Konzert in Kamerun"
   },
   {
    "c": "Mainz & Region",
@@ -55,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "Mindestens vier Tote bei russischen Angriffen in der Ukraine"
+   "t": "Felix Dserschinski: Die Rückkehr eines Symbols des \"Roten Terrors\""
   },
   {
    "c": "Mainz & Region",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-27T17:18:41.807+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1227/TV-20261227-1711-2300.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1227/AU-20261227-1712-0700.mp3",
+  "date": "2026-12-27T20:29:03.422+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1227/TV-20261227-2026-2400.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1227/AU-20261227-2027-1100.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
