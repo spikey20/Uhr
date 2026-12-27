@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-27T08:33:03Z",
+ "updated": "2026-12-27T09:27:09Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Krankenkassen halten Garantie für Facharzttermine für unzureichend"
+  },
+  {
+   "c": "Welt",
+   "t": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Das wird 2027 wichtig in Rheinland-Pfalz und Baden-Württemberg"
+  },
   {
    "c": "Deutschland",
    "t": "Bessere Versorgung bei Endometriose: Saarland möchte Modellregion werden"
@@ -11,7 +23,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Das wird 2027 wichtig in Rheinland-Pfalz und Baden-Württemberg"
+   "t": "Wohnhaus und Scheune in Sien abgebrannt"
   },
   {
    "c": "Deutschland",
@@ -23,7 +35,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Wohnhaus und Scheune in Sien abgebrannt"
+   "t": "Hier gibt es auch nach Weihnachten noch Glühwein"
   },
   {
    "c": "Deutschland",
@@ -35,7 +47,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Hier gibt es auch nach Weihnachten noch Glühwein"
+   "t": "E-Scooter-Unfälle: Drei Tote und Hunderte Verletzte"
   },
   {
    "c": "Deutschland",
@@ -47,23 +59,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "E-Scooter-Unfälle: Drei Tote und Hunderte Verletzte"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Kirchen rufen zu mehr Mitgefühl auf"
-  },
-  {
-   "c": "Welt",
-   "t": "Erneut Proteste gegen Regierung in Israel"
-  },
-  {
-   "c": "Mainz & Region",
    "t": "300 Vermisste in RLP: Hinter jedem Fall steckt ein Schicksal"
   },
   {
    "c": "Deutschland",
-   "t": "Steinmeiers Weihnachtsansprache: \"Unsere Demokratie ist stärker, als manche glauben\""
+   "t": "Kirchen rufen zu mehr Mitgefühl auf"
   },
   {
    "c": "Welt",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-27T04:48:24.713+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1227/TV-20261227-0446-3900.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1227/AU-20261227-0447-3100.mp3",
+  "date": "2026-12-27T09:54:03.010+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1227/TV-20261227-0950-0000.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1227/AU-20261227-0951-0300.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
