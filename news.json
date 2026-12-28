@@ -1,17 +1,29 @@
 {
- "updated": "2026-12-28T10:43:58Z",
+ "updated": "2026-12-28T21:18:35Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Was ist beim Böllern erlaubt - und was nicht?"
+  },
+  {
+   "c": "Welt",
+   "t": "FAQ: Wieso Trump gerade jetzt Kuba angreift"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Weihnachtszirkus in Worms: Hochseil-Artistin schwer verletzt"
+  },
   {
    "c": "Deutschland",
    "t": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme"
   },
   {
    "c": "Welt",
-   "t": "Fragen und Antworten zur Lage in Kuba"
+   "t": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\""
   },
   {
    "c": "Mainz & Region",
-   "t": "Frau stirbt bei Wohnungsbrand in Landau"
+   "t": "Wie Besitzer ihre Hunde vor tödlichem Virus schützen"
   },
   {
    "c": "Deutschland",
@@ -19,11 +31,11 @@
   },
   {
    "c": "Welt",
-   "t": "Viele Tote bei Angriff auf Kirche in Mosambik"
+   "t": "Kommission soll sich mit Krawallen in Israel befassen"
   },
   {
    "c": "Mainz & Region",
-   "t": "Wie sich ein Paar nach dem Verlust seines Babys zurück ins Leben kämpft"
+   "t": "Sechs Wolfsrudel und ein Rüde sind in Rheinland-Pfalz unterwegs"
   },
   {
    "c": "Deutschland",
@@ -31,11 +43,11 @@
   },
   {
    "c": "Welt",
-   "t": "US-Militär hat Ziele in Kuba angegriffen - Militärische Anlagen getroffen"
+   "t": "Trump nennt Angriff auf Kuba \"vollen Erfolg\""
   },
   {
    "c": "Mainz & Region",
-   "t": "Darauf freut sich Rheinland-Pfalz 2027"
+   "t": "Neustart bei BioNTech ohne Star-Forscher"
   },
   {
    "c": "Deutschland",
@@ -43,11 +55,11 @@
   },
   {
    "c": "Welt",
-   "t": "Sheikh Hasina: Bangladesch verweigert Ex-Premier die Einreise"
+   "t": "Slowakischer Regierungschef Fico trifft Putin in Moskau"
   },
   {
    "c": "Mainz & Region",
-   "t": "Das wird 2027 wichtig in Rheinland-Pfalz und Baden-Württemberg"
+   "t": "Zu alt fürs Steuer? - FAQ zu Fahrfehlern, Führerscheinentzug und Prävention"
   },
   {
    "c": "Deutschland",
@@ -55,30 +67,18 @@
   },
   {
    "c": "Welt",
-   "t": "US-Chipexporte: Trump unterschreibt nicht - will aber kein Veto"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Hier gibt es auch nach Weihnachten noch Glühwein"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Krankenkassen halten Garantie für Facharzttermine für unzureichend"
-  },
-  {
-   "c": "Welt",
    "t": "Kandidat der Studentenliste Saicic gewinnt Präsidentenwahl in Serbien"
   },
   {
    "c": "Mainz & Region",
-   "t": "Strohballen bei Simmertal in Flammen - war es Brandstiftung?"
+   "t": "Nickerchen bei Maria und Josef: Jugendliche schlafen in Krippe am Mainzer Dom"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-28T09:52:22.159+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1228/TV-20261228-0950-2200.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1228/AU-20261228-0951-1500.mp3",
+  "date": "2026-12-28T20:45:52.338+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1228/TV-20261228-2037-5300.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1228/AU-20261228-2038-3900.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
