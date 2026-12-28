@@ -1,13 +1,49 @@
 {
- "updated": "2026-12-28T02:43:09Z",
+ "updated": "2026-12-28T10:43:58Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme"
+  },
+  {
+   "c": "Welt",
+   "t": "Fragen und Antworten zur Lage in Kuba"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Frau stirbt bei Wohnungsbrand in Landau"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Krankenhausreform aus Sicht der Kassen wirkungslos"
+  },
+  {
+   "c": "Welt",
+   "t": "Viele Tote bei Angriff auf Kirche in Mosambik"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Wie sich ein Paar nach dem Verlust seines Babys zurück ins Leben kämpft"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Schutzstatus für Syrer: Verunsicherung in der syrischen Community"
+  },
+  {
+   "c": "Welt",
+   "t": "US-Militär hat Ziele in Kuba angegriffen - Militärische Anlagen getroffen"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Darauf freut sich Rheinland-Pfalz 2027"
+  },
   {
    "c": "Deutschland",
    "t": "Noch schnell tanken vor dem Jahreswechsel?"
   },
   {
    "c": "Welt",
-   "t": "Kandidat der Studentenliste Saičić gewinnt Präsidentenwahl in Serbien"
+   "t": "Sheikh Hasina: Bangladesch verweigert Ex-Premier die Einreise"
   },
   {
    "c": "Mainz & Region",
@@ -19,31 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Schwerverletzter bei Verkehrsunfall auf der A61 zwischen Sinzig und Niederzissen"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Krankenkassen halten Garantie für Facharzttermine für unzureichend"
-  },
-  {
-   "c": "Welt",
-   "t": "FAQ: Kommt es zu einer Eskalation zwischen den USA und Kuba?"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Wohnhausbrände in Sien und Haßloch"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Bessere Versorgung bei Endometriose: Saarland möchte Modellregion werden"
-  },
-  {
-   "c": "Welt",
-   "t": "Sicherheitsrat Israels berät: Eisenkot und Herzog verurteilen Gewalt"
+   "t": "US-Chipexporte: Trump unterschreibt nicht - will aber kein Veto"
   },
   {
    "c": "Mainz & Region",
@@ -51,34 +63,22 @@
   },
   {
    "c": "Deutschland",
-   "t": "Diese Änderungen kommen 2027 auf Versicherte zu"
+   "t": "Krankenkassen halten Garantie für Facharzttermine für unzureichend"
   },
   {
    "c": "Welt",
-   "t": "Astronauten beginnen weiteren Außeneinsatz an der ISS"
+   "t": "Kandidat der Studentenliste Saicic gewinnt Präsidentenwahl in Serbien"
   },
   {
    "c": "Mainz & Region",
-   "t": "E-Scooter-Unfälle: Drei Tote und Hunderte Verletzte"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Nach wochenlangem Kampf: Syrerin mit Tochter muss nach Damaskus zurück"
-  },
-  {
-   "c": "Welt",
-   "t": "Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "300 Vermisste in RLP: Hinter jedem Fall steckt ein Schicksal"
+   "t": "Strohballen bei Simmertal in Flammen - war es Brandstiftung?"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-27T20:29:03.422+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1227/TV-20261227-2026-2400.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1227/AU-20261227-2027-1100.mp3",
+  "date": "2026-12-28T09:52:22.159+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1228/TV-20261228-0950-2200.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1228/AU-20261228-0951-1500.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
