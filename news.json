@@ -1,13 +1,25 @@
 {
- "updated": "2026-12-29T11:55:46Z",
+ "updated": "2026-12-29T19:33:31Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Wie Weidel und Höcke sich annäherten"
+  },
+  {
+   "c": "Welt",
+   "t": "Spaniens König beauftragt Chef der konservativen Volkspartei mit Regierungsbildung"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Feuerwehrmänner aus Trier suchen nach Verschütteten"
+  },
   {
    "c": "Deutschland",
    "t": "Zwischen Rekordzahlen und Reformen: Wie steht es um den Schutz von Frauen?"
   },
   {
    "c": "Welt",
-   "t": "In welchen Ländern privates Böllern an Silvester verboten ist"
+   "t": "Auch London distanziert sich von US-Angriffen auf Kuba"
   },
   {
    "c": "Mainz & Region",
@@ -19,7 +31,7 @@
   },
   {
    "c": "Welt",
-   "t": "Erhebliche Zweifel an Bedrohung der USA durch Kuba"
+   "t": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Jedes zwölfte Kind benötigt laut UNICEF humanitäre Hilfe"
+   "t": "In welchen Ländern privates Böllern an Silvester verboten ist"
   },
   {
    "c": "Mainz & Region",
@@ -43,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "Kein leichtes Jahr für die britische Königsfamilie"
+   "t": "Erhebliche Zweifel an Bedrohung der USA durch Kuba"
   },
   {
    "c": "Mainz & Region",
@@ -55,30 +67,18 @@
   },
   {
    "c": "Welt",
-   "t": "Kubas Präsident schließt nach US-Angriffen Gespräche unter Zwang aus"
+   "t": "Kein leichtes Jahr für die britische Königsfamilie"
   },
   {
    "c": "Mainz & Region",
    "t": "Falsche Diagnosen und Ratschläge: Wenn KI mehr Arbeit verursacht"
-  },
-  {
-   "c": "Deutschland",
-   "t": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen"
-  },
-  {
-   "c": "Welt",
-   "t": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\""
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Einbrecher in Mainz auf frischer Tat gefasst - Komplize auf der Flucht"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-29T10:52:41.090+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1229/TV-20261229-1044-3200.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1229/AU-20261229-1045-2700.mp3",
+  "date": "2026-12-29T19:50:28.439+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1229/TV-20261229-1921-2100.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1229/AU-20261229-1922-0500.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
