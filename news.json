@@ -1,9 +1,33 @@
 {
- "updated": "2026-12-29T03:51:18Z",
+ "updated": "2026-12-29T11:55:46Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Was ist beim Böllern erlaubt - und was nicht?"
+   "t": "Zwischen Rekordzahlen und Reformen: Wie steht es um den Schutz von Frauen?"
+  },
+  {
+   "c": "Welt",
+   "t": "In welchen Ländern privates Böllern an Silvester verboten ist"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Wo an Silvester geböllert werden darf und wo es verboten ist"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Vornamen-Ranking 2026: Noah und Sophia bleiben an der Spitze"
+  },
+  {
+   "c": "Welt",
+   "t": "Erhebliche Zweifel an Bedrohung der USA durch Kuba"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Feuerwerk: Fachleute warnen vor Folgen für Tier und Mensch"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Arbeitsminister Schweitzer hält an abschlagsfreier Frührente fest"
   },
   {
    "c": "Welt",
@@ -11,11 +35,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Wie Besitzer ihre Hunde vor tödlichem Virus schützen"
+   "t": "\"Wegen jeder Kleinigkeit\": So stressig wird Silvester für Bad Kreuznachs Feuerwehr"
   },
   {
    "c": "Deutschland",
-   "t": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme"
+   "t": "Wahl des Bundespräsidenten: BSW schickt Ex-General Kujat ins Rennen"
   },
   {
    "c": "Welt",
@@ -23,11 +47,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Weihnachtszirkus in Worms: Hochseil-Artistin schwer verletzt"
+   "t": "Tierfutter, Dünger, Funkenfeuer: Das wird aus Weihnachtsbäumen"
   },
   {
    "c": "Deutschland",
-   "t": "Krankenhausreform aus Sicht der Kassen wirkungslos"
+   "t": "Verkauf von Feuerwerk für Silvester in Deutschland gestartet"
   },
   {
    "c": "Welt",
@@ -35,23 +59,11 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Sechs Wolfsrudel und ein Rüde sind in Rheinland-Pfalz unterwegs"
+   "t": "Falsche Diagnosen und Ratschläge: Wenn KI mehr Arbeit verursacht"
   },
   {
    "c": "Deutschland",
-   "t": "Schutzstatus für Syrer: Verunsicherung in der syrischen Community"
-  },
-  {
-   "c": "Welt",
-   "t": "FAQ: Wieso Trump gerade jetzt Kuba angreift"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Zu alt fürs Steuer? - FAQ zu Fahrfehlern, Führerscheinentzug und Prävention"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Noch schnell tanken vor dem Jahreswechsel?"
+   "t": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen"
   },
   {
    "c": "Welt",
@@ -59,26 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Neustart bei BioNTech ohne Star-Forscher"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Silvester: Ärztepräsident dringt auf Böllerverbote auf Landesebene"
-  },
-  {
-   "c": "Welt",
-   "t": "Kandidat der Studentenliste Saicic gewinnt Präsidentenwahl in Serbien"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Frau stirbt bei Wohnungsbrand in Landau"
+   "t": "Einbrecher in Mainz auf frischer Tat gefasst - Komplize auf der Flucht"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-29T03:03:17.682+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1229/TV-20261229-0300-4500.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1229/AU-20261229-0443-2800.mp3",
+  "date": "2026-12-29T10:52:41.090+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1229/TV-20261229-1044-3200.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1229/AU-20261229-1045-2700.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
