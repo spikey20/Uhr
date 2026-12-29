@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:18:35Z",
+ "updated": "2026-12-29T03:51:18Z",
  "items": [
   {
    "c": "Deutschland",
@@ -7,19 +7,7 @@
   },
   {
    "c": "Welt",
-   "t": "FAQ: Wieso Trump gerade jetzt Kuba angreift"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Weihnachtszirkus in Worms: Hochseil-Artistin schwer verletzt"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme"
-  },
-  {
-   "c": "Welt",
-   "t": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\""
+   "t": "Jedes zwölfte Kind benötigt laut UNICEF humanitäre Hilfe"
   },
   {
    "c": "Mainz & Region",
@@ -27,11 +15,23 @@
   },
   {
    "c": "Deutschland",
+   "t": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme"
+  },
+  {
+   "c": "Welt",
+   "t": "Kein leichtes Jahr für die britische Königsfamilie"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Weihnachtszirkus in Worms: Hochseil-Artistin schwer verletzt"
+  },
+  {
+   "c": "Deutschland",
    "t": "Krankenhausreform aus Sicht der Kassen wirkungslos"
   },
   {
    "c": "Welt",
-   "t": "Kommission soll sich mit Krawallen in Israel befassen"
+   "t": "Kubas Präsident schließt nach US-Angriffen Gespräche unter Zwang aus"
   },
   {
    "c": "Mainz & Region",
@@ -43,11 +43,11 @@
   },
   {
    "c": "Welt",
-   "t": "Trump nennt Angriff auf Kuba \"vollen Erfolg\""
+   "t": "FAQ: Wieso Trump gerade jetzt Kuba angreift"
   },
   {
    "c": "Mainz & Region",
-   "t": "Neustart bei BioNTech ohne Star-Forscher"
+   "t": "Zu alt fürs Steuer? - FAQ zu Fahrfehlern, Führerscheinentzug und Prävention"
   },
   {
    "c": "Deutschland",
@@ -55,11 +55,11 @@
   },
   {
    "c": "Welt",
-   "t": "Slowakischer Regierungschef Fico trifft Putin in Moskau"
+   "t": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\""
   },
   {
    "c": "Mainz & Region",
-   "t": "Zu alt fürs Steuer? - FAQ zu Fahrfehlern, Führerscheinentzug und Prävention"
+   "t": "Neustart bei BioNTech ohne Star-Forscher"
   },
   {
    "c": "Deutschland",
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Nickerchen bei Maria und Josef: Jugendliche schlafen in Krippe am Mainzer Dom"
+   "t": "Frau stirbt bei Wohnungsbrand in Landau"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-28T20:45:52.338+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1228/TV-20261228-2037-5300.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1228/AU-20261228-2038-3900.mp3",
+  "date": "2026-12-29T03:03:17.682+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1229/TV-20261229-0300-4500.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1229/AU-20261229-0443-2800.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
