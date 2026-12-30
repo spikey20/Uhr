@@ -1,17 +1,41 @@
 {
- "updated": "2026-12-30T01:05:59Z",
+ "updated": "2026-12-30T08:12:31Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Debatte über Facharzttermine: Krankenkassen gegen \"Strafgebühren\""
+  },
+  {
+   "c": "Welt",
+   "t": "Nach US-Militärschlag in Kuba: Machtwechsel - aber \"keine Vorherrschaft\"?"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "++ Hauseinsturz Leverkusen: Achter Toter gefunden ++ Vorschau auf Neujahrsansprache von RLP-MP Schnieder ++ Motorrad-Brand nach Feuerwerk ++"
+  },
+  {
+   "c": "Deutschland",
+   "t": "So könnte ein Silvester ohne Böller aussehen"
+  },
+  {
+   "c": "Welt",
+   "t": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Schnieder ruft zum Jahreswechsel zu Optimismus auf"
+  },
   {
    "c": "Deutschland",
    "t": "Wie Weidel und Höcke sich annäherten"
   },
   {
    "c": "Welt",
-   "t": "US-Außenminister Rubios Rolle bei Trumps Kuba-Projekt"
+   "t": "UN-Sicherheitsrat zu Kuba: Mahnungen, Kritik und Rechtfertigungen"
   },
   {
    "c": "Mainz & Region",
-   "t": "Feuerwehrmänner aus Trier suchen nach Verschütteten"
+   "t": "Das waren eure Nachrichten-Highlights 2026 in Rheinland-Pfalz"
   },
   {
    "c": "Deutschland",
@@ -19,7 +43,7 @@
   },
   {
    "c": "Welt",
-   "t": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe"
+   "t": "Warum Rubio in der Kuba-Krise viel zu verlieren hat"
   },
   {
    "c": "Mainz & Region",
@@ -31,7 +55,7 @@
   },
   {
    "c": "Welt",
-   "t": "Angriff auf Kuba bringt USA im UN-Sicherheitsrat scharfe Kritik ein"
+   "t": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe"
   },
   {
    "c": "Mainz & Region",
@@ -48,37 +72,13 @@
   {
    "c": "Mainz & Region",
    "t": "Tempo 80 statt Tempo 30: Unbekannte malen Verkehrsschilder um"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Wahl des Bundespräsidenten: BSW schickt Ex-General Kujat ins Rennen"
-  },
-  {
-   "c": "Welt",
-   "t": "Auch London distanziert sich von US-Angriffen auf Kuba"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Falsche Diagnosen und Ratschläge: Wenn KI mehr Arbeit verursacht"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Verkauf von Feuerwerk für Silvester in Deutschland gestartet"
-  },
-  {
-   "c": "Welt",
-   "t": "Kein leichtes Jahr für die britische Königsfamilie"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Wie eine Familie aus Kolumbien wegen drohender Abschiebung den Kreis Kaiserslautern verlassen hat"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-29T21:32:50.916+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1229/TV-20261229-2127-3600.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1229/AU-20261229-2128-2300.mp3",
+  "date": "2026-12-30T08:13:09.419+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1230/TV-20261230-0810-0500.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1230/AU-20261230-0811-0000.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
