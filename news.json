@@ -1,9 +1,33 @@
 {
- "updated": "2026-12-30T16:21:32Z",
+ "updated": "2026-12-30T22:16:36Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Mehrere Tonnen illegaler Pyrotechnik in Dortmund und Berlin beschlagnahmt"
+   "t": "OVG-Urteil: Kontrollen an Grenze zu Luxemburg 2025 waren rechtmäßig"
+  },
+  {
+   "c": "Welt",
+   "t": "Angriffe und Gefangenenaustausch vor neuer Waffenruhe in Ukraine"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Tankrabatt endet: Langer Stau vor Tankstelle in Lahnstein"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Daran muss die Agrarpolitik 2027 arbeiten"
+  },
+  {
+   "c": "Welt",
+   "t": "Wie die EU größer werden soll"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Altersvorsorgedepot - für wen sinnvoll und wie schnell muss man handeln?"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Tonnenweise illegale Pyrotechnik in mehreren Bundesländern beschlagnahmt"
   },
   {
    "c": "Welt",
@@ -48,37 +72,13 @@
   {
    "c": "Mainz & Region",
    "t": "Regen, Schnee und Wind zum Jahreswechsel in RLP"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Bundesanwaltschaft ermittelt: Brandanschlag im Auftrag Russlands geplant?"
-  },
-  {
-   "c": "Welt",
-   "t": "Begegnungen, die ARD-Korrespondenten im Jahr 2026 beeindruckt haben"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Wo an Silvester geböllert werden darf und wo es verboten ist"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Folgen für Wahlkämpfe und Koalitionen: Wie die AfD die Merz-CDU verändert"
-  },
-  {
-   "c": "Welt",
-   "t": "Spaniens König beauftragt Chef der konservativen Volkspartei mit Regierungsbildung"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Bahnstrecke Koblenz-Mainz: 2028 kommen fünf Monate Vollsperrung"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-30T17:01:10.588+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1230/TV-20261230-1654-4900.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1230/AU-20261230-1655-3700.mp3",
+  "date": "2026-12-30T20:28:35.764+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1230/TV-20261230-2026-2000.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1230/AU-20261230-2027-0400.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
