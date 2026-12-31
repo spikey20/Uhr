@@ -1,13 +1,25 @@
 {
- "updated": "2026-12-31T02:52:52Z",
+ "updated": "2026-12-31T10:03:17Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Polizei: Sorge vor gezielten Angriffen auf Einsatzkräfte an Silvester"
+  },
+  {
+   "c": "Welt",
+   "t": "Libanon: Trotz wachsender Spannungen endet UNIFIL-Mission"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Altersvorsorgedepot - für wen sinnvoll und wie schnell muss man handeln?"
+  },
   {
    "c": "Deutschland",
    "t": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\""
   },
   {
    "c": "Welt",
-   "t": "Kalifornien kämpft mit Sturzfluten und Sturmböen"
+   "t": "Trump setzt Importverbot für chinesische Autos in Kraft"
   },
   {
    "c": "Mainz & Region",
@@ -19,11 +31,11 @@
   },
   {
    "c": "Welt",
-   "t": "UNHCR-Statistik für 2026: Tausende Vermisste und Tote auf Fluchtrouten über das Meer"
+   "t": "Ein Jahr nach Brand von Crans-Montana: Der schwere Weg zurück"
   },
   {
    "c": "Mainz & Region",
-   "t": "Altersvorsorgedepot - für wen sinnvoll und wie schnell muss man handeln?"
+   "t": "So bereiten sich Polizei und Feuerwehr auf Silvester vor"
   },
   {
    "c": "Deutschland",
@@ -31,11 +43,11 @@
   },
   {
    "c": "Welt",
-   "t": "Angriffe und Gefangenenaustausch vor neuer Waffenruhe in Ukraine"
+   "t": "Silvester-Reise: Viele Opfer bei Busunglück in der Türkei"
   },
   {
    "c": "Mainz & Region",
-   "t": "OVG hält verlängerte Grenzkontrollen zu Luxemburg für rechtmäßig"
+   "t": "Wo an Silvester geböllert werden darf und wo es verboten ist"
   },
   {
    "c": "Deutschland",
@@ -43,11 +55,11 @@
   },
   {
    "c": "Welt",
-   "t": "Wie die EU größer werden soll"
+   "t": "Argentinien nach drei Jahren Milei: Ein Land der zwei Geschwindigkeiten"
   },
   {
    "c": "Mainz & Region",
-   "t": "Schnieder ruft zum Jahreswechsel zu Optimismus auf"
+   "t": "Wetterbilanz 2026: Neue Landesrekorde in Rheinland-Pfalz und Baden-Württemberg"
   },
   {
    "c": "Deutschland",
@@ -55,19 +67,7 @@
   },
   {
    "c": "Welt",
-   "t": "Hintergrund: Wer hat welche Macht in Kuba?"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Das waren eure Nachrichten-Highlights 2026 in Rheinland-Pfalz"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Wetterbilanz 2026: Hitzerekorde, Niedrigwasser und Schneechaos"
-  },
-  {
-   "c": "Welt",
-   "t": "Neue Welle von Cyberangriffen trifft Frankreich"
+   "t": "Wie die EU größer werden soll"
   },
   {
    "c": "Mainz & Region",
@@ -76,9 +76,9 @@
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2026-12-31T02:00:32.438+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1231/TV-20261231-0158-4600.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1231/AU-20261231-0159-3700.mp3",
+  "date": "2026-12-31T09:33:15.155+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2026/1231/TV-20261231-0930-4400.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1231/AU-20261231-0931-3000.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
