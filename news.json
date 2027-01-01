@@ -1,13 +1,13 @@
 {
- "updated": "2027-01-01T12:03:18Z",
+ "updated": "2027-01-01T20:13:29Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Was die AfD im Westen vom Osten lernen will"
+   "t": "Vor Fraktionsklausur in Seeon: CSU will nur E-Autos aus der EU fördern"
   },
   {
    "c": "Welt",
-   "t": "Gazastreifen: Mindestens 14 Tote bei israelischen Angriffen"
+   "t": "Gedenken ein Jahr nach Brandkatastrophe von Crans-Montana"
   },
   {
    "c": "Mainz & Region",
@@ -15,7 +15,55 @@
   },
   {
    "c": "Deutschland",
+   "t": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland"
+  },
+  {
+   "c": "Welt",
+   "t": "Tabak-Kaufverbot für jüngere Jahrgänge in Großbritannien"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Feuer in Trierer Seniorenheim - 14 Verletzte"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Debatte über Böllerverbot auch zu Neujahr"
+  },
+  {
+   "c": "Welt",
+   "t": "US-Gericht blockiert Umwandlung von Todesstrafen in Kalifornien"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "37-Jährige stirbt bei Unfall im Westerwald, Kinder auf Rückbank leicht verletzt"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Was die AfD im Westen vom Osten lernen will"
+  },
+  {
+   "c": "Welt",
+   "t": "Wie der Druck der USA unter Trump Venezuela und Kuba verändert"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Garden läuten in Mainz Fastnachtskampagne 2027 ein"
+  },
+  {
+   "c": "Deutschland",
    "t": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr"
+  },
+  {
+   "c": "Welt",
+   "t": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "\"Mein Herz hängt am Ehrenamt\" - Warum Alexandra Platt im Hospizverein hilft"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Diese positiven Trends brachte 2026"
   },
   {
    "c": "Welt",
@@ -24,61 +72,13 @@
   {
    "c": "Mainz & Region",
    "t": "So tanken Sie heute günstig"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Diese positiven Trends brachte 2026"
-  },
-  {
-   "c": "Welt",
-   "t": "Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Krankenhausreform in Kraft: Was sich für Patienten in RLP ändert"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Kampf gegen riskantes Trinken: Was die Regierung ändern will"
-  },
-  {
-   "c": "Welt",
-   "t": "Katastrophe von Crans-Montana - Angehörige und Überlebende gedenken der Opfer"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "37-Jährige stirbt bei Unfall im Westerwald, Kinder auf Rückbank leicht verletzt"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Polizei: Sorge vor gezielten Angriffen auf Einsatzkräfte an Silvester"
-  },
-  {
-   "c": "Welt",
-   "t": "Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Mainzer Silvesterabschwimmen im Rhein mit Rekordbeteiligung"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\""
-  },
-  {
-   "c": "Welt",
-   "t": "Ein Jahr nach Brand von Crans-Montana: Der schwere Weg zurück"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Regen, Schnee und Wind: Das Wetter im neuen Jahr in RLP"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2027-01-01T11:33:56.568+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2027/0101/TV-20270101-1131-1800.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2027/0101/AU-20270101-1132-1300.mp3",
+  "date": "2027-01-01T20:02:00.459+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2027/0101/TV-20270101-1959-5600.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2027/0101/AU-20270101-2000-4200.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
