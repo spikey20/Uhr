@@ -1,17 +1,29 @@
 {
- "updated": "2027-01-01T03:54:04Z",
+ "updated": "2027-01-01T12:03:18Z",
  "items": [
+  {
+   "c": "Deutschland",
+   "t": "Was die AfD im Westen vom Osten lernen will"
+  },
+  {
+   "c": "Welt",
+   "t": "Gazastreifen: Mindestens 14 Tote bei israelischen Angriffen"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Silvesterbilanz: So war der Jahreswechsel in Rheinland-Pfalz"
+  },
   {
    "c": "Deutschland",
    "t": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr"
   },
   {
    "c": "Welt",
-   "t": "Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine"
+   "t": "Trotz Verbots - Toter und Verletzte bei Böllerei in den Niederlande"
   },
   {
    "c": "Mainz & Region",
-   "t": "37-Jährige stirbt bei Unfall im Westerwald, Kinder auf Rückbank leicht verletzt"
+   "t": "So tanken Sie heute günstig"
   },
   {
    "c": "Deutschland",
@@ -19,11 +31,11 @@
   },
   {
    "c": "Welt",
-   "t": "Jahreswechsel in der Ukraine zwischen Freude und gebrochener Waffenruhe"
+   "t": "Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas"
   },
   {
    "c": "Mainz & Region",
-   "t": "Mainzer Silvesterabschwimmen im Rhein mit Rekordbeteiligung"
+   "t": "Krankenhausreform in Kraft: Was sich für Patienten in RLP ändert"
   },
   {
    "c": "Deutschland",
@@ -31,11 +43,11 @@
   },
   {
    "c": "Welt",
-   "t": "Willkommen in 2027 - erste Länder begrüßen das neue Jahr"
+   "t": "Katastrophe von Crans-Montana - Angehörige und Überlebende gedenken der Opfer"
   },
   {
    "c": "Mainz & Region",
-   "t": "Regen, Schnee und Wind: Das Wetter im neuen Jahr in RLP"
+   "t": "37-Jährige stirbt bei Unfall im Westerwald, Kinder auf Rückbank leicht verletzt"
   },
   {
    "c": "Deutschland",
@@ -43,11 +55,11 @@
   },
   {
    "c": "Welt",
-   "t": "CIA-Bericht widerspricht Trumps Gründen für Kuba-Angriff"
+   "t": "Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine"
   },
   {
    "c": "Mainz & Region",
-   "t": "Wetterbilanz 2026: Neue Landesrekorde in Rheinland-Pfalz und Baden-Württemberg"
+   "t": "Mainzer Silvesterabschwimmen im Rhein mit Rekordbeteiligung"
   },
   {
    "c": "Deutschland",
@@ -55,30 +67,18 @@
   },
   {
    "c": "Welt",
-   "t": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Ein Land - Tausend bewegende Momente: So war 2026"
-  },
-  {
-   "c": "Deutschland",
-   "t": "OVG-Urteil: Kontrollen an Grenze zu Luxemburg 2025 waren rechtmäßig"
-  },
-  {
-   "c": "Welt",
    "t": "Ein Jahr nach Brand von Crans-Montana: Der schwere Weg zurück"
   },
   {
    "c": "Mainz & Region",
-   "t": "Das waren eure Nachrichten-Highlights 2026 in Rheinland-Pfalz"
+   "t": "Regen, Schnee und Wind: Das Wetter im neuen Jahr in RLP"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2027-01-01T02:14:59.761+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2027/0101/TV-20270101-0212-3500.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2027/0101/AU-20270101-0213-1900.mp3",
+  "date": "2027-01-01T11:33:56.568+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2027/0101/TV-20270101-1131-1800.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2027/0101/AU-20270101-1132-1300.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
