@@ -1,13 +1,13 @@
 {
- "updated": "2027-01-02T01:25:19Z",
+ "updated": "2027-01-02T08:00:36Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Vor Fraktionsklausur in Seeon: CSU will nur E-Autos aus der EU fördern"
+   "t": "Das ändert sich 2027 in der Klimapolitik"
   },
   {
    "c": "Welt",
-   "t": "USA und Israel greifen Iran an"
+   "t": "Wahljahr in Frankreich: Starke Vorbehalte gegen Deutschland und die EU"
   },
   {
    "c": "Mainz & Region",
@@ -15,35 +15,23 @@
   },
   {
    "c": "Deutschland",
+   "t": "Vor Fraktionsklausur in Seeon: CSU will nur E-Autos aus der EU fördern"
+  },
+  {
+   "c": "Welt",
+   "t": "Krieg gegen die Ukraine: Waffenruhe endet - Raketenalarm ausgelöst"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Fünf Fragen an die Telefonseelsorge Pfalz"
+  },
+  {
+   "c": "Deutschland",
    "t": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland"
   },
   {
    "c": "Welt",
-   "t": "Gedenken ein Jahr nach Brandkatastrophe von Crans-Montana"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Silvesterbilanz: So war der Jahreswechsel in Rheinland-Pfalz"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Debatte über Böllerverbot auch zu Neujahr"
-  },
-  {
-   "c": "Welt",
-   "t": "Tabak-Kaufverbot für jüngere Jahrgänge in Großbritannien"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Feuer in Trierer Seniorenheim - 14 Verletzte"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Was die AfD im Westen vom Osten lernen will"
-  },
-  {
-   "c": "Welt",
-   "t": "US-Gericht blockiert Umwandlung von Todesstrafen in Kalifornien"
+   "t": "USA und Israel greifen Iran an"
   },
   {
    "c": "Mainz & Region",
@@ -51,11 +39,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr"
+   "t": "Debatte über Böllerverbot auch zu Neujahr"
   },
   {
    "c": "Welt",
-   "t": "Wie der Druck der USA unter Trump Venezuela und Kuba verändert"
+   "t": "Gedenken ein Jahr nach Brandkatastrophe von Crans-Montana"
   },
   {
    "c": "Mainz & Region",
@@ -63,7 +51,19 @@
   },
   {
    "c": "Deutschland",
-   "t": "Diese positiven Trends brachte 2026"
+   "t": "Was die AfD im Westen vom Osten lernen will"
+  },
+  {
+   "c": "Welt",
+   "t": "Tabak-Kaufverbot für jüngere Jahrgänge in Großbritannien"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Silvesterbilanz: So war der Jahreswechsel in Rheinland-Pfalz"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr"
   },
   {
    "c": "Welt",
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Krankenhausreform in Kraft: Was sich für Patienten in RLP ändert"
+   "t": "Schnieder ruft zum Jahreswechsel zu Optimismus auf"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2027-01-01T21:36:52.256+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2027/0101/TV-20270101-2133-2800.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2027/0101/AU-20270101-2134-1500.mp3",
+  "date": "2027-01-02T08:48:03.381+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2027/0102/TV-20270102-0843-5800.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2027/0102/AU-20270102-0844-4300.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
