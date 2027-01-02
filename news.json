@@ -1,9 +1,21 @@
 {
- "updated": "2027-01-01T20:13:29Z",
+ "updated": "2027-01-02T01:25:19Z",
  "items": [
   {
    "c": "Deutschland",
    "t": "Vor Fraktionsklausur in Seeon: CSU will nur E-Autos aus der EU fördern"
+  },
+  {
+   "c": "Welt",
+   "t": "USA und Israel greifen Iran an"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Das Wetter in RLP: Schnee in Eifel und Hunsrück"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland"
   },
   {
    "c": "Welt",
@@ -15,7 +27,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland"
+   "t": "Debatte über Böllerverbot auch zu Neujahr"
   },
   {
    "c": "Welt",
@@ -27,7 +39,7 @@
   },
   {
    "c": "Deutschland",
-   "t": "Debatte über Böllerverbot auch zu Neujahr"
+   "t": "Was die AfD im Westen vom Osten lernen will"
   },
   {
    "c": "Welt",
@@ -35,19 +47,7 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "37-Jährige stirbt bei Unfall im Westerwald, Kinder auf Rückbank leicht verletzt"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Was die AfD im Westen vom Osten lernen will"
-  },
-  {
-   "c": "Welt",
-   "t": "Wie der Druck der USA unter Trump Venezuela und Kuba verändert"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Garden läuten in Mainz Fastnachtskampagne 2027 ein"
+   "t": "\"Mein Herz hängt am Ehrenamt\" - Warum Alexandra Platt im Hospizverein hilft"
   },
   {
    "c": "Deutschland",
@@ -55,11 +55,11 @@
   },
   {
    "c": "Welt",
-   "t": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen"
+   "t": "Wie der Druck der USA unter Trump Venezuela und Kuba verändert"
   },
   {
    "c": "Mainz & Region",
-   "t": "\"Mein Herz hängt am Ehrenamt\" - Warum Alexandra Platt im Hospizverein hilft"
+   "t": "So tanken Sie heute günstig"
   },
   {
    "c": "Deutschland",
@@ -71,14 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "So tanken Sie heute günstig"
+   "t": "Krankenhausreform in Kraft: Was sich für Patienten in RLP ändert"
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2027-01-01T20:02:00.459+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2027/0101/TV-20270101-1959-5600.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2027/0101/AU-20270101-2000-4200.mp3",
+  "date": "2027-01-01T21:36:52.256+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2027/0101/TV-20270101-2133-2800.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2027/0101/AU-20270101-2134-1500.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
