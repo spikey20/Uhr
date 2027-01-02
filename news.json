@@ -1,25 +1,25 @@
 {
- "updated": "2027-01-02T08:00:36Z",
+ "updated": "2027-01-02T15:37:03Z",
  "items": [
   {
    "c": "Deutschland",
-   "t": "Das ändert sich 2027 in der Klimapolitik"
+   "t": "App \"d-you\" startet - Ab heute dient das Handy auch als digitaler Ausweis"
   },
   {
    "c": "Welt",
-   "t": "Wahljahr in Frankreich: Starke Vorbehalte gegen Deutschland und die EU"
+   "t": "\"Mutter aller Bomben\": Wie \"GBU-43\" wirkt - und was ihr Einsatz bedeutet"
   },
   {
    "c": "Mainz & Region",
-   "t": "Das Wetter in RLP: Schnee in Eifel und Hunsrück"
+   "t": "Das Wetter in RLP: DWD warnt vor glatten Straßen in der Nacht"
   },
   {
    "c": "Deutschland",
-   "t": "Vor Fraktionsklausur in Seeon: CSU will nur E-Autos aus der EU fördern"
+   "t": "Klausur in Kloster Seeon: CSU will härtere Strafen und ein Kopftuchverbot"
   },
   {
    "c": "Welt",
-   "t": "Krieg gegen die Ukraine: Waffenruhe endet - Raketenalarm ausgelöst"
+   "t": "Nahost-Expertin Scheller zu Angriffen auf Iran: \"Keine klaren Ziele formuliert\""
   },
   {
    "c": "Mainz & Region",
@@ -27,11 +27,11 @@
   },
   {
    "c": "Deutschland",
-   "t": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland"
+   "t": "Neue Angriffe gegen Iran - Bundesregierung sehr besorgt"
   },
   {
    "c": "Welt",
-   "t": "USA und Israel greifen Iran an"
+   "t": "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels"
   },
   {
    "c": "Mainz & Region",
@@ -39,19 +39,31 @@
   },
   {
    "c": "Deutschland",
-   "t": "Debatte über Böllerverbot auch zu Neujahr"
+   "t": "Das ändert sich 2027 in der Klimapolitik"
   },
   {
    "c": "Welt",
-   "t": "Gedenken ein Jahr nach Brandkatastrophe von Crans-Montana"
+   "t": "Neue Führung im US-Kongress - Hakeem Jeffries schreibt Geschichte"
   },
   {
    "c": "Mainz & Region",
-   "t": "So tanken Sie heute günstig"
+   "t": "Luchse fühlen sich wohl im Pfälzerwald"
   },
   {
    "c": "Deutschland",
-   "t": "Was die AfD im Westen vom Osten lernen will"
+   "t": "Vor Fraktionsklausur in Seeon: CSU will nur E-Autos aus der EU fördern"
+  },
+  {
+   "c": "Welt",
+   "t": "Wahljahr in Frankreich: Starke Vorbehalte gegen Deutschland und die EU"
+  },
+  {
+   "c": "Mainz & Region",
+   "t": "Frau stürzt durch Hundeangriff: Halter soll Verletzte hilflos zurückgelassen haben"
+  },
+  {
+   "c": "Deutschland",
+   "t": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland"
   },
   {
    "c": "Welt",
@@ -59,26 +71,14 @@
   },
   {
    "c": "Mainz & Region",
-   "t": "Silvesterbilanz: So war der Jahreswechsel in Rheinland-Pfalz"
-  },
-  {
-   "c": "Deutschland",
-   "t": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr"
-  },
-  {
-   "c": "Welt",
-   "t": "Trotz Verbots - Toter und Verletzte bei Böllerei in den Niederlande"
-  },
-  {
-   "c": "Mainz & Region",
-   "t": "Schnieder ruft zum Jahreswechsel zu Optimismus auf"
+   "t": "Tigermücken bekämpfen: \"Man kann auch im Winter effektiv was unternehmen\""
   }
  ],
  "ts100": {
   "title": "tagesschau in 100 Sekunden",
-  "date": "2027-01-02T08:48:03.381+01:00",
-  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2027/0102/TV-20270102-0843-5800.webxl.h264.mp4",
-  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2027/0102/AU-20270102-0844-4300.mp3",
+  "date": "2027-01-02T10:37:23.522+01:00",
+  "video": "https://tagesschau-progressive.ard-mcdn.de/video/2027/0102/TV-20270102-1035-1000.webxl.h264.mp4",
+  "audio": "https://tagesschau-podcast.ard-mcdn.de/audio/2027/0102/AU-20270102-1036-0500.mp3",
   "page": "https://www.tagesschau.de/tagesschau_in_100_sekunden/"
  }
 }
